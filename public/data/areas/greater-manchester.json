@@ -463,14 +463,14 @@
   },
   "earnings": {
    "value": {
-    "annual": 36497,
-    "previous": 34439,
-    "change_pct": 6.0,
+    "annual": 38176,
+    "previous": 36475,
+    "change_pct": 4.7,
     "comparison": {
-     "England": 39243
+     "England": 41140
     }
    },
-   "period": "2025 (ASHE, April; provisional)",
+   "period": "2026 (ASHE, April; provisional)",
    "geography": "Greater Manchester residents (county)",
    "source": {
     "name": "ONS Annual Survey of Hours and Earnings (Nomis)",
@@ -591,111 +591,111 @@
   "news": {
    "value": [
     {
-     "title": "Don Toliver Co-op Live incident LIVE as police issue new statement as 89 people treated after suspected tear gas released",
+     "title": "New curriculum will prepare 'children for the future', minister tells MPs",
      "excerpt": "",
-     "date": "23 Nov 2026",
-     "tag": "Local news",
-     "tone": "neutral",
-     "source": "Manchester Evening News – Greater Manchester",
-     "domain": "manchestereveningnews.co.uk",
-     "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/don-toliver-incident-live-co-34951457",
-     "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article34952006.ece/ALTERNATES/s615/0_WhatsApp-Image-2026-11-23-at-081647-1jpeg.jpg",
+     "date": "30 Nov 2026",
+     "tag": "Schools",
+     "tone": "success",
+     "source": "BBC News – Manchester",
+     "domain": "bbc.co.uk",
+     "url": "https://www.bbc.co.uk/news/articles/cqn8340xvvxlo?at_medium=RSS&at_campaign=rss",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/09c1/live/f9ad9c50-ece0-11f1-bea7-dbdff43ac2cf.jpg",
      "image_external": true,
      "scope": "local"
     },
     {
-     "title": "Manchester trial RECAP as accused man admits raping woman drugged by her husband",
+     "title": "Man City contact Pro Ref over incidents v Arsenal",
      "excerpt": "",
-     "date": "23 Nov 2026",
+     "date": "30 Nov 2026",
+     "tag": "Local news",
+     "tone": "neutral",
+     "source": "BBC News – Manchester",
+     "domain": "bbc.co.uk",
+     "url": "https://www.bbc.co.uk/sport/football/articles/c68x019reje4o?at_medium=RSS&at_campaign=rss",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/23e4/live/af6a6be0-ece1-11f1-bea7-dbdff43ac2cf.jpg",
+     "image_external": true,
+     "scope": "local"
+    },
+    {
+     "title": "‘Huge moment’ as Whistl banned from using trucks at controversial Astley warehouse site",
+     "excerpt": "",
+     "date": "30 Nov 2026",
+     "tag": "Transport",
+     "tone": "info",
+     "source": "Manchester Evening News – Greater Manchester",
+     "domain": "manchestereveningnews.co.uk",
+     "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/huge-moment-whistl-banned-using-34988347",
+     "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article34988309.ece/ALTERNATES/s615/1_whistl-65.jpg",
+     "image_external": true,
+     "scope": "local"
+    },
+    {
+     "title": "M602 incident LIVE as car smashes through flyover barriers and plunges into street below",
+     "excerpt": "",
+     "date": "30 Nov 2026",
+     "tag": "Transport",
+     "tone": "info",
+     "source": "Manchester Evening News – Greater Manchester",
+     "domain": "manchestereveningnews.co.uk",
+     "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/m602-incident-live-car-smashes-34988046",
+     "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article34988315.ece/ALTERNATES/s615/0_Screenshot-2026-11-30-164803.png",
+     "image_external": true,
+     "scope": "local"
+    },
+    {
+     "title": "'Pelicot' - name looms large over trial, but husband struggled to pronounce it",
+     "excerpt": "",
+     "date": "30 Nov 2026",
+     "tag": "Local news",
+     "tone": "neutral",
+     "source": "Manchester Evening News – Greater Manchester",
+     "domain": "manchestereveningnews.co.uk",
+     "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/pelicot-name-looms-large-over-34988145",
+     "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article34973697.ece/ALTERNATES/s615/1_Stockport_Trial_Blog_Image1.jpg",
+     "image_external": true,
+     "scope": "local"
+    },
+    {
+     "title": "Manchester trial RECAP as rapist husband says he told defendant sexually attacking his drugged wife to 'stop being so rough' - updates",
+     "excerpt": "",
+     "date": "30 Nov 2026",
      "tag": "Local news",
      "tone": "neutral",
      "source": "Manchester Evening News – Greater Manchester",
      "domain": "manchestereveningnews.co.uk",
      "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/manchester-trial-live-nine-men-34843691",
-     "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article34891708.ece/ALTERNATES/s615/0_Courtcomp1.jpg",
+     "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article34972510.ece/ALTERNATES/s615/1_Stockport_Trial_Blog_Image2.jpg",
      "image_external": true,
      "scope": "local"
     },
     {
-     "title": "Husband who drugged and raped his wife was 'looking for some extra fun and games', jury hears",
+     "title": "More mental health support needed, says Hatton's son",
      "excerpt": "",
-     "date": "23 Nov 2026",
-     "tag": "Local news",
-     "tone": "neutral",
-     "source": "Manchester Evening News – Greater Manchester",
-     "domain": "manchestereveningnews.co.uk",
-     "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/husband-who-drugged-raped-wife-34955170",
-     "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article34892535.ece/ALTERNATES/s615/0_Accused-drug-rape-plotter-asked-husband-to-cam-live-the-sex-abuse-of-wife-jury-told.jpg",
-     "image_external": true,
-     "scope": "local"
-    },
-    {
-     "title": "Metrolink stop at Piccadilly could be 'relocated' as transport bosses plan for underground station decision",
-     "excerpt": "",
-     "date": "23 Nov 2026",
-     "tag": "Planning",
-     "tone": "accent",
-     "source": "Manchester Evening News – Greater Manchester",
-     "domain": "manchestereveningnews.co.uk",
-     "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/metrolink-stop-piccadilly-could-relocated-34955703",
-     "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article34955756.ece/ALTERNATES/s615/1_JS425124817.jpg",
-     "image_external": true,
-     "scope": "local"
-    },
-    {
-     "title": "'This is how people go missing': How one Rochdale man got trapped in Pakistan",
-     "excerpt": "",
-     "date": "23 Nov 2026",
-     "tag": "Local news",
-     "tone": "neutral",
-     "source": "Manchester Evening News – Greater Manchester",
-     "domain": "manchestereveningnews.co.uk",
-     "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/this-how-people-go-missing-34955627",
-     "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article34955635.ece/ALTERNATES/s615/0_Councillor-Daalat-Alis-trip-to-Pakistan-as-part-of-a-Rochdale-council-delegation-to-Sahiwal.jpg",
-     "image_external": true,
-     "scope": "local"
-    },
-    {
-     "title": "All the traders lined up for Casewells ahead of this week’s grand opening",
-     "excerpt": "",
-     "date": "23 Nov 2026",
-     "tag": "Local news",
-     "tone": "neutral",
-     "source": "Manchester Evening News – Greater Manchester",
-     "domain": "manchestereveningnews.co.uk",
-     "url": "https://www.manchestereveningnews.co.uk/whats-on/food-drink-news/traders-lined-up-casewells-ahead-34955721",
-     "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article34933026.ece/ALTERNATES/s615/0_New-Casewells-building.jpg",
-     "image_external": true,
-     "scope": "local"
-    },
-    {
-     "title": "Cklamovski credits Salford's resilience",
-     "excerpt": "",
-     "date": "23 Nov 2026",
+     "date": "30 Nov 2026",
      "tag": "Local news",
      "tone": "neutral",
      "source": "BBC News – Manchester",
      "domain": "bbc.co.uk",
-     "url": "https://www.bbc.co.uk/sport/football/articles/cxvg2n7n0nyeo?at_medium=RSS&at_campaign=rss",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/fc60/live/1abe4d10-e75d-11f1-b407-33329b1ec67a.jpg",
+     "url": "https://www.bbc.co.uk/news/articles/c6regx5wyzq4o?at_medium=RSS&at_campaign=rss",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d6b9/live/f5a82630-eccb-11f1-9bde-a990e3a760d4.jpg",
      "image_external": true,
      "scope": "local"
     },
     {
-     "title": "Co-op Live arena evacuated and one in hospital after 'unknown substance' let off during gig",
+     "title": "Free Pokemon event comes to Manchester this weekend",
      "excerpt": "",
-     "date": "23 Nov 2026",
+     "date": "30 Nov 2026",
      "tag": "Local news",
      "tone": "neutral",
-     "source": "BBC News – Manchester",
-     "domain": "bbc.co.uk",
-     "url": "https://www.bbc.co.uk/news/articles/c9e851dn8516o?at_medium=RSS&at_campaign=rss",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9c37/live/7f3ca7f0-e744-11f1-a094-5fdc692f3e33.jpg",
+     "source": "Manchester Evening News – Greater Manchester",
+     "domain": "manchestereveningnews.co.uk",
+     "url": "https://www.manchestereveningnews.co.uk/whats-on/family-kids-news/free-pokemon-event-comes-manchester-34987780",
+     "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article34987825.ece/ALTERNATES/s615/0_EGR_301126Pokemon_02.jpg",
      "image_external": true,
      "scope": "local"
     }
    ],
-   "period": "Publisher feeds checked 2026-11-23",
+   "period": "Publisher feeds checked 2026-11-30",
    "geography": "Greater Manchester",
    "source": {
     "name": "Local publisher RSS feeds",
@@ -981,53 +981,66 @@
       "line": "Yellow Line",
       "from": "Eccles",
       "to": "Piccadilly",
-      "trips": 1265,
+      "trips": 2242,
       "colour": "#f5c400"
      },
      {
       "line": "Pink Line",
       "from": "East Didsbury",
       "to": "Rochdale Town Centre",
-      "trips": 998,
+      "trips": 1996,
       "colour": "#e94f8a"
-     },
-     {
-      "line": "Blue Line",
-      "from": "Ashton-under-Lyne",
-      "to": "Bury",
-      "trips": 672,
-      "colour": "#0097d7"
      },
      {
       "line": "Red Line",
       "from": "Trafford Centre",
       "to": "Crumpsall",
-      "trips": 662,
+      "trips": 1324,
       "colour": "#e30613"
+     },
+     {
+      "line": "Blue Line",
+      "from": "Ashton-under-Lyne",
+      "to": "Bury",
+      "trips": 1187,
+      "colour": "#0097d7"
      },
      {
       "line": "Purple Line",
       "from": "Altrincham",
       "to": "Etihad Campus",
-      "trips": 641,
+      "trips": 1132,
       "colour": "#7b2d8e"
      },
      {
       "line": "Navy Line",
       "from": "Manchester Airport",
       "to": "Victoria",
-      "trips": 627,
+      "trips": 1108,
       "colour": "#283a8a"
      },
      {
       "line": "Green Line",
       "from": "Altrincham",
       "to": "Bury",
-      "trips": 329,
+      "trips": 690,
       "colour": "#6cbe45"
      }
     ],
     "buses": [
+     {
+      "number": "192",
+      "from": "Manchester",
+      "to": "Hazel Grove",
+      "via": [
+       "Stockport"
+      ],
+      "operators": [
+       "Bee Network"
+      ],
+      "trips": 6101,
+      "school": false
+     },
      {
       "number": "143",
       "from": "Manchester",
@@ -1037,6 +1050,46 @@
        "Bee Network"
       ],
       "trips": 2214,
+      "school": false
+     },
+     {
+      "number": "330",
+      "from": "Stockport",
+      "to": "Ashton",
+      "via": [
+       "Hyde",
+       "Dukinfield"
+      ],
+      "operators": [
+       "Bee Network"
+      ],
+      "trips": 1948,
+      "school": false
+     },
+     {
+      "number": "1",
+      "from": "Blackburn",
+      "to": "Bolton",
+      "via": [
+       "Darwen",
+       "Astley Bridge"
+      ],
+      "operators": [
+       "Blackburn Bus Company",
+       "Bee Network"
+      ],
+      "trips": 1894,
+      "school": false
+     },
+     {
+      "number": "219",
+      "from": "Manchester Piccadilly",
+      "to": "Stalybridge",
+      "via": [],
+      "operators": [
+       "Bee Network"
+      ],
+      "trips": 1785,
       "school": false
      },
      {
@@ -1066,31 +1119,14 @@
       "school": false
      },
      {
-      "number": "192",
+      "number": "135",
       "from": "Manchester",
-      "to": "Hazel Grove",
-      "via": [
-       "Stockport"
-      ],
+      "to": "Bury",
+      "via": [],
       "operators": [
        "Bee Network"
       ],
-      "trips": 1612,
-      "school": false
-     },
-     {
-      "number": "1",
-      "from": "Blackburn",
-      "to": "Bolton",
-      "via": [
-       "Darwen",
-       "Astley Bridge"
-      ],
-      "operators": [
-       "Blackburn Bus Company",
-       "Bee Network"
-      ],
-      "trips": 1567,
+      "trips": 1524,
       "school": false
      },
      {
@@ -1113,6 +1149,17 @@
       "via": [
        "Salford Shopping Centre"
       ],
+      "operators": [
+       "Bee Network"
+      ],
+      "trips": 1408,
+      "school": false
+     },
+     {
+      "number": "216",
+      "from": "Manchester Piccadilly Gardens",
+      "to": "Ashton-Under-Lyne",
+      "via": [],
       "operators": [
        "Bee Network"
       ],
@@ -1253,6 +1300,17 @@
       "school": false
      },
      {
+      "number": "11",
+      "from": "Stockport",
+      "to": "Altrincham",
+      "via": [],
+      "operators": [
+       "Bee Network"
+      ],
+      "trips": 1122,
+      "school": false
+     },
+     {
       "number": "609",
       "from": "Wigan",
       "to": "Higher Folds",
@@ -1312,6 +1370,17 @@
       "school": false
      },
      {
+      "number": "52",
+      "from": "Trafford Centre",
+      "to": "Failsworth",
+      "via": [],
+      "operators": [
+       "Bee Network"
+      ],
+      "trips": 1010,
+      "school": false
+     },
+     {
       "number": "263",
       "from": "Altrincham",
       "to": "Manchester",
@@ -1320,78 +1389,6 @@
        "Bee Network"
       ],
       "trips": 965,
-      "school": false
-     },
-     {
-      "number": "464",
-      "from": "Accrington",
-      "to": "Ro",
-      "via": [
-       "Haslingden",
-       "Rawtenstall",
-       "Bacup"
-      ],
-      "operators": [
-       "Blackburn Bus Company"
-      ],
-      "trips": 934,
-      "school": false
-     },
-     {
-      "number": "101",
-      "from": "Manchester",
-      "to": "Wythenshawe",
-      "via": [],
-      "operators": [
-       "Bee Network"
-      ],
-      "trips": 922,
-      "school": false
-     },
-     {
-      "number": "V2",
-      "from": "MRI",
-      "to": "Atherton",
-      "via": [
-       "Guided Busway"
-      ],
-      "operators": [
-       "Bee Network"
-      ],
-      "trips": 917,
-      "school": false
-     },
-     {
-      "number": "219",
-      "from": "Stalybridge",
-      "to": "Piccadilly",
-      "via": [],
-      "operators": [
-       "Bee Network"
-      ],
-      "trips": 870,
-      "school": false
-     },
-     {
-      "number": "534",
-      "from": "Bolton",
-      "to": "Oldhams Estate",
-      "via": [],
-      "operators": [
-       "Bee Network"
-      ],
-      "trips": 869,
-      "school": false
-     },
-     {
-      "number": "59",
-      "from": "Manchester",
-      "to": "Oldham",
-      "via": [],
-      "operators": [
-       "Bee Network"
-      ],
-      "trips": 840,
       "school": false
      }
     ],
@@ -1493,7 +1490,7 @@
     "tram_map": "https://tfgm.com/ways-to-travel/tram/network-map",
     "rail_reviewed": "2026-10-12"
    },
-   "period": "Timetable downloaded 2026-11-23",
+   "period": "Timetable downloaded 2026-11-30",
    "geography": "Whole Greater Manchester network",
    "source": {
     "name": "TfGM bus and Metrolink timetables (GTFS)",
@@ -1583,5 +1580,5 @@
    "note": "Access to jobs, education, healthcare, shops and leisure by walking, cycling, public transport and driving."
   }
  },
- "updated": "2026-11-23"
+ "updated": "2026-11-30"
 }

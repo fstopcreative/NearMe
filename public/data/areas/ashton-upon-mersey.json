@@ -501,15 +501,15 @@
   },
   "earnings": {
    "value": {
-    "annual": 42973,
-    "previous": 39369,
-    "change_pct": 9.2,
+    "annual": 46055,
+    "previous": 43187,
+    "change_pct": 6.6,
     "comparison": {
-     "Greater Manchester": 36497,
-     "England": 39243
+     "Greater Manchester": 38176,
+     "England": 41140
     }
    },
-   "period": "2025 (ASHE, April; provisional)",
+   "period": "2026 (ASHE, April; provisional)",
    "geography": "Trafford residents (borough-wide)",
    "source": {
     "name": "ONS Annual Survey of Hours and Earnings (Nomis)",
@@ -636,62 +636,63 @@
   "news": {
    "value": [
     {
-     "title": "Growing concerns for missing man last seen in Flixton",
+     "title": "Bomb squad in Sale RECAP as emergency services cordon off street and homes evacuated",
      "excerpt": "",
-     "date": "23 Nov 2026",
-     "tag": "Nearby · Urmston",
-     "tone": "neutral",
-     "source": "Messenger Newspapers",
-     "domain": "messengernewspapers.co.uk",
-     "url": "https://www.messengernewspapers.co.uk/news/26752399.police-appeal-missing-man-last-seen-flixton/?ref=rss",
-     "image": "https://www.messengernewspapers.co.uk/resources/images/21750202/",
-     "image_external": true,
-     "scope": "nearby",
-     "near": "Urmston"
-    },
-    {
-     "title": "Full details of huge plans for Old Trafford, Stretford, Urmston, Altrincham, Sale and Timperley",
-     "excerpt": "",
-     "date": "20 Nov 2026",
-     "tag": "Nearby · Urmston",
-     "tone": "neutral",
-     "source": "Manchester Evening News – Trafford",
-     "domain": "manchestereveningnews.co.uk",
-     "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/full-details-huge-plans-old-34938496",
-     "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article34804295.ece/ALTERNATES/s615/0_GettyImages-2256708209.jpg",
-     "image_external": true,
-     "scope": "nearby",
-     "near": "Urmston"
-    },
-    {
-     "title": "Police want to speak to this man about a bike theft at Stretford Mall",
-     "excerpt": "",
-     "date": "23 Nov 2026",
-     "tag": "Nearby · Stretford",
-     "tone": "neutral",
-     "source": "Messenger Newspapers",
-     "domain": "messengernewspapers.co.uk",
-     "url": "https://www.messengernewspapers.co.uk/news/26752348.police-appeal-following-bike-theft-stretford-mall/?ref=rss",
-     "image": "https://www.messengernewspapers.co.uk/resources/images/21750133/",
-     "image_external": true,
-     "scope": "nearby",
-     "near": "Stretford"
-    },
-    {
-     "title": "Two ‘home from homes’ and an ‘exceptionally caring’ home care service in Greater Manchester's health inspection round-up",
-     "excerpt": "",
-     "date": "22 Nov 2026",
-     "tag": "Nearby news",
+     "date": "24 Nov 2026",
+     "tag": "Nearby · Sale",
      "tone": "neutral",
      "source": "Manchester Evening News – Sale",
      "domain": "manchestereveningnews.co.uk",
-     "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/two-home-homes-exceptionally-caring-34944588",
-     "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article34944673.ece/ALTERNATES/s615/0_Wellfield-House-care-home-Whalley-Range.jpg",
+     "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/bomb-squad-sale-live-emergency-34960461",
+     "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article34960885.ece/ALTERNATES/s615/0_Image_7A76F5AA-738D-46D9-A9A8-84DE42A0A3D7jpeg.jpg",
      "image_external": true,
-     "scope": "nearby"
+     "scope": "nearby",
+     "near": "Sale"
+    },
+    {
+     "title": "Trafford pupils launch new campaign to inspire young people into careers",
+     "excerpt": "",
+     "date": "28 Nov 2026",
+     "tag": "Nearby · Urmston",
+     "tone": "neutral",
+     "source": "Messenger Newspapers",
+     "domain": "messengernewspapers.co.uk",
+     "url": "https://www.messengernewspapers.co.uk/news/26760342.trafford-pupils-launch-campaign-inspire-young-people/?ref=rss",
+     "image": "https://www.messengernewspapers.co.uk/resources/images/21761039/",
+     "image_external": true,
+     "scope": "nearby",
+     "near": "Urmston"
+    },
+    {
+     "title": "Cinema changes, home extensions and tree felling in Trafford planning roundup",
+     "excerpt": "",
+     "date": "27 Nov 2026",
+     "tag": "Nearby · Urmston",
+     "tone": "neutral",
+     "source": "Messenger Newspapers",
+     "domain": "messengernewspapers.co.uk",
+     "url": "https://www.messengernewspapers.co.uk/news/26755454.latest-trafford-planning-applications-across-borough/?ref=rss",
+     "image": "https://www.messengernewspapers.co.uk/resources/images/19248239/",
+     "image_external": true,
+     "scope": "nearby",
+     "near": "Urmston"
+    },
+    {
+     "title": "Cars stuck behind broken down DPD van in Stretford for over FIVE hours as drivers say they're 'fed up'",
+     "excerpt": "",
+     "date": "28 Nov 2026",
+     "tag": "Nearby · Stretford",
+     "tone": "neutral",
+     "source": "Manchester Evening News – Trafford",
+     "domain": "manchestereveningnews.co.uk",
+     "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/cars-stuck-behind-broken-down-34981179",
+     "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article34981173.ece/ALTERNATES/s615/0_AMR_MEN_281126_DPD_03jpeg.jpg",
+     "image_external": true,
+     "scope": "nearby",
+     "near": "Stretford"
     }
    ],
-   "period": "Publisher feeds checked 2026-11-23",
+   "period": "Publisher feeds checked 2026-11-30",
    "geography": "Ashton upon Mersey",
    "source": {
     "name": "Local publisher RSS feeds",
@@ -1143,35 +1144,13 @@
      },
      {
       "number": "789",
-      "from": "Blessed Thomas Holford College",
-      "to": "Lostock",
+      "from": "Lostock",
+      "to": "Blessed Thomas Holford College",
       "via": [],
       "operators": [
        "Bee Network"
       ],
-      "trips": 8,
-      "school": true
-     },
-     {
-      "number": "746",
-      "from": "Altrincham Grammar School",
-      "to": "Brooklands",
-      "via": [],
-      "operators": [
-       "Bee Network"
-      ],
-      "trips": 4,
-      "school": true
-     },
-     {
-      "number": "759",
-      "from": "Altrincham Girls Grammar",
-      "to": "Loreto Gramma",
-      "via": [],
-      "operators": [
-       "Bee Network"
-      ],
-      "trips": 4,
+      "trips": 6,
       "school": true
      },
      {
@@ -1183,6 +1162,28 @@
        "Bee Network"
       ],
       "trips": 4,
+      "school": true
+     },
+     {
+      "number": "746",
+      "from": "Altrincham Grammar School",
+      "to": "Brooklands",
+      "via": [],
+      "operators": [
+       "Bee Network"
+      ],
+      "trips": 2,
+      "school": true
+     },
+     {
+      "number": "759",
+      "from": "Altrincham Girls Grammar",
+      "to": "Loreto Gramma",
+      "via": [],
+      "operators": [
+       "Bee Network"
+      ],
+      "trips": 2,
       "school": true
      },
      {
@@ -1257,7 +1258,7 @@
     "tram_map": "https://tfgm.com/ways-to-travel/tram/network-map",
     "rail_reviewed": "2026-10-12"
    },
-   "period": "Timetable downloaded 2026-11-23",
+   "period": "Timetable downloaded 2026-11-30",
    "geography": "Stops within 1 km of the centre of Ashton upon Mersey",
    "source": {
     "name": "TfGM bus and Metrolink timetables (GTFS)",
@@ -1404,5 +1405,5 @@
    "note": "Access to jobs, education, healthcare, shops and leisure by walking, cycling, public transport and driving."
   }
  },
- "updated": "2026-11-23"
+ "updated": "2026-11-30"
 }

@@ -555,15 +555,15 @@
   },
   "earnings": {
    "value": {
-    "annual": 42973,
-    "previous": 39369,
-    "change_pct": 9.2,
+    "annual": 46055,
+    "previous": 43187,
+    "change_pct": 6.6,
     "comparison": {
-     "Greater Manchester": 36497,
-     "England": 39243
+     "Greater Manchester": 38176,
+     "England": 41140
     }
    },
-   "period": "2025 (ASHE, April; provisional)",
+   "period": "2026 (ASHE, April; provisional)",
    "geography": "Trafford residents (borough-wide)",
    "source": {
     "name": "ONS Annual Survey of Hours and Earnings (Nomis)",
@@ -690,28 +690,41 @@
   "news": {
    "value": [
     {
-     "title": "Police want to speak to this man about a bike theft at Stretford Mall",
+     "title": "Cars stuck behind broken down DPD van in Stretford for over FIVE hours as drivers say they're 'fed up'",
      "excerpt": "",
-     "date": "23 Nov 2026",
+     "date": "28 Nov 2026",
      "tag": "Local news",
      "tone": "neutral",
-     "source": "Messenger Newspapers",
-     "domain": "messengernewspapers.co.uk",
-     "url": "https://www.messengernewspapers.co.uk/news/26752348.police-appeal-following-bike-theft-stretford-mall/?ref=rss",
-     "image": "https://www.messengernewspapers.co.uk/resources/images/21750133/",
+     "source": "Manchester Evening News – Trafford",
+     "domain": "manchestereveningnews.co.uk",
+     "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/cars-stuck-behind-broken-down-34981179",
+     "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article34981173.ece/ALTERNATES/s615/0_AMR_MEN_281126_DPD_03jpeg.jpg",
      "image_external": true,
      "scope": "local"
     },
     {
-     "title": "Full details of huge plans for Old Trafford, Stretford, Urmston, Altrincham, Sale and Timperley",
+     "title": "Stretford residents celebrate winning £1,000 in daily Postcode Lottery draw",
      "excerpt": "",
-     "date": "20 Nov 2026",
+     "date": "27 Nov 2026",
+     "tag": "Local news",
+     "tone": "neutral",
+     "source": "Messenger Newspapers",
+     "domain": "messengernewspapers.co.uk",
+     "url": "https://www.messengernewspapers.co.uk/news/26768370.stretford-residents-win-1-000-postcode-lottery-prize/?ref=rss",
+     "image": "https://www.messengernewspapers.co.uk/resources/images/21771547/",
+     "image_external": true,
+     "scope": "local"
+    },
+    {
+     "title": "Cinema changes, home extensions and tree felling in Trafford planning roundup",
+     "excerpt": "",
+     "date": "27 Nov 2026",
      "tag": "Planning",
      "tone": "accent",
-     "source": "Manchester Evening News – Trafford",
-     "domain": "manchestereveningnews.co.uk",
-     "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/full-details-huge-plans-old-34938496",
-     "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article34804295.ece/ALTERNATES/s615/0_GettyImages-2256708209.jpg",
+     "source": "Messenger Newspapers",
+     "domain": "messengernewspapers.co.uk",
+     "url": "https://www.messengernewspapers.co.uk/news/26755454.latest-trafford-planning-applications-across-borough/?ref=rss",
+     "image": "https://www.messengernewspapers.co.uk/resources/images/19248239/",
      "image_external": true,
      "scope": "local"
     },
@@ -730,48 +743,48 @@
      "near": "Old Trafford"
     },
     {
-     "title": "Nearly 200 affordable homes completed at former Kellogg's site in Old Trafford",
+     "title": "Bomb squad in Sale RECAP as emergency services cordon off street and homes evacuated",
      "excerpt": "",
-     "date": "20 Nov 2026",
-     "tag": "Nearby · Old Trafford",
+     "date": "24 Nov 2026",
+     "tag": "Nearby · Sale",
      "tone": "neutral",
-     "source": "Messenger Newspapers",
-     "domain": "messengernewspapers.co.uk",
-     "url": "https://www.messengernewspapers.co.uk/news/26744389.hundreds-affordable-homes-completed-old-trafford/?ref=rss",
-     "image": "https://www.messengernewspapers.co.uk/resources/images/21738570/",
+     "source": "Manchester Evening News – Sale",
+     "domain": "manchestereveningnews.co.uk",
+     "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/bomb-squad-sale-live-emergency-34960461",
+     "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article34960885.ece/ALTERNATES/s615/0_Image_7A76F5AA-738D-46D9-A9A8-84DE42A0A3D7jpeg.jpg",
      "image_external": true,
      "scope": "nearby",
-     "near": "Old Trafford"
+     "near": "Sale"
     },
     {
-     "title": "Growing concerns for missing man last seen in Flixton",
+     "title": "Trafford pupils launch new campaign to inspire young people into careers",
      "excerpt": "",
-     "date": "23 Nov 2026",
+     "date": "28 Nov 2026",
      "tag": "Nearby · Urmston",
      "tone": "neutral",
      "source": "Messenger Newspapers",
      "domain": "messengernewspapers.co.uk",
-     "url": "https://www.messengernewspapers.co.uk/news/26752399.police-appeal-missing-man-last-seen-flixton/?ref=rss",
-     "image": "https://www.messengernewspapers.co.uk/resources/images/21750202/",
+     "url": "https://www.messengernewspapers.co.uk/news/26760342.trafford-pupils-launch-campaign-inspire-young-people/?ref=rss",
+     "image": "https://www.messengernewspapers.co.uk/resources/images/21761039/",
      "image_external": true,
      "scope": "nearby",
      "near": "Urmston"
     },
     {
-     "title": "Don Toliver Co-op Live incident LIVE as police issue new statement as 89 people treated after suspected tear gas released",
+     "title": "New curriculum will prepare 'children for the future', minister tells MPs",
      "excerpt": "",
-     "date": "23 Nov 2026",
+     "date": "30 Nov 2026",
      "tag": "Greater Manchester",
      "tone": "neutral",
-     "source": "Manchester Evening News – Greater Manchester",
-     "domain": "manchestereveningnews.co.uk",
-     "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/don-toliver-incident-live-co-34951457",
-     "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article34952006.ece/ALTERNATES/s615/0_WhatsApp-Image-2026-11-23-at-081647-1jpeg.jpg",
+     "source": "BBC News – Manchester",
+     "domain": "bbc.co.uk",
+     "url": "https://www.bbc.co.uk/news/articles/cqn8340xvvxlo?at_medium=RSS&at_campaign=rss",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/09c1/live/f9ad9c50-ece0-11f1-bea7-dbdff43ac2cf.jpg",
      "image_external": true,
      "scope": "nearby"
     }
    ],
-   "period": "Publisher feeds checked 2026-11-23",
+   "period": "Publisher feeds checked 2026-11-30",
    "geography": "Stretford",
    "source": {
     "name": "Local publisher RSS feeds",
@@ -814,7 +827,7 @@
     }
    ],
    "scope": "local",
-   "local_count": 2,
+   "local_count": 3,
    "nearby_count": 4,
    "note": "Headlines and links only; RSS images are referenced from the publisher when supplied and are not copied."
   },
@@ -1172,14 +1185,14 @@
       "line": "Purple Line",
       "from": "Altrincham",
       "to": "Etihad Campus",
-      "trips": 610,
+      "trips": 1078,
       "colour": "#7b2d8e"
      },
      {
       "line": "Green Line",
       "from": "Altrincham",
       "to": "Bury",
-      "trips": 302,
+      "trips": 636,
       "colour": "#6cbe45"
      }
     ],
@@ -1193,6 +1206,30 @@
        "Bee Network"
       ],
       "trips": 965,
+      "school": false
+     },
+     {
+      "number": "23",
+      "from": "Stockport",
+      "to": "Trafford Centre",
+      "via": [],
+      "operators": [
+       "Bee Network"
+      ],
+      "trips": 872,
+      "school": false
+     },
+     {
+      "number": "25",
+      "from": "Stockport",
+      "to": "Trafford Centre",
+      "via": [
+       "Chorlton"
+      ],
+      "operators": [
+       "Bee Network"
+      ],
+      "trips": 661,
       "school": false
      },
      {
@@ -1232,17 +1269,6 @@
       "school": false
      },
      {
-      "number": "79",
-      "from": "Pendleton Salford Shopping Centre",
-      "to": "Media City UK",
-      "via": [],
-      "operators": [
-       "Bee Network"
-      ],
-      "trips": 261,
-      "school": false
-     },
-     {
       "number": "255",
       "from": "Partington",
       "to": "Manchester",
@@ -1251,17 +1277,6 @@
        "Bee Network"
       ],
       "trips": 237,
-      "school": false
-     },
-     {
-      "number": "23",
-      "from": "Stockport",
-      "to": "Trafford Centre",
-      "via": [],
-      "operators": [
-       "Bee Network"
-      ],
-      "trips": 230,
       "school": false
      },
      {
@@ -1276,16 +1291,14 @@
       "school": false
      },
      {
-      "number": "25",
-      "from": "Stockport",
-      "to": "Trafford Centre",
-      "via": [
-       "Chorlton"
-      ],
+      "number": "79",
+      "from": "Pendleton Salford Shopping Centre",
+      "to": "Media City UK",
+      "via": [],
       "operators": [
        "Bee Network"
       ],
-      "trips": 168,
+      "trips": 192,
       "school": false
      },
      {
@@ -1299,7 +1312,7 @@
       "operators": [
        "Bee Network"
       ],
-      "trips": 167,
+      "trips": 124,
       "school": false
      },
      {
@@ -1312,7 +1325,7 @@
       "operators": [
        "Bee Network"
       ],
-      "trips": 60,
+      "trips": 45,
       "school": false
      },
      {
@@ -1380,42 +1393,7 @@
       "operators": [
        "Bee Network"
       ],
-      "trips": 6,
-      "school": true
-     },
-     {
-      "number": "744",
-      "from": "Loreto College",
-      "to": "Eccles",
-      "via": [],
-      "operators": [
-       "Bee Network"
-      ],
-      "trips": 4,
-      "school": true
-     },
-     {
-      "number": "762",
-      "from": "St Ambrose College",
-      "to": "Chorlton",
-      "via": [],
-      "operators": [
-       "Bee Network"
-      ],
-      "trips": 4,
-      "school": true
-     },
-     {
-      "number": "785",
-      "from": "Hulme",
-      "to": "St Antonys RC College",
-      "via": [
-       "Stretford"
-      ],
-      "operators": [
-       "Bee Network"
-      ],
-      "trips": 4,
+      "trips": 5,
       "school": true
      },
      {
@@ -1440,6 +1418,41 @@
        "Bee Network"
       ],
       "trips": 4,
+      "school": true
+     },
+     {
+      "number": "744",
+      "from": "Loreto College",
+      "to": "Eccles",
+      "via": [],
+      "operators": [
+       "Bee Network"
+      ],
+      "trips": 2,
+      "school": true
+     },
+     {
+      "number": "762",
+      "from": "St Ambrose College",
+      "to": "Chorlton",
+      "via": [],
+      "operators": [
+       "Bee Network"
+      ],
+      "trips": 2,
+      "school": true
+     },
+     {
+      "number": "785",
+      "from": "Hulme",
+      "to": "St Antonys RC College",
+      "via": [
+       "Stretford"
+      ],
+      "operators": [
+       "Bee Network"
+      ],
+      "trips": 2,
       "school": true
      },
      {
@@ -1514,7 +1527,7 @@
     "tram_map": "https://tfgm.com/ways-to-travel/tram/network-map",
     "rail_reviewed": "2026-10-12"
    },
-   "period": "Timetable downloaded 2026-11-23",
+   "period": "Timetable downloaded 2026-11-30",
    "geography": "Stops within 1 km of the centre of Stretford",
    "source": {
     "name": "TfGM bus and Metrolink timetables (GTFS)",
@@ -1682,5 +1695,5 @@
    "note": "Access to jobs, education, healthcare, shops and leisure by walking, cycling, public transport and driving."
   }
  },
- "updated": "2026-11-23"
+ "updated": "2026-11-30"
 }

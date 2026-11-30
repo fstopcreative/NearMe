@@ -499,15 +499,15 @@
   },
   "earnings": {
    "value": {
-    "annual": 42973,
-    "previous": 39369,
-    "change_pct": 9.2,
+    "annual": 46055,
+    "previous": 43187,
+    "change_pct": 6.6,
     "comparison": {
-     "Greater Manchester": 36497,
-     "England": 39243
+     "Greater Manchester": 38176,
+     "England": 41140
     }
    },
-   "period": "2025 (ASHE, April; provisional)",
+   "period": "2026 (ASHE, April; provisional)",
    "geography": "Trafford residents (borough-wide)",
    "source": {
     "name": "ONS Annual Survey of Hours and Earnings (Nomis)",
@@ -647,20 +647,6 @@
      "scope": "local"
     },
     {
-     "title": "Woman fined £1,000 after being caught fly-tipping in Hale",
-     "excerpt": "",
-     "date": "17 Nov 2026",
-     "tag": "Nearby · Hale",
-     "tone": "neutral",
-     "source": "Altrincham Today",
-     "domain": "altrincham.todaynews.co.uk",
-     "url": "https://altrincham.todaynews.co.uk/news/2026/11/17/woman-fined-1-000-after-being-caught-fly-tipping-in-hale/",
-     "image": "https://storage.ghost.io/c/09/ce/09cee984-fa22-44f2-a16f-e4d816e662de/content/images/2026/11/flytip-1.jpg",
-     "image_external": true,
-     "scope": "nearby",
-     "near": "Hale"
-    },
-    {
      "title": "Blow for Timperley traders as bid to halt parking charges is defeated",
      "excerpt": "",
      "date": "20 Nov 2026",
@@ -675,35 +661,49 @@
      "near": "Timperley"
     },
     {
-     "title": "Full details of huge plans for Old Trafford, Stretford, Urmston, Altrincham, Sale and Timperley",
+     "title": "Councillors to vote on calls to scrap planned Timperley parking charges",
      "excerpt": "",
-     "date": "20 Nov 2026",
+     "date": "18 Nov 2026",
      "tag": "Nearby · Timperley",
      "tone": "neutral",
-     "source": "Manchester Evening News – Trafford",
-     "domain": "manchestereveningnews.co.uk",
-     "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/full-details-huge-plans-old-34938496",
-     "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article34804295.ece/ALTERNATES/s615/0_GettyImages-2256708209.jpg",
+     "source": "Altrincham Today",
+     "domain": "altrincham.todaynews.co.uk",
+     "url": "https://altrincham.todaynews.co.uk/news/2026/11/18/councillors-to-vote-on-calls-to-scrap-planned-timperley-parking-charges/",
+     "image": "https://storage.ghost.io/c/09/ce/09cee984-fa22-44f2-a16f-e4d816e662de/content/images/2026/11/thorley.jpg",
      "image_external": true,
      "scope": "nearby",
      "near": "Timperley"
     },
     {
-     "title": "Potential Altrincham Grammar School for Girls admissions policy change sparks concern",
+     "title": "Protected in Altrincham: Is your prestige car properly insured?",
      "excerpt": "",
-     "date": "21 Nov 2026",
+     "date": "30 Nov 2026",
      "tag": "Nearby · Altrincham",
      "tone": "neutral",
-     "source": "Manchester Evening News – Trafford",
-     "domain": "manchestereveningnews.co.uk",
-     "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/potential-altrincham-grammar-school-girls-34945355",
-     "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article33003112.ece/ALTERNATES/s615/1_200825grammarschools5.jpg",
+     "source": "Altrincham Today",
+     "domain": "altrincham.todaynews.co.uk",
+     "url": "https://altrincham.todaynews.co.uk/columns/2026/11/30/protected-in-altrincham-is-your-prestige-car-properly-insured/",
+     "image": "https://storage.ghost.io/c/09/ce/09cee984-fa22-44f2-a16f-e4d816e662de/content/images/2026/11/Stuart-Siddall-7-2--1--1.jpg",
+     "image_external": true,
+     "scope": "nearby",
+     "near": "Altrincham"
+    },
+    {
+     "title": "Altrincham FC offers free match tickets to men struggling with mental health",
+     "excerpt": "",
+     "date": "29 Nov 2026",
+     "tag": "Nearby · Altrincham",
+     "tone": "neutral",
+     "source": "Messenger Newspapers",
+     "domain": "messengernewspapers.co.uk",
+     "url": "https://www.messengernewspapers.co.uk/news/26765154.altrincham-fc-offers-free-tickets-support-mens-health/?ref=rss",
+     "image": "https://www.messengernewspapers.co.uk/resources/images/21767173/",
      "image_external": true,
      "scope": "nearby",
      "near": "Altrincham"
     }
    ],
-   "period": "Publisher feeds checked 2026-11-23",
+   "period": "Publisher feeds checked 2026-11-30",
    "geography": "Hale Barns",
    "source": {
     "name": "Local publisher RSS feeds",
@@ -714,7 +714,6 @@
    "feeds": [
     "Altrincham Today",
     "Manchester Evening News – Trafford",
-    "Manchester Evening News – Altrincham",
     "Messenger Newspapers"
    ],
    "feed_links": [
@@ -725,10 +724,6 @@
     {
      "name": "Manchester Evening News – Trafford",
      "url": "https://www.manchestereveningnews.co.uk/all-about/trafford?service=rss"
-    },
-    {
-     "name": "Manchester Evening News – Altrincham",
-     "url": "https://www.manchestereveningnews.co.uk/all-about/altrincham?service=rss"
     },
     {
      "name": "Messenger Newspapers",
@@ -1081,7 +1076,7 @@
       "operators": [
        "Bee Network"
       ],
-      "trips": 276,
+      "trips": 202,
       "school": false
      },
      {
@@ -1124,30 +1119,6 @@
       "school": false
      },
      {
-      "number": "280",
-      "from": "Altrincham",
-      "to": "Lymm",
-      "via": [
-       "Dunham Massey"
-      ],
-      "operators": [
-       "Bee Network"
-      ],
-      "trips": 4,
-      "school": false
-     },
-     {
-      "number": "741",
-      "from": "King David HS",
-      "to": "Bowdon",
-      "via": [],
-      "operators": [
-       "Bee Network"
-      ],
-      "trips": 4,
-      "school": false
-     },
-     {
       "number": "764",
       "from": "Sale",
       "to": "St Ambrose Collge",
@@ -1159,6 +1130,41 @@
       "school": false
      },
      {
+      "number": "761",
+      "from": "Heaton Mersey",
+      "to": "St Ambrose",
+      "via": [],
+      "operators": [
+       "Bee Network"
+      ],
+      "trips": 3,
+      "school": false
+     },
+     {
+      "number": "280",
+      "from": "Altrincham",
+      "to": "Lymm",
+      "via": [
+       "Dunham Massey"
+      ],
+      "operators": [
+       "Bee Network"
+      ],
+      "trips": 2,
+      "school": false
+     },
+     {
+      "number": "741",
+      "from": "King David HS",
+      "to": "Bowdon",
+      "via": [],
+      "operators": [
+       "Bee Network"
+      ],
+      "trips": 2,
+      "school": false
+     },
+     {
       "number": "287",
       "from": "Altrincham",
       "to": "Bowdon Vale circular",
@@ -1166,7 +1172,7 @@
       "operators": [
        "Bee Network"
       ],
-      "trips": 2,
+      "trips": 1,
       "school": false
      },
      {
@@ -1182,50 +1188,6 @@
       ],
       "trips": 1,
       "school": false
-     },
-     {
-      "number": "760",
-      "from": "Altrincham Grammar School for Boys",
-      "to": "Loreto Gramma",
-      "via": [],
-      "operators": [
-       "Bee Network"
-      ],
-      "trips": 4,
-      "school": true
-     },
-     {
-      "number": "762",
-      "from": "St Ambrose College",
-      "to": "Chorlton",
-      "via": [],
-      "operators": [
-       "Bee Network"
-      ],
-      "trips": 4,
-      "school": true
-     },
-     {
-      "number": "767",
-      "from": "St Ambrose College",
-      "to": "Didsbury",
-      "via": [],
-      "operators": [
-       "Bee Network"
-      ],
-      "trips": 4,
-      "school": true
-     },
-     {
-      "number": "769",
-      "from": "St Ambrose College",
-      "to": "Didsbury",
-      "via": [],
-      "operators": [
-       "Bee Network"
-      ],
-      "trips": 4,
-      "school": true
      },
      {
       "number": "763",
@@ -1272,14 +1234,47 @@
       "school": true
      },
      {
-      "number": "761",
-      "from": "Heaton Mersey",
-      "to": "St Ambrose College",
+      "number": "760",
+      "from": "Altrincham Grammar School for Boys",
+      "to": "Loreto Gramma",
       "via": [],
       "operators": [
        "Bee Network"
       ],
-      "trips": 4,
+      "trips": 2,
+      "school": true
+     },
+     {
+      "number": "762",
+      "from": "St Ambrose College",
+      "to": "Chorlton",
+      "via": [],
+      "operators": [
+       "Bee Network"
+      ],
+      "trips": 2,
+      "school": true
+     },
+     {
+      "number": "767",
+      "from": "St Ambrose College",
+      "to": "Didsbury",
+      "via": [],
+      "operators": [
+       "Bee Network"
+      ],
+      "trips": 2,
+      "school": true
+     },
+     {
+      "number": "769",
+      "from": "St Ambrose College",
+      "to": "Didsbury",
+      "via": [],
+      "operators": [
+       "Bee Network"
+      ],
+      "trips": 2,
       "school": true
      },
      {
@@ -1290,7 +1285,7 @@
       "operators": [
        "Bee Network"
       ],
-      "trips": 3,
+      "trips": 2,
       "school": true
      },
      {
@@ -1301,7 +1296,7 @@
       "operators": [
        "Bee Network"
       ],
-      "trips": 2,
+      "trips": 1,
       "school": true
      }
     ],
@@ -1350,7 +1345,7 @@
     "tram_map": "https://tfgm.com/ways-to-travel/tram/network-map",
     "rail_reviewed": "2026-10-12"
    },
-   "period": "Timetable downloaded 2026-11-23",
+   "period": "Timetable downloaded 2026-11-30",
    "geography": "Stops within 1 km of the centre of Hale Barns",
    "source": {
     "name": "TfGM bus and Metrolink timetables (GTFS)",
@@ -1498,5 +1493,5 @@
    "note": "Access to jobs, education, healthcare, shops and leisure by walking, cycling, public transport and driving."
   }
  },
- "updated": "2026-11-23"
+ "updated": "2026-11-30"
 }

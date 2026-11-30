@@ -804,15 +804,15 @@
   },
   "earnings": {
    "value": {
-    "annual": 42973,
-    "previous": 39369,
-    "change_pct": 9.2,
+    "annual": 46055,
+    "previous": 43187,
+    "change_pct": 6.6,
     "comparison": {
-     "Greater Manchester": 36497,
-     "England": 39243
+     "Greater Manchester": 38176,
+     "England": 41140
     }
    },
-   "period": "2025 (ASHE, April; provisional)",
+   "period": "2026 (ASHE, April; provisional)",
    "geography": "Trafford residents (borough-wide)",
    "source": {
     "name": "ONS Annual Survey of Hours and Earnings (Nomis)",
@@ -939,111 +939,111 @@
   "news": {
    "value": [
     {
-     "title": "Old Trafford and Etihad Stadium could host Women's World Cup matches in 2035",
+     "title": "Protected in Altrincham: Is your prestige car properly insured?",
      "excerpt": "",
-     "date": "23 Nov 2026",
+     "date": "30 Nov 2026",
      "tag": "Local news",
      "tone": "neutral",
-     "source": "Manchester Evening News – Trafford",
-     "domain": "manchestereveningnews.co.uk",
-     "url": "https://www.manchestereveningnews.co.uk/whats-on/whats-on-news/old-trafford-etihad-stadium-could-34955603",
-     "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article34955628.ece/ALTERNATES/s615/0_JS419214039.jpg",
-     "image_external": true,
-     "scope": "local"
-    },
-    {
-     "title": "Man in his 40s declared missing from Trafford found 'safe and well', police say",
-     "excerpt": "",
-     "date": "23 Nov 2026",
-     "tag": "Local news",
-     "tone": "neutral",
-     "source": "Messenger Newspapers",
-     "domain": "messengernewspapers.co.uk",
-     "url": "https://www.messengernewspapers.co.uk/news/26754974.missing-trafford-man-found-safe-well-police-confirm/?ref=rss",
-     "image": "https://www.messengernewspapers.co.uk/resources/images/19213750/",
-     "image_external": true,
-     "scope": "local"
-    },
-    {
-     "title": "Trafford residents celebrate after cul-de-sac postcode wins £1,000 lottery prize",
-     "excerpt": "",
-     "date": "23 Nov 2026",
-     "tag": "Local news",
-     "tone": "neutral",
-     "source": "Messenger Newspapers",
-     "domain": "messengernewspapers.co.uk",
-     "url": "https://www.messengernewspapers.co.uk/news/26752745.residents-trafford-cul-de-sac-win-1-000-daily-draw/?ref=rss",
-     "image": "https://www.messengernewspapers.co.uk/resources/images/21750764/",
-     "image_external": true,
-     "scope": "local"
-    },
-    {
-     "title": "Plans unveiled for four new padel courts at Hale Barns hotel",
-     "excerpt": "",
-     "date": "23 Nov 2026",
-     "tag": "Planning",
-     "tone": "accent",
      "source": "Altrincham Today",
      "domain": "altrincham.todaynews.co.uk",
-     "url": "https://altrincham.todaynews.co.uk/news/2026/11/23/plans-unveiled-for-four-new-padel-courts-at-hale-barns-hotel/",
-     "image": "https://storage.ghost.io/c/09/ce/09cee984-fa22-44f2-a16f-e4d816e662de/content/images/2026/11/main--1-.jpg",
+     "url": "https://altrincham.todaynews.co.uk/columns/2026/11/30/protected-in-altrincham-is-your-prestige-car-properly-insured/",
+     "image": "https://storage.ghost.io/c/09/ce/09cee984-fa22-44f2-a16f-e4d816e662de/content/images/2026/11/Stuart-Siddall-7-2--1--1.jpg",
      "image_external": true,
      "scope": "local"
     },
     {
-     "title": "Don Toliver Co-op Live incident LIVE as police issue new statement as 89 people treated after suspected tear gas released",
+     "title": "Trafford Council backs calls for fairer funding as £1.6bn deficit looms",
      "excerpt": "",
-     "date": "23 Nov 2026",
+     "date": "30 Nov 2026",
+     "tag": "Local news",
+     "tone": "neutral",
+     "source": "Messenger Newspapers",
+     "domain": "messengernewspapers.co.uk",
+     "url": "https://www.messengernewspapers.co.uk/news/26761174.trafford-council-warns-funding-cliff-edge-care/?ref=rss",
+     "image": "https://www.messengernewspapers.co.uk/resources/images/18998238/",
+     "image_external": true,
+     "scope": "local"
+    },
+    {
+     "title": "Trafford food hygiene ratings revealed for restaurants and businesses",
+     "excerpt": "",
+     "date": "30 Nov 2026",
+     "tag": "Local news",
+     "tone": "neutral",
+     "source": "Messenger Newspapers",
+     "domain": "messengernewspapers.co.uk",
+     "url": "https://www.messengernewspapers.co.uk/news/26770310.trafford-food-hygiene-ratings-31-businesses-score-five/?ref=rss",
+     "image": "https://www.messengernewspapers.co.uk/resources/images/17342126/",
+     "image_external": true,
+     "scope": "local"
+    },
+    {
+     "title": "Trafford charity aims to create 10,000 purple roses to tackle violence against women",
+     "excerpt": "",
+     "date": "30 Nov 2026",
+     "tag": "Local news",
+     "tone": "neutral",
+     "source": "Messenger Newspapers",
+     "domain": "messengernewspapers.co.uk",
+     "url": "https://www.messengernewspapers.co.uk/news/26766310.trafford-charity-seeks-10-000-roses-highlight-abuse/?ref=rss",
+     "image": "https://www.messengernewspapers.co.uk/resources/images/21768579/",
+     "image_external": true,
+     "scope": "local"
+    },
+    {
+     "title": "New curriculum will prepare 'children for the future', minister tells MPs",
+     "excerpt": "",
+     "date": "30 Nov 2026",
      "tag": "Greater Manchester",
      "tone": "neutral",
-     "source": "Manchester Evening News – Greater Manchester",
-     "domain": "manchestereveningnews.co.uk",
-     "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/don-toliver-incident-live-co-34951457",
-     "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article34952006.ece/ALTERNATES/s615/0_WhatsApp-Image-2026-11-23-at-081647-1jpeg.jpg",
+     "source": "BBC News – Manchester",
+     "domain": "bbc.co.uk",
+     "url": "https://www.bbc.co.uk/news/articles/cqn8340xvvxlo?at_medium=RSS&at_campaign=rss",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/09c1/live/f9ad9c50-ece0-11f1-bea7-dbdff43ac2cf.jpg",
      "image_external": true,
      "scope": "nearby"
     },
     {
-     "title": "Manchester trial RECAP as accused man admits raping woman drugged by her husband",
+     "title": "Man City contact Pro Ref over incidents v Arsenal",
      "excerpt": "",
-     "date": "23 Nov 2026",
+     "date": "30 Nov 2026",
      "tag": "Greater Manchester",
      "tone": "neutral",
-     "source": "Manchester Evening News – Greater Manchester",
-     "domain": "manchestereveningnews.co.uk",
-     "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/manchester-trial-live-nine-men-34843691",
-     "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article34891708.ece/ALTERNATES/s615/0_Courtcomp1.jpg",
+     "source": "BBC News – Manchester",
+     "domain": "bbc.co.uk",
+     "url": "https://www.bbc.co.uk/sport/football/articles/c68x019reje4o?at_medium=RSS&at_campaign=rss",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/23e4/live/af6a6be0-ece1-11f1-bea7-dbdff43ac2cf.jpg",
      "image_external": true,
      "scope": "nearby"
     },
     {
-     "title": "Husband who drugged and raped his wife was 'looking for some extra fun and games', jury hears",
+     "title": "‘Huge moment’ as Whistl banned from using trucks at controversial Astley warehouse site",
      "excerpt": "",
-     "date": "23 Nov 2026",
+     "date": "30 Nov 2026",
      "tag": "Greater Manchester",
      "tone": "neutral",
      "source": "Manchester Evening News – Greater Manchester",
      "domain": "manchestereveningnews.co.uk",
-     "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/husband-who-drugged-raped-wife-34955170",
-     "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article34892535.ece/ALTERNATES/s615/0_Accused-drug-rape-plotter-asked-husband-to-cam-live-the-sex-abuse-of-wife-jury-told.jpg",
+     "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/huge-moment-whistl-banned-using-34988347",
+     "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article34988309.ece/ALTERNATES/s615/1_whistl-65.jpg",
      "image_external": true,
      "scope": "nearby"
     },
     {
-     "title": "Metrolink stop at Piccadilly could be 'relocated' as transport bosses plan for underground station decision",
+     "title": "M602 incident LIVE as car smashes through flyover barriers and plunges into street below",
      "excerpt": "",
-     "date": "23 Nov 2026",
+     "date": "30 Nov 2026",
      "tag": "Greater Manchester",
      "tone": "neutral",
      "source": "Manchester Evening News – Greater Manchester",
      "domain": "manchestereveningnews.co.uk",
-     "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/metrolink-stop-piccadilly-could-relocated-34955703",
-     "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article34955756.ece/ALTERNATES/s615/1_JS425124817.jpg",
+     "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/m602-incident-live-car-smashes-34988046",
+     "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article34988315.ece/ALTERNATES/s615/0_Screenshot-2026-11-30-164803.png",
      "image_external": true,
      "scope": "nearby"
     }
    ],
-   "period": "Publisher feeds checked 2026-11-23",
+   "period": "Publisher feeds checked 2026-11-30",
    "geography": "Trafford",
    "source": {
     "name": "Local publisher RSS feeds",
@@ -1467,49 +1467,60 @@
    "value": {
     "trams": [
      {
-      "line": "Yellow Line",
-      "from": "Eccles",
-      "to": "Piccadilly",
-      "trips": 988,
-      "colour": "#f5c400"
-     },
-     {
       "line": "Pink Line",
       "from": "East Didsbury",
       "to": "Rochdale Town Centre",
-      "trips": 955,
+      "trips": 1910,
       "colour": "#e94f8a"
+     },
+     {
+      "line": "Yellow Line",
+      "from": "Eccles",
+      "to": "Piccadilly",
+      "trips": 1822,
+      "colour": "#f5c400"
      },
      {
       "line": "Red Line",
       "from": "Trafford Centre",
       "to": "Crumpsall",
-      "trips": 662,
+      "trips": 1324,
       "colour": "#e30613"
      },
      {
       "line": "Purple Line",
       "from": "Altrincham",
       "to": "Etihad Campus",
-      "trips": 641,
+      "trips": 1132,
       "colour": "#7b2d8e"
      },
      {
       "line": "Navy Line",
       "from": "Manchester Airport",
       "to": "Victoria",
-      "trips": 627,
+      "trips": 1108,
       "colour": "#283a8a"
      },
      {
       "line": "Green Line",
       "from": "Altrincham",
       "to": "Bury",
-      "trips": 329,
+      "trips": 680,
       "colour": "#6cbe45"
      }
     ],
     "buses": [
+     {
+      "number": "11",
+      "from": "Stockport",
+      "to": "Altrincham",
+      "via": [],
+      "operators": [
+       "Bee Network"
+      ],
+      "trips": 1100,
+      "school": false
+     },
      {
       "number": "263",
       "from": "Altrincham",
@@ -1519,6 +1530,28 @@
        "Bee Network"
       ],
       "trips": 965,
+      "school": false
+     },
+     {
+      "number": "23",
+      "from": "Stockport",
+      "to": "Trafford Centre",
+      "via": [],
+      "operators": [
+       "Bee Network"
+      ],
+      "trips": 872,
+      "school": false
+     },
+     {
+      "number": "67",
+      "from": "Manchester",
+      "to": "Cadishead",
+      "via": [],
+      "operators": [
+       "Bee Network"
+      ],
+      "trips": 678,
       "school": false
      },
      {
@@ -1535,14 +1568,41 @@
       "school": false
      },
      {
-      "number": "11",
+      "number": "25",
       "from": "Stockport",
-      "to": "Altrincham",
+      "to": "Trafford Centre",
+      "via": [
+       "Chorlton"
+      ],
+      "operators": [
+       "Bee Network"
+      ],
+      "trips": 661,
+      "school": false
+     },
+     {
+      "number": "41",
+      "from": "Middleton",
+      "to": "Sale",
+      "via": [
+       "Manchester",
+       "Northenden"
+      ],
+      "operators": [
+       "Bee Network"
+      ],
+      "trips": 593,
+      "school": false
+     },
+     {
+      "number": "53",
+      "from": "Cheetham Hill",
+      "to": "Salford",
       "via": [],
       "operators": [
        "Bee Network"
       ],
-      "trips": 464,
+      "trips": 574,
       "school": false
      },
      {
@@ -1579,6 +1639,17 @@
       "school": false
      },
      {
+      "number": "100",
+      "from": "Manchester",
+      "to": "Warrington",
+      "via": [],
+      "operators": [
+       "Bee Network"
+      ],
+      "trips": 387,
+      "school": false
+     },
+     {
       "number": "256",
       "from": "Manchester",
       "to": "Flixton",
@@ -1601,17 +1672,6 @@
        "Bee Network"
       ],
       "trips": 348,
-      "school": false
-     },
-     {
-      "number": "67",
-      "from": "Manchester",
-      "to": "Cadishead",
-      "via": [],
-      "operators": [
-       "Bee Network"
-      ],
-      "trips": 288,
       "school": false
      },
      {
@@ -1640,55 +1700,6 @@
       "school": false
      },
      {
-      "number": "288",
-      "from": "Manchester Airport",
-      "to": "Altrincham",
-      "via": [],
-      "operators": [
-       "Bee Network"
-      ],
-      "trips": 276,
-      "school": false
-     },
-     {
-      "number": "79",
-      "from": "Pendleton Salford Shopping Centre",
-      "to": "Media City UK",
-      "via": [],
-      "operators": [
-       "Bee Network"
-      ],
-      "trips": 261,
-      "school": false
-     },
-     {
-      "number": "280",
-      "from": "Altrincham",
-      "to": "Lymm",
-      "via": [
-       "Dunham Massey"
-      ],
-      "operators": [
-       "Bee Network"
-      ],
-      "trips": 258,
-      "school": false
-     },
-     {
-      "number": "41",
-      "from": "Middleton",
-      "to": "Sale",
-      "via": [
-       "Manchester",
-       "Northenden"
-      ],
-      "operators": [
-       "Bee Network"
-      ],
-      "trips": 258,
-      "school": false
-     },
-     {
       "number": "255",
       "from": "Partington",
       "to": "Manchester",
@@ -1697,17 +1708,6 @@
        "Bee Network"
       ],
       "trips": 237,
-      "school": false
-     },
-     {
-      "number": "23",
-      "from": "Stockport",
-      "to": "Trafford Centre",
-      "via": [],
-      "operators": [
-       "Bee Network"
-      ],
-      "trips": 230,
       "school": false
      },
      {
@@ -1733,52 +1733,38 @@
       "school": false
      },
      {
-      "number": "53",
-      "from": "Cheetham Hill",
-      "to": "Salford",
+      "number": "288",
+      "from": "Manchester Airport",
+      "to": "Altrincham",
       "via": [],
       "operators": [
        "Bee Network"
       ],
-      "trips": 174,
+      "trips": 202,
       "school": false
      },
      {
-      "number": "25",
-      "from": "Stockport",
-      "to": "Trafford Centre",
-      "via": [
-       "Chorlton"
-      ],
-      "operators": [
-       "Bee Network"
-      ],
-      "trips": 168,
-      "school": false
-     },
-     {
-      "number": "87",
-      "from": "Manchester",
-      "to": "Chorlton Gr",
-      "via": [
-       "Withington",
-       "Merseybank"
-      ],
-      "operators": [
-       "Bee Network"
-      ],
-      "trips": 167,
-      "school": false
-     },
-     {
-      "number": "100",
-      "from": "Manchester",
-      "to": "Warrington",
+      "number": "79",
+      "from": "Pendleton Salford Shopping Centre",
+      "to": "Media City UK",
       "via": [],
       "operators": [
        "Bee Network"
       ],
-      "trips": 144,
+      "trips": 192,
+      "school": false
+     },
+     {
+      "number": "280",
+      "from": "Altrincham",
+      "to": "Lymm",
+      "via": [
+       "Dunham Massey"
+      ],
+      "operators": [
+       "Bee Network"
+      ],
+      "trips": 189,
       "school": false
      },
      {
@@ -1790,17 +1776,6 @@
        "Bee Network"
       ],
       "trips": 141,
-      "school": false
-     },
-     {
-      "number": "287",
-      "from": "Altrincham",
-      "to": "Bowdon Vale circular",
-      "via": [],
-      "operators": [
-       "Bee Network"
-      ],
-      "trips": 140,
       "school": false
      },
      {
@@ -1828,6 +1803,20 @@
       "school": false
      },
      {
+      "number": "87",
+      "from": "Manchester",
+      "to": "Chorlton Gr",
+      "via": [
+       "Withington",
+       "Merseybank"
+      ],
+      "operators": [
+       "Bee Network"
+      ],
+      "trips": 124,
+      "school": false
+     },
+     {
       "number": "371",
       "from": "Stockport",
       "to": "Altrincham",
@@ -1836,6 +1825,17 @@
        "Bee Network"
       ],
       "trips": 123,
+      "school": false
+     },
+     {
+      "number": "287",
+      "from": "Altrincham",
+      "to": "Bowdon Vale circular",
+      "via": [],
+      "operators": [
+       "Bee Network"
+      ],
+      "trips": 102,
       "school": false
      },
      {
@@ -1901,19 +1901,6 @@
       "school": false
      },
      {
-      "number": "254",
-      "from": "Stretford",
-      "to": "Davyhulme circular",
-      "via": [
-       "Humphrey Park"
-      ],
-      "operators": [
-       "Bee Network"
-      ],
-      "trips": 60,
-      "school": false
-     },
-     {
       "number": "5A",
       "from": "Warrington",
       "to": "Sale",
@@ -1928,6 +1915,30 @@
       "school": false
      },
      {
+      "number": "67A",
+      "from": "Manchester",
+      "to": "Cadishead",
+      "via": [],
+      "operators": [
+       "Bee Network"
+      ],
+      "trips": 49,
+      "school": false
+     },
+     {
+      "number": "254",
+      "from": "Stretford",
+      "to": "Davyhulme circular",
+      "via": [
+       "Humphrey Park"
+      ],
+      "operators": [
+       "Bee Network"
+      ],
+      "trips": 45,
+      "school": false
+     },
+     {
       "number": "86",
       "from": "Chorlton",
       "to": "Manchester",
@@ -1936,17 +1947,6 @@
        "Bee Network"
       ],
       "trips": 36,
-      "school": false
-     },
-     {
-      "number": "67A",
-      "from": "Manchester",
-      "to": "Cadishead",
-      "via": [],
-      "operators": [
-       "Bee Network"
-      ],
-      "trips": 23,
       "school": false
      },
      {
@@ -1964,10 +1964,12 @@
       "school": false
      },
      {
-      "number": "741",
-      "from": "King David HS",
-      "to": "Bowdon",
-      "via": [],
+      "number": "253",
+      "from": "Partington",
+      "to": "Manchester",
+      "via": [
+       "Stretford"
+      ],
       "operators": [
        "Bee Network"
       ],
@@ -1975,8 +1977,8 @@
       "school": false
      },
      {
-      "number": "754",
-      "from": "East Didsbury",
+      "number": "730",
+      "from": "Levenshulme",
       "to": "Altrincham Schools",
       "via": [],
       "operators": [
@@ -2157,7 +2159,7 @@
     "tram_map": "https://tfgm.com/ways-to-travel/tram/network-map",
     "rail_reviewed": "2026-10-12"
    },
-   "period": "Timetable downloaded 2026-11-23",
+   "period": "Timetable downloaded 2026-11-30",
    "geography": "Stops within 1 km of each Trafford town centre",
    "source": {
     "name": "TfGM bus and Metrolink timetables (GTFS)",
@@ -2247,5 +2249,5 @@
    "note": "Access to jobs, education, healthcare, shops and leisure by walking, cycling, public transport and driving."
   }
  },
- "updated": "2026-11-23"
+ "updated": "2026-11-30"
 }

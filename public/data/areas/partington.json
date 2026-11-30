@@ -558,15 +558,15 @@
   },
   "earnings": {
    "value": {
-    "annual": 42973,
-    "previous": 39369,
-    "change_pct": 9.2,
+    "annual": 46055,
+    "previous": 43187,
+    "change_pct": 6.6,
     "comparison": {
-     "Greater Manchester": 36497,
-     "England": 39243
+     "Greater Manchester": 38176,
+     "England": 41140
     }
    },
-   "period": "2025 (ASHE, April; provisional)",
+   "period": "2026 (ASHE, April; provisional)",
    "geography": "Trafford residents (borough-wide)",
    "source": {
     "name": "ONS Annual Survey of Hours and Earnings (Nomis)",
@@ -693,60 +693,61 @@
   "news": {
    "value": [
     {
-     "title": "Growing concerns for missing man last seen in Flixton",
+     "title": "Manchester United incident RECAP as police at Carrington training centre after fans protest - updates",
      "excerpt": "",
-     "date": "23 Nov 2026",
-     "tag": "Nearby · Flixton",
+     "date": "29 Nov 2026",
+     "tag": "Nearby · Carrington",
      "tone": "neutral",
-     "source": "Messenger Newspapers",
-     "domain": "messengernewspapers.co.uk",
-     "url": "https://www.messengernewspapers.co.uk/news/26752399.police-appeal-missing-man-last-seen-flixton/?ref=rss",
-     "image": "https://www.messengernewspapers.co.uk/resources/images/21750202/",
+     "source": "Manchester Evening News – Trafford",
+     "domain": "manchestereveningnews.co.uk",
+     "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/manchester-united-incident-live-carrington-34982785",
+     "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article34982885.ece/ALTERNATES/s615/0_WhatsApp-Image-2026-11-29-at-140806jpeg.jpg",
      "image_external": true,
      "scope": "nearby",
-     "near": "Flixton"
+     "near": "Carrington"
     },
     {
-     "title": "Old Trafford and Etihad Stadium could host Women's World Cup matches in 2035",
+     "title": "Police descend on Manchester United training ground as protest gathers outside Carrington complex",
      "excerpt": "",
-     "date": "23 Nov 2026",
+     "date": "29 Nov 2026",
+     "tag": "Nearby · Carrington",
+     "tone": "neutral",
+     "source": "Manchester Evening News – Trafford",
+     "domain": "manchestereveningnews.co.uk",
+     "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/police-descend-manchester-united-training-34983037",
+     "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article34982942.ece/ALTERNATES/s615/1_JRP_MEN_291126_united_005JPG.jpg",
+     "image_external": true,
+     "scope": "nearby",
+     "near": "Carrington"
+    },
+    {
+     "title": "Credit card fraudsters ordered meals and champagne at luxury spa hotel",
+     "excerpt": "",
+     "date": "30 Nov 2026",
      "tag": "Nearby news",
      "tone": "neutral",
      "source": "Manchester Evening News – Trafford",
      "domain": "manchestereveningnews.co.uk",
-     "url": "https://www.manchestereveningnews.co.uk/whats-on/whats-on-news/old-trafford-etihad-stadium-could-34955603",
-     "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article34955628.ece/ALTERNATES/s615/0_JS419214039.jpg",
+     "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/credit-card-fraudsters-ordered-meals-34986998",
+     "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article34987406.ece/ALTERNATES/s615/0_Credit-card-fraudsters-ordered-meals-and-champagne-at-luxury-spa-hotel.jpg",
      "image_external": true,
      "scope": "nearby"
     },
     {
-     "title": "The 23 surnames in Greater Manchester that means you could inherit a fortune",
+     "title": "Cars stuck behind broken down DPD van in Stretford for over FIVE hours as drivers say they're 'fed up'",
      "excerpt": "",
-     "date": "23 Nov 2026",
+     "date": "28 Nov 2026",
      "tag": "Nearby news",
      "tone": "neutral",
      "source": "Manchester Evening News – Trafford",
      "domain": "manchestereveningnews.co.uk",
-     "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/23-surnames-greater-manchester-means-34950577",
-     "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article34950583.ece/ALTERNATES/s615/1_Prime-Minister-Andy-Burnham-Brings-Manchesterism-To-The-Wider-Country.jpg",
-     "image_external": true,
-     "scope": "nearby"
-    },
-    {
-     "title": "Two ‘home from homes’ and an ‘exceptionally caring’ home care service in Greater Manchester's health inspection round-up",
-     "excerpt": "",
-     "date": "22 Nov 2026",
-     "tag": "Nearby news",
-     "tone": "neutral",
-     "source": "Manchester Evening News – Trafford",
-     "domain": "manchestereveningnews.co.uk",
-     "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/two-home-homes-exceptionally-caring-34944588",
-     "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article34944673.ece/ALTERNATES/s615/0_Wellfield-House-care-home-Whalley-Range.jpg",
+     "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/cars-stuck-behind-broken-down-34981179",
+     "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article34981173.ece/ALTERNATES/s615/0_AMR_MEN_281126_DPD_03jpeg.jpg",
      "image_external": true,
      "scope": "nearby"
     }
    ],
-   "period": "Publisher feeds checked 2026-11-23",
+   "period": "Publisher feeds checked 2026-11-30",
    "geography": "Partington",
    "source": {
     "name": "Local publisher RSS feeds",
@@ -759,8 +760,7 @@
     "Manchester Evening News – Trafford",
     "Warrington Guardian",
     "Manchester Evening News – Urmston",
-    "Altrincham Today",
-    "Manchester Evening News – Altrincham"
+    "Altrincham Today"
    ],
    "feed_links": [
     {
@@ -782,10 +782,6 @@
     {
      "name": "Altrincham Today",
      "url": "https://altrincham.todaynews.co.uk/feed/"
-    },
-    {
-     "name": "Manchester Evening News – Altrincham",
-     "url": "https://www.manchestereveningnews.co.uk/all-about/altrincham?service=rss"
     }
    ],
    "scope": "nearby",
@@ -1094,6 +1090,17 @@
     "trams": [],
     "buses": [
      {
+      "number": "67",
+      "from": "Manchester",
+      "to": "Cadishead",
+      "via": [],
+      "operators": [
+       "Bee Network"
+      ],
+      "trips": 678,
+      "school": false
+     },
+     {
       "number": "247",
       "from": "Altrincham",
       "to": "Trafford Centre",
@@ -1105,14 +1112,14 @@
       "school": false
      },
      {
-      "number": "67",
+      "number": "100",
       "from": "Manchester",
-      "to": "Cadishead",
+      "to": "Warrington",
       "via": [],
       "operators": [
        "Bee Network"
       ],
-      "trips": 288,
+      "trips": 387,
       "school": false
      },
      {
@@ -1124,17 +1131,6 @@
        "Bee Network"
       ],
       "trips": 237,
-      "school": false
-     },
-     {
-      "number": "100",
-      "from": "Manchester",
-      "to": "Warrington",
-      "via": [],
-      "operators": [
-       "Bee Network"
-      ],
-      "trips": 144,
       "school": false
      },
      {
@@ -1159,7 +1155,7 @@
       "operators": [
        "Bee Network"
       ],
-      "trips": 23,
+      "trips": 49,
       "school": false
      },
      {
@@ -1222,7 +1218,7 @@
       "operators": [
        "Bee Network"
       ],
-      "trips": 4,
+      "trips": 2,
       "school": true
      },
      {
@@ -1272,7 +1268,7 @@
     "tram_map": "https://tfgm.com/ways-to-travel/tram/network-map",
     "rail_reviewed": "2026-10-12"
    },
-   "period": "Timetable downloaded 2026-11-23",
+   "period": "Timetable downloaded 2026-11-30",
    "geography": "Stops within 1 km of the centre of Partington",
    "source": {
     "name": "TfGM bus and Metrolink timetables (GTFS)",
@@ -1416,5 +1412,5 @@
    "note": "Access to jobs, education, healthcare, shops and leisure by walking, cycling, public transport and driving."
   }
  },
- "updated": "2026-11-23"
+ "updated": "2026-11-30"
 }

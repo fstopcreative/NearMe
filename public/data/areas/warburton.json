@@ -496,15 +496,15 @@
   },
   "earnings": {
    "value": {
-    "annual": 42973,
-    "previous": 39369,
-    "change_pct": 9.2,
+    "annual": 46055,
+    "previous": 43187,
+    "change_pct": 6.6,
     "comparison": {
-     "Greater Manchester": 36497,
-     "England": 39243
+     "Greater Manchester": 38176,
+     "England": 41140
     }
    },
-   "period": "2025 (ASHE, April; provisional)",
+   "period": "2026 (ASHE, April; provisional)",
    "geography": "Trafford residents (borough-wide)",
    "source": {
     "name": "ONS Annual Survey of Hours and Earnings (Nomis)",
@@ -631,59 +631,61 @@
   "news": {
    "value": [
     {
-     "title": "Don Toliver Co-op Live incident LIVE as police issue new statement as 89 people treated after suspected tear gas released",
+     "title": "Manchester United incident RECAP as police at Carrington training centre after fans protest - updates",
      "excerpt": "",
-     "date": "23 Nov 2026",
+     "date": "29 Nov 2026",
+     "tag": "Nearby · Carrington",
+     "tone": "neutral",
+     "source": "Manchester Evening News – Trafford",
+     "domain": "manchestereveningnews.co.uk",
+     "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/manchester-united-incident-live-carrington-34982785",
+     "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article34982885.ece/ALTERNATES/s615/0_WhatsApp-Image-2026-11-29-at-140806jpeg.jpg",
+     "image_external": true,
+     "scope": "nearby",
+     "near": "Carrington"
+    },
+    {
+     "title": "Police descend on Manchester United training ground as protest gathers outside Carrington complex",
+     "excerpt": "",
+     "date": "29 Nov 2026",
+     "tag": "Nearby · Carrington",
+     "tone": "neutral",
+     "source": "Manchester Evening News – Trafford",
+     "domain": "manchestereveningnews.co.uk",
+     "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/police-descend-manchester-united-training-34983037",
+     "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article34982942.ece/ALTERNATES/s615/1_JRP_MEN_291126_united_005JPG.jpg",
+     "image_external": true,
+     "scope": "nearby",
+     "near": "Carrington"
+    },
+    {
+     "title": "New curriculum will prepare 'children for the future', minister tells MPs",
+     "excerpt": "",
+     "date": "30 Nov 2026",
      "tag": "Greater Manchester",
      "tone": "neutral",
-     "source": "Manchester Evening News – Greater Manchester",
-     "domain": "manchestereveningnews.co.uk",
-     "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/don-toliver-incident-live-co-34951457",
-     "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article34952006.ece/ALTERNATES/s615/0_WhatsApp-Image-2026-11-23-at-081647-1jpeg.jpg",
+     "source": "BBC News – Manchester",
+     "domain": "bbc.co.uk",
+     "url": "https://www.bbc.co.uk/news/articles/cqn8340xvvxlo?at_medium=RSS&at_campaign=rss",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/09c1/live/f9ad9c50-ece0-11f1-bea7-dbdff43ac2cf.jpg",
      "image_external": true,
      "scope": "nearby"
     },
     {
-     "title": "Manchester trial RECAP as accused man admits raping woman drugged by her husband",
+     "title": "Man City contact Pro Ref over incidents v Arsenal",
      "excerpt": "",
-     "date": "23 Nov 2026",
+     "date": "30 Nov 2026",
      "tag": "Greater Manchester",
      "tone": "neutral",
-     "source": "Manchester Evening News – Greater Manchester",
-     "domain": "manchestereveningnews.co.uk",
-     "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/manchester-trial-live-nine-men-34843691",
-     "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article34891708.ece/ALTERNATES/s615/0_Courtcomp1.jpg",
-     "image_external": true,
-     "scope": "nearby"
-    },
-    {
-     "title": "Husband who drugged and raped his wife was 'looking for some extra fun and games', jury hears",
-     "excerpt": "",
-     "date": "23 Nov 2026",
-     "tag": "Greater Manchester",
-     "tone": "neutral",
-     "source": "Manchester Evening News – Greater Manchester",
-     "domain": "manchestereveningnews.co.uk",
-     "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/husband-who-drugged-raped-wife-34955170",
-     "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article34892535.ece/ALTERNATES/s615/0_Accused-drug-rape-plotter-asked-husband-to-cam-live-the-sex-abuse-of-wife-jury-told.jpg",
-     "image_external": true,
-     "scope": "nearby"
-    },
-    {
-     "title": "Metrolink stop at Piccadilly could be 'relocated' as transport bosses plan for underground station decision",
-     "excerpt": "",
-     "date": "23 Nov 2026",
-     "tag": "Greater Manchester",
-     "tone": "neutral",
-     "source": "Manchester Evening News – Greater Manchester",
-     "domain": "manchestereveningnews.co.uk",
-     "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/metrolink-stop-piccadilly-could-relocated-34955703",
-     "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article34955756.ece/ALTERNATES/s615/1_JS425124817.jpg",
+     "source": "BBC News – Manchester",
+     "domain": "bbc.co.uk",
+     "url": "https://www.bbc.co.uk/sport/football/articles/c68x019reje4o?at_medium=RSS&at_campaign=rss",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/23e4/live/af6a6be0-ece1-11f1-bea7-dbdff43ac2cf.jpg",
      "image_external": true,
      "scope": "nearby"
     }
    ],
-   "period": "Publisher feeds checked 2026-11-23",
+   "period": "Publisher feeds checked 2026-11-30",
    "geography": "Warburton",
    "source": {
     "name": "Local publisher RSS feeds",
@@ -696,7 +698,6 @@
     "Manchester Evening News – Trafford",
     "Messenger Newspapers",
     "Altrincham Today",
-    "Manchester Evening News – Altrincham",
     "Manchester Evening News – Greater Manchester",
     "BBC News – Manchester"
    ],
@@ -716,10 +717,6 @@
     {
      "name": "Altrincham Today",
      "url": "https://altrincham.todaynews.co.uk/feed/"
-    },
-    {
-     "name": "Manchester Evening News – Altrincham",
-     "url": "https://www.manchestereveningnews.co.uk/all-about/altrincham?service=rss"
     },
     {
      "name": "Manchester Evening News – Greater Manchester",
@@ -986,7 +983,7 @@
       "operators": [
        "Bee Network"
       ],
-      "trips": 190,
+      "trips": 141,
       "school": false
      },
      {
@@ -1042,7 +1039,7 @@
     "tram_map": "https://tfgm.com/ways-to-travel/tram/network-map",
     "rail_reviewed": "2026-10-12"
    },
-   "period": "Timetable downloaded 2026-11-23",
+   "period": "Timetable downloaded 2026-11-30",
    "geography": "Stops within 1 km of the centre of Warburton",
    "source": {
     "name": "TfGM bus and Metrolink timetables (GTFS)",
@@ -1182,5 +1179,5 @@
    "note": "Access to jobs, education, healthcare, shops and leisure by walking, cycling, public transport and driving."
   }
  },
- "updated": "2026-11-23"
+ "updated": "2026-11-30"
 }

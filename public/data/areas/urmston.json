@@ -538,15 +538,15 @@
   },
   "earnings": {
    "value": {
-    "annual": 42973,
-    "previous": 39369,
-    "change_pct": 9.2,
+    "annual": 46055,
+    "previous": 43187,
+    "change_pct": 6.6,
     "comparison": {
-     "Greater Manchester": 36497,
-     "England": 39243
+     "Greater Manchester": 38176,
+     "England": 41140
     }
    },
-   "period": "2025 (ASHE, April; provisional)",
+   "period": "2026 (ASHE, April; provisional)",
    "geography": "Trafford residents (borough-wide)",
    "source": {
     "name": "ONS Annual Survey of Hours and Earnings (Nomis)",
@@ -673,86 +673,87 @@
   "news": {
    "value": [
     {
-     "title": "Growing concerns for missing man last seen in Flixton",
+     "title": "Trafford pupils launch new campaign to inspire young people into careers",
      "excerpt": "",
-     "date": "23 Nov 2026",
-     "tag": "Local news",
-     "tone": "neutral",
+     "date": "28 Nov 2026",
+     "tag": "Schools",
+     "tone": "success",
      "source": "Messenger Newspapers",
      "domain": "messengernewspapers.co.uk",
-     "url": "https://www.messengernewspapers.co.uk/news/26752399.police-appeal-missing-man-last-seen-flixton/?ref=rss",
-     "image": "https://www.messengernewspapers.co.uk/resources/images/21750202/",
+     "url": "https://www.messengernewspapers.co.uk/news/26760342.trafford-pupils-launch-campaign-inspire-young-people/?ref=rss",
+     "image": "https://www.messengernewspapers.co.uk/resources/images/21761039/",
      "image_external": true,
      "scope": "local"
     },
     {
-     "title": "Full details of huge plans for Old Trafford, Stretford, Urmston, Altrincham, Sale and Timperley",
+     "title": "Cinema changes, home extensions and tree felling in Trafford planning roundup",
      "excerpt": "",
-     "date": "20 Nov 2026",
+     "date": "27 Nov 2026",
      "tag": "Planning",
      "tone": "accent",
-     "source": "Manchester Evening News – Trafford",
-     "domain": "manchestereveningnews.co.uk",
-     "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/full-details-huge-plans-old-34938496",
-     "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article34804295.ece/ALTERNATES/s615/0_GettyImages-2256708209.jpg",
+     "source": "Messenger Newspapers",
+     "domain": "messengernewspapers.co.uk",
+     "url": "https://www.messengernewspapers.co.uk/news/26755454.latest-trafford-planning-applications-across-borough/?ref=rss",
+     "image": "https://www.messengernewspapers.co.uk/resources/images/19248239/",
      "image_external": true,
      "scope": "local"
     },
     {
-     "title": "Police want to speak to this man about a bike theft at Stretford Mall",
+     "title": "Cars stuck behind broken down DPD van in Stretford for over FIVE hours as drivers say they're 'fed up'",
      "excerpt": "",
-     "date": "23 Nov 2026",
+     "date": "28 Nov 2026",
      "tag": "Nearby · Stretford",
      "tone": "neutral",
-     "source": "Messenger Newspapers",
-     "domain": "messengernewspapers.co.uk",
-     "url": "https://www.messengernewspapers.co.uk/news/26752348.police-appeal-following-bike-theft-stretford-mall/?ref=rss",
-     "image": "https://www.messengernewspapers.co.uk/resources/images/21750133/",
+     "source": "Manchester Evening News – Trafford",
+     "domain": "manchestereveningnews.co.uk",
+     "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/cars-stuck-behind-broken-down-34981179",
+     "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article34981173.ece/ALTERNATES/s615/0_AMR_MEN_281126_DPD_03jpeg.jpg",
      "image_external": true,
      "scope": "nearby",
      "near": "Stretford"
     },
     {
-     "title": "Don Toliver Co-op Live incident LIVE as police issue new statement as 89 people treated after suspected tear gas released",
+     "title": "Stretford residents celebrate winning £1,000 in daily Postcode Lottery draw",
      "excerpt": "",
-     "date": "23 Nov 2026",
+     "date": "27 Nov 2026",
+     "tag": "Nearby · Stretford",
+     "tone": "neutral",
+     "source": "Messenger Newspapers",
+     "domain": "messengernewspapers.co.uk",
+     "url": "https://www.messengernewspapers.co.uk/news/26768370.stretford-residents-win-1-000-postcode-lottery-prize/?ref=rss",
+     "image": "https://www.messengernewspapers.co.uk/resources/images/21771547/",
+     "image_external": true,
+     "scope": "nearby",
+     "near": "Stretford"
+    },
+    {
+     "title": "New curriculum will prepare 'children for the future', minister tells MPs",
+     "excerpt": "",
+     "date": "30 Nov 2026",
      "tag": "Greater Manchester",
      "tone": "neutral",
-     "source": "Manchester Evening News – Greater Manchester",
-     "domain": "manchestereveningnews.co.uk",
-     "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/don-toliver-incident-live-co-34951457",
-     "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article34952006.ece/ALTERNATES/s615/0_WhatsApp-Image-2026-11-23-at-081647-1jpeg.jpg",
+     "source": "BBC News – Manchester",
+     "domain": "bbc.co.uk",
+     "url": "https://www.bbc.co.uk/news/articles/cqn8340xvvxlo?at_medium=RSS&at_campaign=rss",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/09c1/live/f9ad9c50-ece0-11f1-bea7-dbdff43ac2cf.jpg",
      "image_external": true,
      "scope": "nearby"
     },
     {
-     "title": "Manchester trial RECAP as accused man admits raping woman drugged by her husband",
+     "title": "Man City contact Pro Ref over incidents v Arsenal",
      "excerpt": "",
-     "date": "23 Nov 2026",
+     "date": "30 Nov 2026",
      "tag": "Greater Manchester",
      "tone": "neutral",
-     "source": "Manchester Evening News – Greater Manchester",
-     "domain": "manchestereveningnews.co.uk",
-     "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/manchester-trial-live-nine-men-34843691",
-     "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article34891708.ece/ALTERNATES/s615/0_Courtcomp1.jpg",
-     "image_external": true,
-     "scope": "nearby"
-    },
-    {
-     "title": "Husband who drugged and raped his wife was 'looking for some extra fun and games', jury hears",
-     "excerpt": "",
-     "date": "23 Nov 2026",
-     "tag": "Greater Manchester",
-     "tone": "neutral",
-     "source": "Manchester Evening News – Greater Manchester",
-     "domain": "manchestereveningnews.co.uk",
-     "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/husband-who-drugged-raped-wife-34955170",
-     "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article34892535.ece/ALTERNATES/s615/0_Accused-drug-rape-plotter-asked-husband-to-cam-live-the-sex-abuse-of-wife-jury-told.jpg",
+     "source": "BBC News – Manchester",
+     "domain": "bbc.co.uk",
+     "url": "https://www.bbc.co.uk/sport/football/articles/c68x019reje4o?at_medium=RSS&at_campaign=rss",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/23e4/live/af6a6be0-ece1-11f1-bea7-dbdff43ac2cf.jpg",
      "image_external": true,
      "scope": "nearby"
     }
    ],
-   "period": "Publisher feeds checked 2026-11-23",
+   "period": "Publisher feeds checked 2026-11-30",
    "geography": "Urmston",
    "source": {
     "name": "Local publisher RSS feeds",
@@ -1138,6 +1139,30 @@
     "trams": [],
     "buses": [
      {
+      "number": "23",
+      "from": "Stockport",
+      "to": "Trafford Centre",
+      "via": [],
+      "operators": [
+       "Bee Network"
+      ],
+      "trips": 857,
+      "school": false
+     },
+     {
+      "number": "25",
+      "from": "Stockport",
+      "to": "Trafford Centre",
+      "via": [
+       "Chorlton"
+      ],
+      "operators": [
+       "Bee Network"
+      ],
+      "trips": 661,
+      "school": false
+     },
+     {
       "number": "245",
       "from": "Trafford Centre",
       "to": "Altrincham",
@@ -1196,17 +1221,6 @@
       "school": false
      },
      {
-      "number": "23",
-      "from": "Stockport",
-      "to": "Trafford Centre",
-      "via": [],
-      "operators": [
-       "Bee Network"
-      ],
-      "trips": 226,
-      "school": false
-     },
-     {
       "number": "248",
       "from": "Eccles",
       "to": "Manchester Airport",
@@ -1215,19 +1229,6 @@
        "Bee Network"
       ],
       "trips": 212,
-      "school": false
-     },
-     {
-      "number": "25",
-      "from": "Stockport",
-      "to": "Trafford Centre",
-      "via": [
-       "Chorlton"
-      ],
-      "operators": [
-       "Bee Network"
-      ],
-      "trips": 168,
       "school": false
      },
      {
@@ -1240,7 +1241,7 @@
       "operators": [
        "Bee Network"
       ],
-      "trips": 60,
+      "trips": 45,
       "school": false
      },
      {
@@ -1279,17 +1280,6 @@
       "school": false
      },
      {
-      "number": "789",
-      "from": "Blessed Thomas Holford College",
-      "to": "Lostock",
-      "via": [],
-      "operators": [
-       "Bee Network"
-      ],
-      "trips": 8,
-      "school": true
-     },
-     {
       "number": "757",
       "from": "Eccles",
       "to": "Loreto Grammar School",
@@ -1301,38 +1291,14 @@
       "school": true
      },
      {
-      "number": "744",
-      "from": "Loreto College",
-      "to": "Eccles",
+      "number": "789",
+      "from": "Lostock",
+      "to": "Blessed Thomas Holford College",
       "via": [],
       "operators": [
        "Bee Network"
       ],
-      "trips": 4,
-      "school": true
-     },
-     {
-      "number": "785",
-      "from": "Hulme",
-      "to": "St Antonys RC College",
-      "via": [
-       "Stretford"
-      ],
-      "operators": [
-       "Bee Network"
-      ],
-      "trips": 4,
-      "school": true
-     },
-     {
-      "number": "795",
-      "from": "Cadishead",
-      "to": "Wellacre Academy",
-      "via": [],
-      "operators": [
-       "Bee Network"
-      ],
-      "trips": 4,
+      "trips": 6,
       "school": true
      },
      {
@@ -1368,6 +1334,41 @@
        "Bee Network"
       ],
       "trips": 4,
+      "school": true
+     },
+     {
+      "number": "744",
+      "from": "Loreto College",
+      "to": "Eccles",
+      "via": [],
+      "operators": [
+       "Bee Network"
+      ],
+      "trips": 2,
+      "school": true
+     },
+     {
+      "number": "785",
+      "from": "Hulme",
+      "to": "St Antonys RC College",
+      "via": [
+       "Stretford"
+      ],
+      "operators": [
+       "Bee Network"
+      ],
+      "trips": 2,
+      "school": true
+     },
+     {
+      "number": "795",
+      "from": "Cadishead",
+      "to": "Wellacre Academy",
+      "via": [],
+      "operators": [
+       "Bee Network"
+      ],
+      "trips": 2,
       "school": true
      }
     ],
@@ -1431,7 +1432,7 @@
     "tram_map": "https://tfgm.com/ways-to-travel/tram/network-map",
     "rail_reviewed": "2026-10-12"
    },
-   "period": "Timetable downloaded 2026-11-23",
+   "period": "Timetable downloaded 2026-11-30",
    "geography": "Stops within 1 km of the centre of Urmston",
    "source": {
     "name": "TfGM bus and Metrolink timetables (GTFS)",
@@ -1581,5 +1582,5 @@
    "note": "Access to jobs, education, healthcare, shops and leisure by walking, cycling, public transport and driving."
   }
  },
- "updated": "2026-11-23"
+ "updated": "2026-11-30"
 }

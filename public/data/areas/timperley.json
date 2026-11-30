@@ -529,15 +529,15 @@
   },
   "earnings": {
    "value": {
-    "annual": 42973,
-    "previous": 39369,
-    "change_pct": 9.2,
+    "annual": 46055,
+    "previous": 43187,
+    "change_pct": 6.6,
     "comparison": {
-     "Greater Manchester": 36497,
-     "England": 39243
+     "Greater Manchester": 38176,
+     "England": 41140
     }
    },
-   "period": "2025 (ASHE, April; provisional)",
+   "period": "2026 (ASHE, April; provisional)",
    "geography": "Trafford residents (borough-wide)",
    "source": {
     "name": "ONS Annual Survey of Hours and Earnings (Nomis)",
@@ -677,19 +677,6 @@
      "scope": "local"
     },
     {
-     "title": "Full details of huge plans for Old Trafford, Stretford, Urmston, Altrincham, Sale and Timperley",
-     "excerpt": "",
-     "date": "20 Nov 2026",
-     "tag": "Planning",
-     "tone": "accent",
-     "source": "Manchester Evening News – Trafford",
-     "domain": "manchestereveningnews.co.uk",
-     "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/full-details-huge-plans-old-34938496",
-     "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article34804295.ece/ALTERNATES/s615/0_GettyImages-2256708209.jpg",
-     "image_external": true,
-     "scope": "local"
-    },
-    {
      "title": "Councillors to vote on calls to scrap planned Timperley parking charges",
      "excerpt": "",
      "date": "18 Nov 2026",
@@ -703,62 +690,62 @@
      "scope": "local"
     },
     {
-     "title": "Potential Altrincham Grammar School for Girls admissions policy change sparks concern",
+     "title": "Protected in Altrincham: Is your prestige car properly insured?",
      "excerpt": "",
-     "date": "21 Nov 2026",
+     "date": "30 Nov 2026",
      "tag": "Nearby · Altrincham",
      "tone": "neutral",
-     "source": "Manchester Evening News – Trafford",
-     "domain": "manchestereveningnews.co.uk",
-     "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/potential-altrincham-grammar-school-girls-34945355",
-     "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article33003112.ece/ALTERNATES/s615/1_200825grammarschools5.jpg",
+     "source": "Altrincham Today",
+     "domain": "altrincham.todaynews.co.uk",
+     "url": "https://altrincham.todaynews.co.uk/columns/2026/11/30/protected-in-altrincham-is-your-prestige-car-properly-insured/",
+     "image": "https://storage.ghost.io/c/09/ce/09cee984-fa22-44f2-a16f-e4d816e662de/content/images/2026/11/Stuart-Siddall-7-2--1--1.jpg",
      "image_external": true,
      "scope": "nearby",
      "near": "Altrincham"
     },
     {
-     "title": "Man in his 70s seriously injured after crash between car and pedestrian in Altrincham",
+     "title": "Altrincham FC offers free match tickets to men struggling with mental health",
      "excerpt": "",
-     "date": "20 Nov 2026",
+     "date": "29 Nov 2026",
      "tag": "Nearby · Altrincham",
      "tone": "neutral",
      "source": "Messenger Newspapers",
      "domain": "messengernewspapers.co.uk",
-     "url": "https://www.messengernewspapers.co.uk/news/26749608.man-70s-seriously-injured-following-altrincham-crash/?ref=rss",
-     "image": "https://www.messengernewspapers.co.uk/resources/images/21745791/",
+     "url": "https://www.messengernewspapers.co.uk/news/26765154.altrincham-fc-offers-free-tickets-support-mens-health/?ref=rss",
+     "image": "https://www.messengernewspapers.co.uk/resources/images/21767173/",
      "image_external": true,
      "scope": "nearby",
      "near": "Altrincham"
     },
     {
-     "title": "Woman fined £1,000 after being caught fly-tipping in Hale",
+     "title": "Bomb squad in Sale RECAP as emergency services cordon off street and homes evacuated",
      "excerpt": "",
-     "date": "17 Nov 2026",
-     "tag": "Nearby · Hale",
+     "date": "24 Nov 2026",
+     "tag": "Nearby · Sale",
      "tone": "neutral",
-     "source": "Altrincham Today",
-     "domain": "altrincham.todaynews.co.uk",
-     "url": "https://altrincham.todaynews.co.uk/news/2026/11/17/woman-fined-1-000-after-being-caught-fly-tipping-in-hale/",
-     "image": "https://storage.ghost.io/c/09/ce/09cee984-fa22-44f2-a16f-e4d816e662de/content/images/2026/11/flytip-1.jpg",
+     "source": "Manchester Evening News – Sale",
+     "domain": "manchestereveningnews.co.uk",
+     "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/bomb-squad-sale-live-emergency-34960461",
+     "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article34960885.ece/ALTERNATES/s615/0_Image_7A76F5AA-738D-46D9-A9A8-84DE42A0A3D7jpeg.jpg",
      "image_external": true,
      "scope": "nearby",
-     "near": "Hale"
+     "near": "Sale"
     },
     {
-     "title": "Don Toliver Co-op Live incident LIVE as police issue new statement as 89 people treated after suspected tear gas released",
+     "title": "New curriculum will prepare 'children for the future', minister tells MPs",
      "excerpt": "",
-     "date": "23 Nov 2026",
+     "date": "30 Nov 2026",
      "tag": "Greater Manchester",
      "tone": "neutral",
-     "source": "Manchester Evening News – Greater Manchester",
-     "domain": "manchestereveningnews.co.uk",
-     "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/don-toliver-incident-live-co-34951457",
-     "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article34952006.ece/ALTERNATES/s615/0_WhatsApp-Image-2026-11-23-at-081647-1jpeg.jpg",
+     "source": "BBC News – Manchester",
+     "domain": "bbc.co.uk",
+     "url": "https://www.bbc.co.uk/news/articles/cqn8340xvvxlo?at_medium=RSS&at_campaign=rss",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/09c1/live/f9ad9c50-ece0-11f1-bea7-dbdff43ac2cf.jpg",
      "image_external": true,
      "scope": "nearby"
     }
    ],
-   "period": "Publisher feeds checked 2026-11-23",
+   "period": "Publisher feeds checked 2026-11-30",
    "geography": "Timperley",
    "source": {
     "name": "Local publisher RSS feeds",
@@ -770,7 +757,6 @@
     "Altrincham Today",
     "Messenger Newspapers",
     "Manchester Evening News – Trafford",
-    "Manchester Evening News – Altrincham",
     "Manchester Evening News – Sale",
     "Manchester Evening News – Greater Manchester",
     "BBC News – Manchester"
@@ -789,10 +775,6 @@
      "url": "https://www.manchestereveningnews.co.uk/all-about/trafford?service=rss"
     },
     {
-     "name": "Manchester Evening News – Altrincham",
-     "url": "https://www.manchestereveningnews.co.uk/all-about/altrincham?service=rss"
-    },
-    {
      "name": "Manchester Evening News – Sale",
      "url": "https://www.manchestereveningnews.co.uk/all-about/sale?service=rss"
     },
@@ -806,7 +788,7 @@
     }
    ],
    "scope": "local",
-   "local_count": 3,
+   "local_count": 2,
    "nearby_count": 4,
    "note": "Headlines and links only; RSS images are referenced from the publisher when supplied and are not copied."
   },
@@ -1161,7 +1143,7 @@
       "operators": [
        "Bee Network"
       ],
-      "trips": 464,
+      "trips": 1100,
       "school": false
      },
      {
@@ -1220,17 +1202,6 @@
       "school": false
      },
      {
-      "number": "755",
-      "from": "Northern Moor",
-      "to": "Altrincham Schools",
-      "via": [],
-      "operators": [
-       "Bee Network"
-      ],
-      "trips": 4,
-      "school": false
-     },
-     {
       "number": "730",
       "from": "Levenshulme",
       "to": "Altrincham Schools",
@@ -1275,8 +1246,8 @@
       "school": false
      },
      {
-      "number": "754",
-      "from": "East Didsbury",
+      "number": "755",
+      "from": "Northern Moor",
       "to": "Altrincham Schools",
       "via": [],
       "operators": [
@@ -1297,26 +1268,15 @@
       "school": false
      },
      {
-      "number": "760",
-      "from": "Altrincham Grammar School for Boys",
-      "to": "Loreto Gramma",
+      "number": "754",
+      "from": "East Didsbury",
+      "to": "Altrincham Schools",
       "via": [],
       "operators": [
        "Bee Network"
       ],
-      "trips": 4,
-      "school": true
-     },
-     {
-      "number": "779",
-      "from": "Altrincham College of Arts",
-      "to": "Wythenshawe",
-      "via": [],
-      "operators": [
-       "Bee Network"
-      ],
-      "trips": 4,
-      "school": true
+      "trips": 1,
+      "school": false
      },
      {
       "number": "737",
@@ -1386,19 +1346,30 @@
      },
      {
       "number": "773",
-      "from": "Hale",
-      "to": "Altrincham College of Arts",
+      "from": "Altrincham College",
+      "to": "Bowdon",
       "via": [],
       "operators": [
        "Bee Network"
       ],
-      "trips": 4,
+      "trips": 3,
       "school": true
      },
      {
-      "number": "780",
-      "from": "Sale Grammar School",
-      "to": "Hale Barns",
+      "number": "760",
+      "from": "Altrincham Grammar School for Boys",
+      "to": "Loreto Gramma",
+      "via": [],
+      "operators": [
+       "Bee Network"
+      ],
+      "trips": 2,
+      "school": true
+     },
+     {
+      "number": "779",
+      "from": "Altrincham College of Arts",
+      "to": "Wythenshawe",
       "via": [],
       "operators": [
        "Bee Network"
@@ -1415,6 +1386,17 @@
        "Bee Network"
       ],
       "trips": 2,
+      "school": true
+     },
+     {
+      "number": "780",
+      "from": "Sale Grammar School",
+      "to": "Hale Barns",
+      "via": [],
+      "operators": [
+       "Bee Network"
+      ],
+      "trips": 1,
       "school": true
      }
     ],
@@ -1481,7 +1463,7 @@
     "tram_map": "https://tfgm.com/ways-to-travel/tram/network-map",
     "rail_reviewed": "2026-10-12"
    },
-   "period": "Timetable downloaded 2026-11-23",
+   "period": "Timetable downloaded 2026-11-30",
    "geography": "Stops within 1 km of the centre of Timperley",
    "source": {
     "name": "TfGM bus and Metrolink timetables (GTFS)",
@@ -1635,5 +1617,5 @@
    "note": "Access to jobs, education, healthcare, shops and leisure by walking, cycling, public transport and driving."
   }
  },
- "updated": "2026-11-23"
+ "updated": "2026-11-30"
 }

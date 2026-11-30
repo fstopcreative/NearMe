@@ -495,15 +495,15 @@
   },
   "earnings": {
    "value": {
-    "annual": 42973,
-    "previous": 39369,
-    "change_pct": 9.2,
+    "annual": 46055,
+    "previous": 43187,
+    "change_pct": 6.6,
     "comparison": {
-     "Greater Manchester": 36497,
-     "England": 39243
+     "Greater Manchester": 38176,
+     "England": 41140
     }
    },
-   "period": "2025 (ASHE, April; provisional)",
+   "period": "2026 (ASHE, April; provisional)",
    "geography": "Trafford residents (borough-wide)",
    "source": {
     "name": "ONS Annual Survey of Hours and Earnings (Nomis)",
@@ -630,73 +630,63 @@
   "news": {
    "value": [
     {
-     "title": "Growing concerns for missing man last seen in Flixton",
+     "title": "Manchester United incident RECAP as police at Carrington training centre after fans protest - updates",
      "excerpt": "",
-     "date": "23 Nov 2026",
-     "tag": "Local news",
-     "tone": "neutral",
-     "source": "Messenger Newspapers",
-     "domain": "messengernewspapers.co.uk",
-     "url": "https://www.messengernewspapers.co.uk/news/26752399.police-appeal-missing-man-last-seen-flixton/?ref=rss",
-     "image": "https://www.messengernewspapers.co.uk/resources/images/21750202/",
-     "image_external": true,
-     "scope": "local"
-    },
-    {
-     "title": "Full details of huge plans for Old Trafford, Stretford, Urmston, Altrincham, Sale and Timperley",
-     "excerpt": "",
-     "date": "20 Nov 2026",
-     "tag": "Nearby · Urmston",
+     "date": "29 Nov 2026",
+     "tag": "Nearby · Carrington",
      "tone": "neutral",
      "source": "Manchester Evening News – Trafford",
      "domain": "manchestereveningnews.co.uk",
-     "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/full-details-huge-plans-old-34938496",
-     "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article34804295.ece/ALTERNATES/s615/0_GettyImages-2256708209.jpg",
+     "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/manchester-united-incident-live-carrington-34982785",
+     "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article34982885.ece/ALTERNATES/s615/0_WhatsApp-Image-2026-11-29-at-140806jpeg.jpg",
+     "image_external": true,
+     "scope": "nearby",
+     "near": "Carrington"
+    },
+    {
+     "title": "Police descend on Manchester United training ground as protest gathers outside Carrington complex",
+     "excerpt": "",
+     "date": "29 Nov 2026",
+     "tag": "Nearby · Carrington",
+     "tone": "neutral",
+     "source": "Manchester Evening News – Trafford",
+     "domain": "manchestereveningnews.co.uk",
+     "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/police-descend-manchester-united-training-34983037",
+     "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article34982942.ece/ALTERNATES/s615/1_JRP_MEN_291126_united_005JPG.jpg",
+     "image_external": true,
+     "scope": "nearby",
+     "near": "Carrington"
+    },
+    {
+     "title": "Trafford pupils launch new campaign to inspire young people into careers",
+     "excerpt": "",
+     "date": "28 Nov 2026",
+     "tag": "Nearby · Urmston",
+     "tone": "neutral",
+     "source": "Messenger Newspapers",
+     "domain": "messengernewspapers.co.uk",
+     "url": "https://www.messengernewspapers.co.uk/news/26760342.trafford-pupils-launch-campaign-inspire-young-people/?ref=rss",
+     "image": "https://www.messengernewspapers.co.uk/resources/images/21761039/",
      "image_external": true,
      "scope": "nearby",
      "near": "Urmston"
     },
     {
-     "title": "Potential Altrincham Grammar School for Girls admissions policy change sparks concern",
+     "title": "Cinema changes, home extensions and tree felling in Trafford planning roundup",
      "excerpt": "",
-     "date": "21 Nov 2026",
-     "tag": "Nearby news",
+     "date": "27 Nov 2026",
+     "tag": "Nearby · Urmston",
      "tone": "neutral",
-     "source": "Manchester Evening News – Urmston",
-     "domain": "manchestereveningnews.co.uk",
-     "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/potential-altrincham-grammar-school-girls-34945355",
-     "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article33003112.ece/ALTERNATES/s615/1_200825grammarschools5.jpg",
+     "source": "Messenger Newspapers",
+     "domain": "messengernewspapers.co.uk",
+     "url": "https://www.messengernewspapers.co.uk/news/26755454.latest-trafford-planning-applications-across-borough/?ref=rss",
+     "image": "https://www.messengernewspapers.co.uk/resources/images/19248239/",
      "image_external": true,
-     "scope": "nearby"
-    },
-    {
-     "title": "Don Toliver Co-op Live incident LIVE as police issue new statement as 89 people treated after suspected tear gas released",
-     "excerpt": "",
-     "date": "23 Nov 2026",
-     "tag": "Greater Manchester",
-     "tone": "neutral",
-     "source": "Manchester Evening News – Greater Manchester",
-     "domain": "manchestereveningnews.co.uk",
-     "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/don-toliver-incident-live-co-34951457",
-     "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article34952006.ece/ALTERNATES/s615/0_WhatsApp-Image-2026-11-23-at-081647-1jpeg.jpg",
-     "image_external": true,
-     "scope": "nearby"
-    },
-    {
-     "title": "Manchester trial RECAP as accused man admits raping woman drugged by her husband",
-     "excerpt": "",
-     "date": "23 Nov 2026",
-     "tag": "Greater Manchester",
-     "tone": "neutral",
-     "source": "Manchester Evening News – Greater Manchester",
-     "domain": "manchestereveningnews.co.uk",
-     "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/manchester-trial-live-nine-men-34843691",
-     "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article34891708.ece/ALTERNATES/s615/0_Courtcomp1.jpg",
-     "image_external": true,
-     "scope": "nearby"
+     "scope": "nearby",
+     "near": "Urmston"
     }
    ],
-   "period": "Publisher feeds checked 2026-11-23",
+   "period": "Publisher feeds checked 2026-11-30",
    "geography": "Flixton",
    "source": {
     "name": "Local publisher RSS feeds",
@@ -709,9 +699,7 @@
     "Manchester Evening News – Trafford",
     "Manchester Evening News – Urmston",
     "Manchester Evening News – Sale",
-    "Altrincham Today",
-    "Manchester Evening News – Greater Manchester",
-    "BBC News – Manchester"
+    "Altrincham Today"
    ],
    "feed_links": [
     {
@@ -733,18 +721,10 @@
     {
      "name": "Altrincham Today",
      "url": "https://altrincham.todaynews.co.uk/feed/"
-    },
-    {
-     "name": "Manchester Evening News – Greater Manchester",
-     "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/?service=rss"
-    },
-    {
-     "name": "BBC News – Manchester",
-     "url": "https://feeds.bbci.co.uk/news/england/manchester/rss.xml"
     }
    ],
-   "scope": "local",
-   "local_count": 1,
+   "scope": "nearby",
+   "local_count": 0,
    "nearby_count": 4,
    "note": "Headlines and links only; RSS images are referenced from the publisher when supplied and are not copied."
   },
@@ -1171,24 +1151,13 @@
      },
      {
       "number": "789",
-      "from": "Blessed Thomas Holford College",
-      "to": "Lostock",
+      "from": "Lostock",
+      "to": "Blessed Thomas Holford College",
       "via": [],
       "operators": [
        "Bee Network"
       ],
-      "trips": 8,
-      "school": true
-     },
-     {
-      "number": "795",
-      "from": "Cadishead",
-      "to": "Wellacre Academy",
-      "via": [],
-      "operators": [
-       "Bee Network"
-      ],
-      "trips": 4,
+      "trips": 6,
       "school": true
      },
      {
@@ -1213,6 +1182,17 @@
        "Bee Network"
       ],
       "trips": 4,
+      "school": true
+     },
+     {
+      "number": "795",
+      "from": "Cadishead",
+      "to": "Wellacre Academy",
+      "via": [],
+      "operators": [
+       "Bee Network"
+      ],
+      "trips": 2,
       "school": true
      }
     ],
@@ -1276,7 +1256,7 @@
     "tram_map": "https://tfgm.com/ways-to-travel/tram/network-map",
     "rail_reviewed": "2026-10-12"
    },
-   "period": "Timetable downloaded 2026-11-23",
+   "period": "Timetable downloaded 2026-11-30",
    "geography": "Stops within 1 km of the centre of Flixton",
    "source": {
     "name": "TfGM bus and Metrolink timetables (GTFS)",
@@ -1424,5 +1404,5 @@
    "note": "Access to jobs, education, healthcare, shops and leisure by walking, cycling, public transport and driving."
   }
  },
- "updated": "2026-11-23"
+ "updated": "2026-11-30"
 }

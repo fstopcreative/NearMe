@@ -625,15 +625,15 @@
   },
   "earnings": {
    "value": {
-    "annual": 39318,
-    "previous": 37533,
-    "change_pct": 4.8,
+    "annual": 41289,
+    "previous": 39620,
+    "change_pct": 4.2,
     "comparison": {
-     "Greater Manchester": 36497,
-     "England": 39243
+     "Greater Manchester": 38176,
+     "England": 41140
     }
    },
-   "period": "2025 (ASHE, April; provisional)",
+   "period": "2026 (ASHE, April; provisional)",
    "geography": "Stockport residents (borough-wide)",
    "source": {
     "name": "ONS Annual Survey of Hours and Earnings (Nomis)",
@@ -760,111 +760,111 @@
   "news": {
    "value": [
     {
-     "title": "The award-winning Stockport pub that was saved after 'years of decline' named one of the country's best",
+     "title": "Stockport’s ’best kept secret’ which is now expanding across Greater Manchester",
      "excerpt": "",
-     "date": "23 Nov 2026",
-     "tag": "Local news",
-     "tone": "neutral",
+     "date": "29 Nov 2026",
+     "tag": "Planning",
+     "tone": "accent",
      "source": "Manchester Evening News – Stockport",
      "domain": "manchestereveningnews.co.uk",
-     "url": "https://www.manchestereveningnews.co.uk/whats-on/food-drink-news/award-winning-stockport-pub-saved-34953388",
-     "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article33366845.ece/ALTERNATES/s615/0_Daily-Mirror-from-News-Story.jpg",
+     "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/stockports-best-kept-secret-now-34970369",
+     "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article34970619.ece/ALTERNATES/s615/0_Vernon-Building-Society.jpg",
      "image_external": true,
      "scope": "local"
     },
     {
-     "title": "The leafy Stockport village that has everything going for it, even a nod to Portugal",
+     "title": "Stockport husband and wife give evidence after he drugged and raped her for 20 years - everything heard in trial's bombshell fourth week",
      "excerpt": "",
-     "date": "22 Nov 2026",
+     "date": "29 Nov 2026",
      "tag": "Local news",
      "tone": "neutral",
      "source": "Manchester Evening News – Stockport",
      "domain": "manchestereveningnews.co.uk",
-     "url": "https://www.manchestereveningnews.co.uk/whats-on/food-drink-news/leafy-stockport-village-everything-going-34937490",
-     "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article34937593.ece/ALTERNATES/s615/1_Monicos-Deli.jpg",
+     "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/stockport-husband-wife-give-evidence-34975548",
+     "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article34972510.ece/ALTERNATES/s615/1_Stockport_Trial_Blog_Image2.jpg",
      "image_external": true,
      "scope": "local"
     },
     {
-     "title": "The 'new Berlin', now compared to Brooklyn - why Stockport is one of the happiest places to live in Britain",
+     "title": "Stockport teacher named one of the best new teachers in the country",
      "excerpt": "",
-     "date": "21 Nov 2026",
+     "date": "27 Nov 2026",
      "tag": "Local news",
      "tone": "neutral",
      "source": "Manchester Evening News – Stockport",
      "domain": "manchestereveningnews.co.uk",
-     "url": "https://www.manchestereveningnews.co.uk/whats-on/whats-on-news/new-berlin-now-compared-brooklyn-34940930",
-     "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article34941610.ece/ALTERNATES/s615/1_Stcokport-Voxes.jpg",
+     "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/stockport-teacher-named-one-best-34978418",
+     "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article34979182.ece/ALTERNATES/s615/0_IMG_3470jfif.jpg",
      "image_external": true,
      "scope": "local"
     },
     {
-     "title": "Arrest made as rival protesters clash in violent scenes outside Stockport town hall",
+     "title": "Neighbours 'hassled by terrible idea' at the Stockport car park that made just £445",
      "excerpt": "",
-     "date": "20 Nov 2026",
+     "date": "26 Nov 2026",
      "tag": "Local news",
      "tone": "neutral",
      "source": "Manchester Evening News – Stockport",
      "domain": "manchestereveningnews.co.uk",
-     "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/arrest-made-rival-protesters-clash-34945566",
-     "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article34945623.ece/ALTERNATES/s615/0_image-18.png",
+     "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/neighbours-hassled-terrible-idea-stockport-34972683",
+     "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article34972693.ece/ALTERNATES/s615/0_Margaret-Street-car-park-in-Stockport.jpg",
      "image_external": true,
      "scope": "local"
     },
     {
-     "title": "Don Toliver Co-op Live incident LIVE as police issue new statement as 89 people treated after suspected tear gas released",
+     "title": "New curriculum will prepare 'children for the future', minister tells MPs",
      "excerpt": "",
-     "date": "23 Nov 2026",
+     "date": "30 Nov 2026",
      "tag": "Greater Manchester",
      "tone": "neutral",
-     "source": "Manchester Evening News – Greater Manchester",
-     "domain": "manchestereveningnews.co.uk",
-     "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/don-toliver-incident-live-co-34951457",
-     "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article34952006.ece/ALTERNATES/s615/0_WhatsApp-Image-2026-11-23-at-081647-1jpeg.jpg",
+     "source": "BBC News – Manchester",
+     "domain": "bbc.co.uk",
+     "url": "https://www.bbc.co.uk/news/articles/cqn8340xvvxlo?at_medium=RSS&at_campaign=rss",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/09c1/live/f9ad9c50-ece0-11f1-bea7-dbdff43ac2cf.jpg",
      "image_external": true,
      "scope": "nearby"
     },
     {
-     "title": "Husband who drugged and raped his wife was 'looking for some extra fun and games', jury hears",
+     "title": "Man City contact Pro Ref over incidents v Arsenal",
      "excerpt": "",
-     "date": "23 Nov 2026",
+     "date": "30 Nov 2026",
      "tag": "Greater Manchester",
      "tone": "neutral",
-     "source": "Manchester Evening News – Greater Manchester",
-     "domain": "manchestereveningnews.co.uk",
-     "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/husband-who-drugged-raped-wife-34955170",
-     "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article34892535.ece/ALTERNATES/s615/0_Accused-drug-rape-plotter-asked-husband-to-cam-live-the-sex-abuse-of-wife-jury-told.jpg",
+     "source": "BBC News – Manchester",
+     "domain": "bbc.co.uk",
+     "url": "https://www.bbc.co.uk/sport/football/articles/c68x019reje4o?at_medium=RSS&at_campaign=rss",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/23e4/live/af6a6be0-ece1-11f1-bea7-dbdff43ac2cf.jpg",
      "image_external": true,
      "scope": "nearby"
     },
     {
-     "title": "Metrolink stop at Piccadilly could be 'relocated' as transport bosses plan for underground station decision",
+     "title": "‘Huge moment’ as Whistl banned from using trucks at controversial Astley warehouse site",
      "excerpt": "",
-     "date": "23 Nov 2026",
+     "date": "30 Nov 2026",
      "tag": "Greater Manchester",
      "tone": "neutral",
      "source": "Manchester Evening News – Greater Manchester",
      "domain": "manchestereveningnews.co.uk",
-     "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/metrolink-stop-piccadilly-could-relocated-34955703",
-     "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article34955756.ece/ALTERNATES/s615/1_JS425124817.jpg",
+     "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/huge-moment-whistl-banned-using-34988347",
+     "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article34988309.ece/ALTERNATES/s615/1_whistl-65.jpg",
      "image_external": true,
      "scope": "nearby"
     },
     {
-     "title": "Old Trafford and Etihad Stadium could host Women's World Cup matches in 2035",
+     "title": "M602 incident LIVE as car smashes through flyover barriers and plunges into street below",
      "excerpt": "",
-     "date": "23 Nov 2026",
+     "date": "30 Nov 2026",
      "tag": "Greater Manchester",
      "tone": "neutral",
-     "source": "Manchester Evening News – Trafford",
+     "source": "Manchester Evening News – Greater Manchester",
      "domain": "manchestereveningnews.co.uk",
-     "url": "https://www.manchestereveningnews.co.uk/whats-on/whats-on-news/old-trafford-etihad-stadium-could-34955603",
-     "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article34955628.ece/ALTERNATES/s615/0_JS419214039.jpg",
+     "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/m602-incident-live-car-smashes-34988046",
+     "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article34988315.ece/ALTERNATES/s615/0_Screenshot-2026-11-30-164803.png",
      "image_external": true,
      "scope": "nearby"
     }
    ],
-   "period": "Publisher feeds checked 2026-11-23",
+   "period": "Publisher feeds checked 2026-11-30",
    "geography": "Stockport",
    "source": {
     "name": "Local publisher RSS feeds",
@@ -1245,7 +1245,42 @@
       "operators": [
        "Bee Network"
       ],
-      "trips": 1612,
+      "trips": 6101,
+      "school": false
+     },
+     {
+      "number": "11",
+      "from": "Stockport",
+      "to": "Altrincham",
+      "via": [],
+      "operators": [
+       "Bee Network"
+      ],
+      "trips": 1114,
+      "school": false
+     },
+     {
+      "number": "25",
+      "from": "Stockport",
+      "to": "Trafford Centre",
+      "via": [
+       "Chorlton"
+      ],
+      "operators": [
+       "Bee Network"
+      ],
+      "trips": 669,
+      "school": false
+     },
+     {
+      "number": "197",
+      "from": "Manchester",
+      "to": "Stockport",
+      "via": [],
+      "operators": [
+       "Bee Network"
+      ],
+      "trips": 576,
       "school": false
      },
      {
@@ -1260,14 +1295,49 @@
       "school": false
      },
      {
-      "number": "11",
+      "number": "314",
       "from": "Stockport",
-      "to": "Altrincham",
+      "to": "Offerton Circular",
       "via": [],
       "operators": [
        "Bee Network"
       ],
-      "trips": 470,
+      "trips": 504,
+      "school": false
+     },
+     {
+      "number": "384",
+      "from": "Stockport",
+      "to": "Romiley-Marple Circular",
+      "via": [],
+      "operators": [
+       "Bee Network"
+      ],
+      "trips": 403,
+      "school": false
+     },
+     {
+      "number": "383",
+      "from": "Stockport",
+      "to": "Marple-Romiley Circular",
+      "via": [],
+      "operators": [
+       "Bee Network"
+      ],
+      "trips": 393,
+      "school": false
+     },
+     {
+      "number": "7",
+      "from": "Stockport",
+      "to": "Ashton-under-Lyne",
+      "via": [
+       "Gorton"
+      ],
+      "operators": [
+       "Bee Network"
+      ],
+      "trips": 390,
       "school": false
      },
      {
@@ -1282,6 +1352,28 @@
       "school": false
      },
      {
+      "number": "358",
+      "from": "Stockport",
+      "to": "Hayfield",
+      "via": [],
+      "operators": [
+       "Bee Network"
+      ],
+      "trips": 355,
+      "school": false
+     },
+     {
+      "number": "312",
+      "from": "Stockport",
+      "to": "Cheadle Circular",
+      "via": [],
+      "operators": [
+       "Bee Network"
+      ],
+      "trips": 314,
+      "school": false
+     },
+     {
       "number": "385",
       "from": "Stockport",
       "to": "Marple Bridge",
@@ -1292,34 +1384,7 @@
       "operators": [
        "Bee Network"
       ],
-      "trips": 249,
-      "school": false
-     },
-     {
-      "number": "7",
-      "from": "Stockport",
-      "to": "Ashton-under-Lyne",
-      "via": [
-       "Gorton"
-      ],
-      "operators": [
-       "Bee Network"
-      ],
-      "trips": 197,
-      "school": false
-     },
-     {
-      "number": "377",
-      "from": "Stockport",
-      "to": "Woodford",
-      "via": [
-       "Davenport",
-       "Bramhall"
-      ],
-      "operators": [
-       "Bee Network"
-      ],
-      "trips": 190,
+      "trips": 183,
       "school": false
      },
      {
@@ -1336,64 +1401,43 @@
       "school": false
      },
      {
-      "number": "25",
-      "from": "Stockport",
-      "to": "Trafford Centre",
+      "number": "391",
+      "from": "Macclesfield",
+      "to": "S",
       "via": [
-       "Chorlton"
+       "Kerridge",
+       "Bollington",
+       "Poynton"
       ],
       "operators": [
-       "Bee Network"
+       "Belle Vue"
       ],
-      "trips": 170,
+      "trips": 168,
       "school": false
      },
      {
-      "number": "197",
-      "from": "Manchester",
-      "to": "Stockport",
-      "via": [],
-      "operators": [
-       "Bee Network"
-      ],
-      "trips": 166,
-      "school": false
-     },
-     {
-      "number": "309",
+      "number": "377",
       "from": "Stockport",
-      "to": "Cheadle Heath circular",
+      "to": "Woodford",
       "via": [
-       "Cheadle"
-      ],
-      "operators": [
-       "Bee Network"
-      ],
-      "trips": 146,
-      "school": false
-     },
-     {
-      "number": "314",
-      "from": "Stockport",
-      "to": "Offerton Circular",
-      "via": [],
-      "operators": [
-       "Bee Network"
-      ],
-      "trips": 143,
-      "school": false
-     },
-     {
-      "number": "310",
-      "from": "Stockport",
-      "to": "Cheadle Heath circular",
-      "via": [
-       "Cheadle"
+       "Davenport",
+       "Bramhall"
       ],
       "operators": [
        "Bee Network"
       ],
       "trips": 141,
+      "school": false
+     },
+     {
+      "number": "374",
+      "from": "Stockport",
+      "to": "Hazel Grove Circular",
+      "via": [],
+      "operators": [
+       "Bee Network"
+      ],
+      "trips": 135,
       "school": false
      },
      {
@@ -1410,42 +1454,35 @@
       "school": false
      },
      {
-      "number": "384",
+      "number": "309",
       "from": "Stockport",
-      "to": "Romiley-Marple Circular",
-      "via": [],
+      "to": "Cheadle Heath circular",
+      "via": [
+       "Cheadle"
+      ],
       "operators": [
        "Bee Network"
       ],
-      "trips": 113,
+      "trips": 107,
       "school": false
      },
      {
-      "number": "383",
+      "number": "310",
       "from": "Stockport",
-      "to": "Marple-Romiley Circular",
-      "via": [],
+      "to": "Cheadle Heath circular",
+      "via": [
+       "Cheadle"
+      ],
       "operators": [
        "Bee Network"
       ],
-      "trips": 110,
+      "trips": 103,
       "school": false
      },
      {
-      "number": "358",
+      "number": "378",
       "from": "Stockport",
-      "to": "Hayfield",
-      "via": [],
-      "operators": [
-       "Bee Network"
-      ],
-      "trips": 99,
-      "school": false
-     },
-     {
-      "number": "312",
-      "from": "Stockport",
-      "to": "Cheadle Circular",
+      "to": "Cheadle Hulme Circular",
       "via": [],
       "operators": [
        "Bee Network"
@@ -1454,16 +1491,25 @@
       "school": false
      },
      {
-      "number": "364",
+      "number": "379",
       "from": "Stockport",
-      "to": "Hazel Grove circular",
-      "via": [
-       "Woodbank Park"
-      ],
+      "to": "Cheadle Hulme Circular",
+      "via": [],
       "operators": [
        "Bee Network"
       ],
-      "trips": 72,
+      "trips": 83,
+      "school": false
+     },
+     {
+      "number": "378A",
+      "from": "Stockport",
+      "to": "Grove Lane Circular",
+      "via": [],
+      "operators": [
+       "Bee Network"
+      ],
+      "trips": 81,
       "school": false
      },
      {
@@ -1478,29 +1524,27 @@
       "school": false
      },
      {
-      "number": "391",
-      "from": "Macclesfield",
-      "to": "S",
+      "number": "364",
+      "from": "Stockport",
+      "to": "Hazel Grove circular",
       "via": [
-       "Kerridge",
-       "Bollington",
-       "Poynton"
+       "Woodbank Park"
       ],
       "operators": [
-       "Belle Vue"
+       "Bee Network"
       ],
-      "trips": 55,
+      "trips": 54,
       "school": false
      },
      {
-      "number": "374",
-      "from": "Stockport",
-      "to": "Hazel Grove Circular",
+      "number": "191",
+      "from": "Manchester",
+      "to": "Hazel Grove",
       "via": [],
       "operators": [
        "Bee Network"
       ],
-      "trips": 38,
+      "trips": 51,
       "school": false
      },
      {
@@ -1512,28 +1556,6 @@
        "Bee Network"
       ],
       "trips": 37,
-      "school": false
-     },
-     {
-      "number": "378",
-      "from": "Stockport",
-      "to": "Cheadle Hulme Circular",
-      "via": [],
-      "operators": [
-       "Bee Network"
-      ],
-      "trips": 25,
-      "school": false
-     },
-     {
-      "number": "379",
-      "from": "Stockport",
-      "to": "Cheadle Hulme Circular",
-      "via": [],
-      "operators": [
-       "Bee Network"
-      ],
-      "trips": 24,
       "school": false
      },
      {
@@ -1550,25 +1572,14 @@
       "school": false
      },
      {
-      "number": "378A",
-      "from": "Stockport",
-      "to": "Grove Lane Circular",
+      "number": "X92",
+      "from": "Hazel Grove",
+      "to": "Manchester Express",
       "via": [],
       "operators": [
        "Bee Network"
       ],
-      "trips": 20,
-      "school": false
-     },
-     {
-      "number": "191",
-      "from": "Manchester",
-      "to": "Hazel Grove",
-      "via": [],
-      "operators": [
-       "Bee Network"
-      ],
-      "trips": 17,
+      "trips": 9,
       "school": false
      },
      {
@@ -1579,7 +1590,7 @@
       "operators": [
        "Bee Network"
       ],
-      "trips": 8,
+      "trips": 4,
       "school": false
      },
      {
@@ -1627,9 +1638,9 @@
       "school": false
      },
      {
-      "number": "X92",
-      "from": "Hazel Grove",
-      "to": "Manchester Express",
+      "number": "360",
+      "from": "Stockport",
+      "to": "Hayfield",
       "via": [],
       "operators": [
        "Bee Network"
@@ -1638,9 +1649,9 @@
       "school": false
      },
      {
-      "number": "843",
-      "from": "Harrytown HS",
-      "to": "Bramhall Green",
+      "number": "761",
+      "from": "Heaton Mersey",
+      "to": "St Ambrose",
       "via": [],
       "operators": [
        "Bee Network"
@@ -1660,26 +1671,15 @@
       "school": false
      },
      {
-      "number": "360",
-      "from": "Stockport",
-      "to": "Hayfield",
+      "number": "843",
+      "from": "Harrytown HS",
+      "to": "Bramhall Green",
       "via": [],
       "operators": [
        "Bee Network"
       ],
-      "trips": 1,
+      "trips": 2,
       "school": false
-     },
-     {
-      "number": "859",
-      "from": "Hazel Grove HS",
-      "to": "High Ln",
-      "via": [],
-      "operators": [
-       "Bee Network"
-      ],
-      "trips": 8,
-      "school": true
      },
      {
       "number": "860",
@@ -1730,7 +1730,7 @@
     "tram_map": "https://tfgm.com/ways-to-travel/tram/network-map",
     "rail_reviewed": "2026-10-12"
    },
-   "period": "Timetable downloaded 2026-11-23",
+   "period": "Timetable downloaded 2026-11-30",
    "geography": "Stops within 1 km of each Stockport town centre",
    "source": {
     "name": "TfGM bus and Metrolink timetables (GTFS)",
@@ -1820,5 +1820,5 @@
    "note": "Access to jobs, education, healthcare, shops and leisure by walking, cycling, public transport and driving."
   }
  },
- "updated": "2026-11-23"
+ "updated": "2026-11-30"
 }
