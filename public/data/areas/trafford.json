@@ -939,111 +939,111 @@
   "news": {
    "value": [
     {
-     "title": "Protected in Altrincham: Is your prestige car properly insured?",
+     "title": "2,500 homes, new park and primary school: Trafford to seek residents' views on former Timperley Wedge plans",
      "excerpt": "",
-     "date": "30 Nov 2026",
+     "date": "7 Dec 2026",
+     "tag": "Schools",
+     "tone": "success",
+     "source": "Altrincham Today",
+     "domain": "altrincham.todaynews.co.uk",
+     "url": "https://altrincham.todaynews.co.uk/news/2026/12/07/2-500-homes-new-park-and-primary-school-trafford-to-seek-residents-views-on-former-timperley-wedge-plans/",
+     "image": "https://storage.ghost.io/c/09/ce/09cee984-fa22-44f2-a16f-e4d816e662de/content/images/2026/12/wedge1.webp",
+     "image_external": true,
+     "scope": "local"
+    },
+    {
+     "title": "Altrincham College to create new school garden with help from housebuilder",
+     "excerpt": "",
+     "date": "7 Dec 2026",
+     "tag": "Schools",
+     "tone": "success",
+     "source": "Altrincham Today",
+     "domain": "altrincham.todaynews.co.uk",
+     "url": "https://altrincham.todaynews.co.uk/news/2026/12/07/altrincham-college-to-create-new-school-garden-with-help-from-housebuilder/",
+     "image": "https://storage.ghost.io/c/09/ce/09cee984-fa22-44f2-a16f-e4d816e662de/content/images/2026/12/ACP-17.png",
+     "image_external": true,
+     "scope": "local"
+    },
+    {
+     "title": "\"He took our financial security\": Altrincham company director sentenced over £390,000 fraud",
+     "excerpt": "",
+     "date": "7 Dec 2026",
      "tag": "Local news",
      "tone": "neutral",
      "source": "Altrincham Today",
      "domain": "altrincham.todaynews.co.uk",
-     "url": "https://altrincham.todaynews.co.uk/columns/2026/11/30/protected-in-altrincham-is-your-prestige-car-properly-insured/",
-     "image": "https://storage.ghost.io/c/09/ce/09cee984-fa22-44f2-a16f-e4d816e662de/content/images/2026/11/Stuart-Siddall-7-2--1--1.jpg",
+     "url": "https://altrincham.todaynews.co.uk/news/2026/12/07/he-took-our-financial-security-altrincham-company-director-sentenced-over-390-000-fraud/",
+     "image": "https://storage.ghost.io/c/09/ce/09cee984-fa22-44f2-a16f-e4d816e662de/content/images/2026/12/doleman.png",
      "image_external": true,
      "scope": "local"
     },
     {
-     "title": "Trafford Council backs calls for fairer funding as £1.6bn deficit looms",
+     "title": "Trafford's most dangerous roads revealed as drivers urged to take extra care",
      "excerpt": "",
-     "date": "30 Nov 2026",
-     "tag": "Local news",
-     "tone": "neutral",
+     "date": "7 Dec 2026",
+     "tag": "Transport",
+     "tone": "info",
      "source": "Messenger Newspapers",
      "domain": "messengernewspapers.co.uk",
-     "url": "https://www.messengernewspapers.co.uk/news/26761174.trafford-council-warns-funding-cliff-edge-care/?ref=rss",
-     "image": "https://www.messengernewspapers.co.uk/resources/images/18998238/",
+     "url": "https://www.messengernewspapers.co.uk/news/26784687.traffords-road-crash-hotspots-revealed-m60-tops-list/?ref=rss",
+     "image": "https://www.messengernewspapers.co.uk/resources/images/19414256/",
      "image_external": true,
      "scope": "local"
     },
     {
-     "title": "Trafford food hygiene ratings revealed for restaurants and businesses",
+     "title": "Vandals rip out fences put in to deter 'thugs' at park",
      "excerpt": "",
-     "date": "30 Nov 2026",
-     "tag": "Local news",
-     "tone": "neutral",
-     "source": "Messenger Newspapers",
-     "domain": "messengernewspapers.co.uk",
-     "url": "https://www.messengernewspapers.co.uk/news/26770310.trafford-food-hygiene-ratings-31-businesses-score-five/?ref=rss",
-     "image": "https://www.messengernewspapers.co.uk/resources/images/17342126/",
-     "image_external": true,
-     "scope": "local"
-    },
-    {
-     "title": "Trafford charity aims to create 10,000 purple roses to tackle violence against women",
-     "excerpt": "",
-     "date": "30 Nov 2026",
-     "tag": "Local news",
-     "tone": "neutral",
-     "source": "Messenger Newspapers",
-     "domain": "messengernewspapers.co.uk",
-     "url": "https://www.messengernewspapers.co.uk/news/26766310.trafford-charity-seeks-10-000-roses-highlight-abuse/?ref=rss",
-     "image": "https://www.messengernewspapers.co.uk/resources/images/21768579/",
-     "image_external": true,
-     "scope": "local"
-    },
-    {
-     "title": "New curriculum will prepare 'children for the future', minister tells MPs",
-     "excerpt": "",
-     "date": "30 Nov 2026",
+     "date": "7 Dec 2026",
      "tag": "Greater Manchester",
      "tone": "neutral",
      "source": "BBC News – Manchester",
      "domain": "bbc.co.uk",
-     "url": "https://www.bbc.co.uk/news/articles/cqn8340xvvxlo?at_medium=RSS&at_campaign=rss",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/09c1/live/f9ad9c50-ece0-11f1-bea7-dbdff43ac2cf.jpg",
+     "url": "https://www.bbc.co.uk/news/articles/cmreg10w7pppo?at_medium=RSS&at_campaign=rss",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9be9/live/3a5acf70-f263-11f1-96a0-edd3735fea89.jpg",
      "image_external": true,
      "scope": "nearby"
     },
     {
-     "title": "Man City contact Pro Ref over incidents v Arsenal",
+     "title": "The 'Atlantis' village hidden beneath a Greater Manchester reservoir",
      "excerpt": "",
-     "date": "30 Nov 2026",
-     "tag": "Greater Manchester",
-     "tone": "neutral",
-     "source": "BBC News – Manchester",
-     "domain": "bbc.co.uk",
-     "url": "https://www.bbc.co.uk/sport/football/articles/c68x019reje4o?at_medium=RSS&at_campaign=rss",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/23e4/live/af6a6be0-ece1-11f1-bea7-dbdff43ac2cf.jpg",
-     "image_external": true,
-     "scope": "nearby"
-    },
-    {
-     "title": "‘Huge moment’ as Whistl banned from using trucks at controversial Astley warehouse site",
-     "excerpt": "",
-     "date": "30 Nov 2026",
+     "date": "7 Dec 2026",
      "tag": "Greater Manchester",
      "tone": "neutral",
      "source": "Manchester Evening News – Greater Manchester",
      "domain": "manchestereveningnews.co.uk",
-     "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/huge-moment-whistl-banned-using-34988347",
-     "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article34988309.ece/ALTERNATES/s615/1_whistl-65.jpg",
+     "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/atlantis-village-hidden-beneath-greater-35009600",
+     "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article21112547.ece/ALTERNATES/s615/1_Bygones0918.jpg",
      "image_external": true,
      "scope": "nearby"
     },
     {
-     "title": "M602 incident LIVE as car smashes through flyover barriers and plunges into street below",
+     "title": "M62 RECAP as all traffic held eastbound due to emergency repairs",
      "excerpt": "",
-     "date": "30 Nov 2026",
+     "date": "7 Dec 2026",
      "tag": "Greater Manchester",
      "tone": "neutral",
      "source": "Manchester Evening News – Greater Manchester",
      "domain": "manchestereveningnews.co.uk",
-     "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/m602-incident-live-car-smashes-34988046",
-     "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article34988315.ece/ALTERNATES/s615/0_Screenshot-2026-11-30-164803.png",
+     "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/m62-live-traffic-held-eastbound-35022746",
+     "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article35022775.ece/ALTERNATES/s615/0_image-14.png",
+     "image_external": true,
+     "scope": "nearby"
+    },
+    {
+     "title": "Police issue update after Heywood primary schools and nursery placed on lockdown",
+     "excerpt": "",
+     "date": "7 Dec 2026",
+     "tag": "Greater Manchester",
+     "tone": "neutral",
+     "source": "Manchester Evening News – Greater Manchester",
+     "domain": "manchestereveningnews.co.uk",
+     "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/police-issue-update-after-heywood-35023027",
+     "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article35020670.ece/ALTERNATES/s615/0_Heywood-school.jpg",
      "image_external": true,
      "scope": "nearby"
     }
    ],
-   "period": "Publisher feeds checked 2026-11-30",
+   "period": "Publisher feeds checked 2026-12-07",
    "geography": "Trafford",
    "source": {
     "name": "Local publisher RSS feeds",
@@ -1470,57 +1470,46 @@
       "line": "Pink Line",
       "from": "East Didsbury",
       "to": "Rochdale Town Centre",
-      "trips": 1910,
+      "trips": 3223,
       "colour": "#e94f8a"
      },
      {
       "line": "Yellow Line",
       "from": "Eccles",
       "to": "Piccadilly",
-      "trips": 1822,
+      "trips": 3184,
       "colour": "#f5c400"
      },
      {
       "line": "Red Line",
       "from": "Trafford Centre",
       "to": "Crumpsall",
-      "trips": 1324,
+      "trips": 2575,
       "colour": "#e30613"
      },
      {
       "line": "Purple Line",
       "from": "Altrincham",
       "to": "Etihad Campus",
-      "trips": 1132,
+      "trips": 2347,
       "colour": "#7b2d8e"
      },
      {
       "line": "Navy Line",
       "from": "Manchester Airport",
       "to": "Victoria",
-      "trips": 1108,
+      "trips": 2297,
       "colour": "#283a8a"
      },
      {
       "line": "Green Line",
       "from": "Altrincham",
       "to": "Bury",
-      "trips": 680,
+      "trips": 926,
       "colour": "#6cbe45"
      }
     ],
     "buses": [
-     {
-      "number": "11",
-      "from": "Stockport",
-      "to": "Altrincham",
-      "via": [],
-      "operators": [
-       "Bee Network"
-      ],
-      "trips": 1100,
-      "school": false
-     },
      {
       "number": "263",
       "from": "Altrincham",
@@ -1530,17 +1519,6 @@
        "Bee Network"
       ],
       "trips": 965,
-      "school": false
-     },
-     {
-      "number": "23",
-      "from": "Stockport",
-      "to": "Trafford Centre",
-      "via": [],
-      "operators": [
-       "Bee Network"
-      ],
-      "trips": 872,
       "school": false
      },
      {
@@ -1568,16 +1546,25 @@
       "school": false
      },
      {
-      "number": "25",
+      "number": "23",
       "from": "Stockport",
       "to": "Trafford Centre",
-      "via": [
-       "Chorlton"
-      ],
+      "via": [],
       "operators": [
        "Bee Network"
       ],
-      "trips": 661,
+      "trips": 642,
+      "school": false
+     },
+     {
+      "number": "11",
+      "from": "Stockport",
+      "to": "Altrincham",
+      "via": [],
+      "operators": [
+       "Bee Network"
+      ],
+      "trips": 636,
       "school": false
      },
      {
@@ -1595,14 +1582,16 @@
       "school": false
      },
      {
-      "number": "53",
-      "from": "Cheetham Hill",
-      "to": "Salford",
-      "via": [],
+      "number": "25",
+      "from": "Stockport",
+      "to": "Trafford Centre",
+      "via": [
+       "Chorlton"
+      ],
       "operators": [
        "Bee Network"
       ],
-      "trips": 574,
+      "trips": 490,
       "school": false
      },
      {
@@ -1639,6 +1628,17 @@
       "school": false
      },
      {
+      "number": "53",
+      "from": "Cheetham Hill",
+      "to": "Salford",
+      "via": [],
+      "operators": [
+       "Bee Network"
+      ],
+      "trips": 400,
+      "school": false
+     },
+     {
       "number": "100",
       "from": "Manchester",
       "to": "Warrington",
@@ -1664,17 +1664,6 @@
       "school": false
      },
      {
-      "number": "370",
-      "from": "Stockport",
-      "to": "Altrincham",
-      "via": [],
-      "operators": [
-       "Bee Network"
-      ],
-      "trips": 348,
-      "school": false
-     },
-     {
       "number": "15",
       "from": "Piccadilly Gardens",
       "to": "Flixton",
@@ -1697,6 +1686,17 @@
        "Bee Network"
       ],
       "trips": 283,
+      "school": false
+     },
+     {
+      "number": "370",
+      "from": "Stockport",
+      "to": "Altrincham",
+      "via": [],
+      "operators": [
+       "Bee Network"
+      ],
+      "trips": 253,
       "school": false
      },
      {
@@ -1729,7 +1729,7 @@
       "operators": [
        "Bee Network"
       ],
-      "trips": 207,
+      "trips": 209,
       "school": false
      },
      {
@@ -1741,6 +1741,20 @@
        "Bee Network"
       ],
       "trips": 202,
+      "school": false
+     },
+     {
+      "number": "5",
+      "from": "Warrington",
+      "to": "Altrincham",
+      "via": [
+       "Stockton Heath",
+       "Broomedge"
+      ],
+      "operators": [
+       "Warrington's Own Buses"
+      ],
+      "trips": 194,
       "school": false
      },
      {
@@ -1800,6 +1814,20 @@
        "Bee Network"
       ],
       "trips": 126,
+      "school": false
+     },
+     {
+      "number": "5A",
+      "from": "Warrington",
+      "to": "Sale",
+      "via": [
+       "Latchford",
+       "Partington"
+      ],
+      "operators": [
+       "Warrington's Own Buses"
+      ],
+      "trips": 125,
       "school": false
      },
      {
@@ -1887,31 +1915,14 @@
       "school": false
      },
      {
-      "number": "5",
-      "from": "Warrington",
-      "to": "Altrinch",
-      "via": [
-       "Stockton Heath",
-       "Broomedge"
-      ],
+      "number": "86",
+      "from": "Chorlton",
+      "to": "Manchester",
+      "via": [],
       "operators": [
-       "Warrington's Own Buses"
+       "Bee Network"
       ],
-      "trips": 82,
-      "school": false
-     },
-     {
-      "number": "5A",
-      "from": "Warrington",
-      "to": "Sale",
-      "via": [
-       "Latchford",
-       "Partington"
-      ],
-      "operators": [
-       "Warrington's Own Buses"
-      ],
-      "trips": 53,
+      "trips": 54,
       "school": false
      },
      {
@@ -1939,17 +1950,6 @@
       "school": false
      },
      {
-      "number": "86",
-      "from": "Chorlton",
-      "to": "Manchester",
-      "via": [],
-      "operators": [
-       "Bee Network"
-      ],
-      "trips": 36,
-      "school": false
-     },
-     {
       "number": "5B",
       "from": "Warrington",
       "to": "Sale",
@@ -1960,7 +1960,18 @@
       "operators": [
        "Warrington's Own Buses"
       ],
-      "trips": 10,
+      "trips": 30,
+      "school": false
+     },
+     {
+      "number": "263N",
+      "from": "Altrincham",
+      "to": "Manchester",
+      "via": [],
+      "operators": [
+       "Bee Network"
+      ],
+      "trips": 22,
       "school": false
      },
      {
@@ -1975,20 +1986,9 @@
       ],
       "trips": 4,
       "school": false
-     },
-     {
-      "number": "730",
-      "from": "Levenshulme",
-      "to": "Altrincham Schools",
-      "via": [],
-      "operators": [
-       "Bee Network"
-      ],
-      "trips": 4,
-      "school": false
      }
     ],
-    "bus_total": 85,
+    "bus_total": 86,
     "rail": [
      {
       "name": "Navigation Road",
@@ -2159,7 +2159,7 @@
     "tram_map": "https://tfgm.com/ways-to-travel/tram/network-map",
     "rail_reviewed": "2026-10-12"
    },
-   "period": "Timetable downloaded 2026-11-30",
+   "period": "Timetable downloaded 2026-12-07",
    "geography": "Stops within 1 km of each Trafford town centre",
    "source": {
     "name": "TfGM bus and Metrolink timetables (GTFS)",
@@ -2249,5 +2249,5 @@
    "note": "Access to jobs, education, healthcare, shops and leisure by walking, cycling, public transport and driving."
   }
  },
- "updated": "2026-11-30"
+ "updated": "2026-12-07"
 }

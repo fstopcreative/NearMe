@@ -903,76 +903,86 @@
   "news": {
    "value": [
     {
-     "title": "Old Trafford and Etihad Stadium could host Women's World Cup matches in 2035",
+     "title": "TEDxTrafford returns with bold ideas to help shape the future of communities",
      "excerpt": "",
-     "date": "23 Nov 2026",
+     "date": "6 Dec 2026",
      "tag": "Local news",
      "tone": "neutral",
-     "source": "Manchester Evening News – Trafford",
-     "domain": "manchestereveningnews.co.uk",
-     "url": "https://www.manchestereveningnews.co.uk/whats-on/whats-on-news/old-trafford-etihad-stadium-could-34955603",
-     "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article34955628.ece/ALTERNATES/s615/0_JS419214039.jpg",
+     "source": "Messenger Newspapers",
+     "domain": "messengernewspapers.co.uk",
+     "url": "https://www.messengernewspapers.co.uk/news/26785456.tedxtrafford-returns-second-year-old-trafford/?ref=rss",
+     "image": "https://www.messengernewspapers.co.uk/resources/images/21795742/",
      "image_external": true,
      "scope": "local"
     },
     {
-     "title": "Cars stuck behind broken down DPD van in Stretford for over FIVE hours as drivers say they're 'fed up'",
+     "title": "Man Utd v Coventry kick-off time confirmed as players finally reach Old Trafford",
      "excerpt": "",
-     "date": "28 Nov 2026",
-     "tag": "Nearby · Stretford",
+     "date": "5 Dec 2026",
+     "tag": "Local news",
+     "tone": "neutral",
+     "source": "Messenger Newspapers",
+     "domain": "messengernewspapers.co.uk",
+     "url": "https://www.messengernewspapers.co.uk/news/26791846.manchester-united-fans-block-team-coach-carrington/?ref=rss",
+     "image": "https://www.messengernewspapers.co.uk/resources/images/21804777/",
+     "image_external": true,
+     "scope": "local"
+    },
+    {
+     "title": "Doctor told family of Urmston boy, 8, he had iron deficiency three times before heartbreaking disagnosis",
+     "excerpt": "",
+     "date": "3 Dec 2026",
+     "tag": "Nearby · Urmston",
      "tone": "neutral",
      "source": "Manchester Evening News – Trafford",
      "domain": "manchestereveningnews.co.uk",
-     "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/cars-stuck-behind-broken-down-34981179",
-     "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article34981173.ece/ALTERNATES/s615/0_AMR_MEN_281126_DPD_03jpeg.jpg",
-     "image_external": true,
-     "scope": "nearby",
-     "near": "Stretford"
-    },
-    {
-     "title": "Stretford residents celebrate winning £1,000 in daily Postcode Lottery draw",
-     "excerpt": "",
-     "date": "27 Nov 2026",
-     "tag": "Nearby · Stretford",
-     "tone": "neutral",
-     "source": "Messenger Newspapers",
-     "domain": "messengernewspapers.co.uk",
-     "url": "https://www.messengernewspapers.co.uk/news/26768370.stretford-residents-win-1-000-postcode-lottery-prize/?ref=rss",
-     "image": "https://www.messengernewspapers.co.uk/resources/images/21771547/",
-     "image_external": true,
-     "scope": "nearby",
-     "near": "Stretford"
-    },
-    {
-     "title": "Bomb squad in Sale RECAP as emergency services cordon off street and homes evacuated",
-     "excerpt": "",
-     "date": "24 Nov 2026",
-     "tag": "Nearby · Sale",
-     "tone": "neutral",
-     "source": "Manchester Evening News – Sale",
-     "domain": "manchestereveningnews.co.uk",
-     "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/bomb-squad-sale-live-emergency-34960461",
-     "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article34960885.ece/ALTERNATES/s615/0_Image_7A76F5AA-738D-46D9-A9A8-84DE42A0A3D7jpeg.jpg",
-     "image_external": true,
-     "scope": "nearby",
-     "near": "Sale"
-    },
-    {
-     "title": "Trafford pupils launch new campaign to inspire young people into careers",
-     "excerpt": "",
-     "date": "28 Nov 2026",
-     "tag": "Nearby · Urmston",
-     "tone": "neutral",
-     "source": "Messenger Newspapers",
-     "domain": "messengernewspapers.co.uk",
-     "url": "https://www.messengernewspapers.co.uk/news/26760342.trafford-pupils-launch-campaign-inspire-young-people/?ref=rss",
-     "image": "https://www.messengernewspapers.co.uk/resources/images/21761039/",
+     "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/doctor-told-family-urmston-boy-35006180",
+     "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article35007144.ece/ALTERNATES/s615/0_Boy-8-diagnosed-with-blood-cancer-after-achey-legs-put-down-to-a-virus-by-GP.jpg",
      "image_external": true,
      "scope": "nearby",
      "near": "Urmston"
+    },
+    {
+     "title": "Vandals rip out fences put in to deter 'thugs' at park",
+     "excerpt": "",
+     "date": "7 Dec 2026",
+     "tag": "Greater Manchester",
+     "tone": "neutral",
+     "source": "BBC News – Manchester",
+     "domain": "bbc.co.uk",
+     "url": "https://www.bbc.co.uk/news/articles/cmreg10w7pppo?at_medium=RSS&at_campaign=rss",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9be9/live/3a5acf70-f263-11f1-96a0-edd3735fea89.jpg",
+     "image_external": true,
+     "scope": "nearby"
+    },
+    {
+     "title": "Police update after man arrested in disturbance outside Manchester United's Carrington training ground",
+     "excerpt": "",
+     "date": "7 Dec 2026",
+     "tag": "Greater Manchester",
+     "tone": "neutral",
+     "source": "Manchester Evening News – Greater Manchester",
+     "domain": "manchestereveningnews.co.uk",
+     "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/police-update-after-man-arrested-35023154",
+     "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article35016612.ece/ALTERNATES/s615/0_mufc.jpg",
+     "image_external": true,
+     "scope": "nearby"
+    },
+    {
+     "title": "The 'Atlantis' village hidden beneath a Greater Manchester reservoir",
+     "excerpt": "",
+     "date": "7 Dec 2026",
+     "tag": "Greater Manchester",
+     "tone": "neutral",
+     "source": "Manchester Evening News – Greater Manchester",
+     "domain": "manchestereveningnews.co.uk",
+     "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/atlantis-village-hidden-beneath-greater-35009600",
+     "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article21112547.ece/ALTERNATES/s615/1_Bygones0918.jpg",
+     "image_external": true,
+     "scope": "nearby"
     }
    ],
-   "period": "Publisher feeds checked 2026-11-30",
+   "period": "Publisher feeds checked 2026-12-07",
    "geography": "Old Trafford",
    "source": {
     "name": "Local publisher RSS feeds",
@@ -984,7 +994,9 @@
     "Manchester Evening News – Trafford",
     "Messenger Newspapers",
     "Manchester Evening News – Sale",
-    "Altrincham Today"
+    "Altrincham Today",
+    "Manchester Evening News – Greater Manchester",
+    "BBC News – Manchester"
    ],
    "feed_links": [
     {
@@ -1002,10 +1014,18 @@
     {
      "name": "Altrincham Today",
      "url": "https://altrincham.todaynews.co.uk/feed/"
+    },
+    {
+     "name": "Manchester Evening News – Greater Manchester",
+     "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/?service=rss"
+    },
+    {
+     "name": "BBC News – Manchester",
+     "url": "https://feeds.bbci.co.uk/news/england/manchester/rss.xml"
     }
    ],
    "scope": "local",
-   "local_count": 1,
+   "local_count": 2,
    "nearby_count": 4,
    "note": "Headlines and links only; RSS images are referenced from the publisher when supplied and are not copied."
   },
@@ -1411,42 +1431,42 @@
       "line": "Pink Line",
       "from": "East Didsbury",
       "to": "Rochdale Town Centre",
-      "trips": 1910,
+      "trips": 3223,
       "colour": "#e94f8a"
      },
      {
       "line": "Yellow Line",
       "from": "Eccles",
       "to": "Piccadilly",
-      "trips": 1822,
+      "trips": 3184,
       "colour": "#f5c400"
      },
      {
       "line": "Red Line",
       "from": "Trafford Centre",
       "to": "Crumpsall",
-      "trips": 1324,
+      "trips": 2575,
       "colour": "#e30613"
      },
      {
       "line": "Purple Line",
       "from": "Altrincham",
       "to": "Etihad Campus",
-      "trips": 1132,
+      "trips": 2347,
       "colour": "#7b2d8e"
      },
      {
       "line": "Navy Line",
       "from": "Manchester Airport",
       "to": "Victoria",
-      "trips": 1108,
+      "trips": 2297,
       "colour": "#283a8a"
      },
      {
       "line": "Green Line",
       "from": "Altrincham",
       "to": "Bury",
-      "trips": 680,
+      "trips": 926,
       "colour": "#6cbe45"
      }
     ],
@@ -1483,7 +1503,7 @@
       "operators": [
        "Bee Network"
       ],
-      "trips": 574,
+      "trips": 400,
       "school": false
      },
      {
@@ -1548,6 +1568,17 @@
       "school": false
      },
      {
+      "number": "263N",
+      "from": "Altrincham",
+      "to": "Manchester",
+      "via": [],
+      "operators": [
+       "Bee Network"
+      ],
+      "trips": 22,
+      "school": false
+     },
+     {
       "number": "253",
       "from": "Partington",
       "to": "Manchester",
@@ -1607,7 +1638,7 @@
       "school": true
      }
     ],
-    "bus_total": 13,
+    "bus_total": 14,
     "rail": [
      {
       "name": "Trafford Park",
@@ -1673,7 +1704,7 @@
     "tram_map": "https://tfgm.com/ways-to-travel/tram/network-map",
     "rail_reviewed": "2026-10-12"
    },
-   "period": "Timetable downloaded 2026-11-30",
+   "period": "Timetable downloaded 2026-12-07",
    "geography": "Stops within 1 km of the centre of Old Trafford",
    "source": {
     "name": "TfGM bus and Metrolink timetables (GTFS)",
@@ -1822,5 +1853,5 @@
    "note": "Access to jobs, education, healthcare, shops and leisure by walking, cycling, public transport and driving."
   }
  },
- "updated": "2026-11-30"
+ "updated": "2026-12-07"
 }

@@ -660,76 +660,62 @@
   "news": {
    "value": [
     {
-     "title": "Bomb squad in Sale RECAP as emergency services cordon off street and homes evacuated",
+     "title": "2,500 homes, new park and primary school: Trafford to seek residents' views on former Timperley Wedge plans",
      "excerpt": "",
-     "date": "24 Nov 2026",
-     "tag": "Planning",
-     "tone": "accent",
-     "source": "Manchester Evening News – Sale",
-     "domain": "manchestereveningnews.co.uk",
-     "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/bomb-squad-sale-live-emergency-34960461",
-     "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article34960885.ece/ALTERNATES/s615/0_Image_7A76F5AA-738D-46D9-A9A8-84DE42A0A3D7jpeg.jpg",
+     "date": "7 Dec 2026",
+     "tag": "Nearby · Timperley",
+     "tone": "neutral",
+     "source": "Altrincham Today",
+     "domain": "altrincham.todaynews.co.uk",
+     "url": "https://altrincham.todaynews.co.uk/news/2026/12/07/2-500-homes-new-park-and-primary-school-trafford-to-seek-residents-views-on-former-timperley-wedge-plans/",
+     "image": "https://storage.ghost.io/c/09/ce/09cee984-fa22-44f2-a16f-e4d816e662de/content/images/2026/12/wedge1.webp",
      "image_external": true,
-     "scope": "local"
+     "scope": "nearby",
+     "near": "Timperley"
     },
     {
-     "title": "Cars stuck behind broken down DPD van in Stretford for over FIVE hours as drivers say they're 'fed up'",
+     "title": "Police seize fly-tipper's van in Timperley after Hale dumping incident",
      "excerpt": "",
-     "date": "28 Nov 2026",
-     "tag": "Nearby · Stretford",
+     "date": "1 Dec 2026",
+     "tag": "Nearby · Timperley",
+     "tone": "neutral",
+     "source": "Altrincham Today",
+     "domain": "altrincham.todaynews.co.uk",
+     "url": "https://altrincham.todaynews.co.uk/news/2026/12/01/police-seize-fly-tippers-van-in-timperley-after-hale-dumping-incident/",
+     "image": "https://storage.ghost.io/c/09/ce/09cee984-fa22-44f2-a16f-e4d816e662de/content/images/2026/12/flytip.jpg",
+     "image_external": true,
+     "scope": "nearby",
+     "near": "Timperley"
+    },
+    {
+     "title": "Doctor told family of Urmston boy, 8, he had iron deficiency three times before heartbreaking disagnosis",
+     "excerpt": "",
+     "date": "3 Dec 2026",
+     "tag": "Nearby · Urmston",
      "tone": "neutral",
      "source": "Manchester Evening News – Trafford",
      "domain": "manchestereveningnews.co.uk",
-     "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/cars-stuck-behind-broken-down-34981179",
-     "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article34981173.ece/ALTERNATES/s615/0_AMR_MEN_281126_DPD_03jpeg.jpg",
+     "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/doctor-told-family-urmston-boy-35006180",
+     "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article35007144.ece/ALTERNATES/s615/0_Boy-8-diagnosed-with-blood-cancer-after-achey-legs-put-down-to-a-virus-by-GP.jpg",
      "image_external": true,
      "scope": "nearby",
-     "near": "Stretford"
+     "near": "Urmston"
     },
     {
-     "title": "Stretford residents celebrate winning £1,000 in daily Postcode Lottery draw",
+     "title": "Sale golf pro's bid to conquer St Andrews with hickory clubs in charity challenge",
      "excerpt": "",
-     "date": "27 Nov 2026",
-     "tag": "Nearby · Stretford",
+     "date": "6 Dec 2026",
+     "tag": "Nearby news",
      "tone": "neutral",
-     "source": "Messenger Newspapers",
-     "domain": "messengernewspapers.co.uk",
-     "url": "https://www.messengernewspapers.co.uk/news/26768370.stretford-residents-win-1-000-postcode-lottery-prize/?ref=rss",
-     "image": "https://www.messengernewspapers.co.uk/resources/images/21771547/",
+     "source": "Manchester Evening News – Sale",
+     "domain": "manchestereveningnews.co.uk",
+     "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/sale-golf-pros-bid-conquer-35016482",
+     "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article35019406.ece/ALTERNATES/s615/0_Peter-Mackenzie.jpg",
      "image_external": true,
-     "scope": "nearby",
-     "near": "Stretford"
-    },
-    {
-     "title": "Blow for Timperley traders as bid to halt parking charges is defeated",
-     "excerpt": "",
-     "date": "20 Nov 2026",
-     "tag": "Nearby · Timperley",
-     "tone": "neutral",
-     "source": "Altrincham Today",
-     "domain": "altrincham.todaynews.co.uk",
-     "url": "https://altrincham.todaynews.co.uk/news/2026/11/20/blow-for-timperley-traders-as-bid-to-halt-parking-charges-is-defeated/",
-     "image": "https://storage.ghost.io/c/09/ce/09cee984-fa22-44f2-a16f-e4d816e662de/content/images/2026/11/thorley-1.jpg",
-     "image_external": true,
-     "scope": "nearby",
-     "near": "Timperley"
-    },
-    {
-     "title": "Councillors to vote on calls to scrap planned Timperley parking charges",
-     "excerpt": "",
-     "date": "18 Nov 2026",
-     "tag": "Nearby · Timperley",
-     "tone": "neutral",
-     "source": "Altrincham Today",
-     "domain": "altrincham.todaynews.co.uk",
-     "url": "https://altrincham.todaynews.co.uk/news/2026/11/18/councillors-to-vote-on-calls-to-scrap-planned-timperley-parking-charges/",
-     "image": "https://storage.ghost.io/c/09/ce/09cee984-fa22-44f2-a16f-e4d816e662de/content/images/2026/11/thorley.jpg",
-     "image_external": true,
-     "scope": "nearby",
-     "near": "Timperley"
+     "scope": "nearby"
     }
    ],
-   "period": "Publisher feeds checked 2026-11-30",
+   "period": "Publisher feeds checked 2026-12-07",
    "geography": "Sale",
    "source": {
     "name": "Local publisher RSS feeds",
@@ -761,8 +747,8 @@
      "url": "https://altrincham.todaynews.co.uk/feed/"
     }
    ],
-   "scope": "local",
-   "local_count": 1,
+   "scope": "nearby",
+   "local_count": 0,
    "nearby_count": 4,
    "note": "Headlines and links only; RSS images are referenced from the publisher when supplied and are not copied."
   },
@@ -1113,14 +1099,14 @@
       "line": "Purple Line",
       "from": "Altrincham",
       "to": "Etihad Campus",
-      "trips": 1078,
+      "trips": 2236,
       "colour": "#7b2d8e"
      },
      {
       "line": "Green Line",
       "from": "Altrincham",
       "to": "Bury",
-      "trips": 636,
+      "trips": 858,
       "colour": "#6cbe45"
      }
     ],
@@ -1205,7 +1191,7 @@
       "operators": [
        "Warrington's Own Buses"
       ],
-      "trips": 53,
+      "trips": 125,
       "school": false
      },
      {
@@ -1216,7 +1202,7 @@
       "operators": [
        "Bee Network"
       ],
-      "trips": 36,
+      "trips": 54,
       "school": false
      },
      {
@@ -1230,7 +1216,18 @@
       "operators": [
        "Warrington's Own Buses"
       ],
-      "trips": 10,
+      "trips": 30,
+      "school": false
+     },
+     {
+      "number": "263N",
+      "from": "Altrincham",
+      "to": "Manchester",
+      "via": [],
+      "operators": [
+       "Bee Network"
+      ],
+      "trips": 22,
       "school": false
      },
      {
@@ -1267,17 +1264,6 @@
       "school": false
      },
      {
-      "number": "757",
-      "from": "Eccles",
-      "to": "Loreto Grammar School",
-      "via": [],
-      "operators": [
-       "Bee Network"
-      ],
-      "trips": 6,
-      "school": true
-     },
-     {
       "number": "789",
       "from": "Lostock",
       "to": "Blessed Thomas Holford College",
@@ -1303,6 +1289,17 @@
       "number": "738",
       "from": "Sale",
       "to": "Altrincham College",
+      "via": [],
+      "operators": [
+       "Bee Network"
+      ],
+      "trips": 4,
+      "school": true
+     },
+     {
+      "number": "757",
+      "from": "Eccles",
+      "to": "Loreto Grammar School",
       "via": [],
       "operators": [
        "Bee Network"
@@ -1397,20 +1394,9 @@
       ],
       "trips": 2,
       "school": true
-     },
-     {
-      "number": "780",
-      "from": "Sale Grammar School",
-      "to": "Hale Barns",
-      "via": [],
-      "operators": [
-       "Bee Network"
-      ],
-      "trips": 1,
-      "school": true
      }
     ],
-    "bus_total": 25,
+    "bus_total": 26,
     "rail": [
      {
       "name": "Humphrey Park",
@@ -1434,7 +1420,7 @@
     "tram_map": "https://tfgm.com/ways-to-travel/tram/network-map",
     "rail_reviewed": "2026-10-12"
    },
-   "period": "Timetable downloaded 2026-11-30",
+   "period": "Timetable downloaded 2026-12-07",
    "geography": "Stops within 1 km of the centre of Sale",
    "source": {
     "name": "TfGM bus and Metrolink timetables (GTFS)",
@@ -1604,5 +1590,5 @@
    "note": "Access to jobs, education, healthcare, shops and leisure by walking, cycling, public transport and driving."
   }
  },
- "updated": "2026-11-30"
+ "updated": "2026-12-07"
 }

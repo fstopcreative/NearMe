@@ -690,101 +690,62 @@
   "news": {
    "value": [
     {
-     "title": "Cars stuck behind broken down DPD van in Stretford for over FIVE hours as drivers say they're 'fed up'",
+     "title": "TEDxTrafford returns with bold ideas to help shape the future of communities",
      "excerpt": "",
-     "date": "28 Nov 2026",
-     "tag": "Local news",
-     "tone": "neutral",
-     "source": "Manchester Evening News – Trafford",
-     "domain": "manchestereveningnews.co.uk",
-     "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/cars-stuck-behind-broken-down-34981179",
-     "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article34981173.ece/ALTERNATES/s615/0_AMR_MEN_281126_DPD_03jpeg.jpg",
-     "image_external": true,
-     "scope": "local"
-    },
-    {
-     "title": "Stretford residents celebrate winning £1,000 in daily Postcode Lottery draw",
-     "excerpt": "",
-     "date": "27 Nov 2026",
-     "tag": "Local news",
-     "tone": "neutral",
-     "source": "Messenger Newspapers",
-     "domain": "messengernewspapers.co.uk",
-     "url": "https://www.messengernewspapers.co.uk/news/26768370.stretford-residents-win-1-000-postcode-lottery-prize/?ref=rss",
-     "image": "https://www.messengernewspapers.co.uk/resources/images/21771547/",
-     "image_external": true,
-     "scope": "local"
-    },
-    {
-     "title": "Cinema changes, home extensions and tree felling in Trafford planning roundup",
-     "excerpt": "",
-     "date": "27 Nov 2026",
-     "tag": "Planning",
-     "tone": "accent",
-     "source": "Messenger Newspapers",
-     "domain": "messengernewspapers.co.uk",
-     "url": "https://www.messengernewspapers.co.uk/news/26755454.latest-trafford-planning-applications-across-borough/?ref=rss",
-     "image": "https://www.messengernewspapers.co.uk/resources/images/19248239/",
-     "image_external": true,
-     "scope": "local"
-    },
-    {
-     "title": "Old Trafford and Etihad Stadium could host Women's World Cup matches in 2035",
-     "excerpt": "",
-     "date": "23 Nov 2026",
+     "date": "6 Dec 2026",
      "tag": "Nearby · Old Trafford",
      "tone": "neutral",
-     "source": "Manchester Evening News – Trafford",
-     "domain": "manchestereveningnews.co.uk",
-     "url": "https://www.manchestereveningnews.co.uk/whats-on/whats-on-news/old-trafford-etihad-stadium-could-34955603",
-     "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article34955628.ece/ALTERNATES/s615/0_JS419214039.jpg",
+     "source": "Messenger Newspapers",
+     "domain": "messengernewspapers.co.uk",
+     "url": "https://www.messengernewspapers.co.uk/news/26785456.tedxtrafford-returns-second-year-old-trafford/?ref=rss",
+     "image": "https://www.messengernewspapers.co.uk/resources/images/21795742/",
      "image_external": true,
      "scope": "nearby",
      "near": "Old Trafford"
     },
     {
-     "title": "Bomb squad in Sale RECAP as emergency services cordon off street and homes evacuated",
+     "title": "Man Utd v Coventry kick-off time confirmed as players finally reach Old Trafford",
      "excerpt": "",
-     "date": "24 Nov 2026",
-     "tag": "Nearby · Sale",
-     "tone": "neutral",
-     "source": "Manchester Evening News – Sale",
-     "domain": "manchestereveningnews.co.uk",
-     "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/bomb-squad-sale-live-emergency-34960461",
-     "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article34960885.ece/ALTERNATES/s615/0_Image_7A76F5AA-738D-46D9-A9A8-84DE42A0A3D7jpeg.jpg",
-     "image_external": true,
-     "scope": "nearby",
-     "near": "Sale"
-    },
-    {
-     "title": "Trafford pupils launch new campaign to inspire young people into careers",
-     "excerpt": "",
-     "date": "28 Nov 2026",
-     "tag": "Nearby · Urmston",
+     "date": "5 Dec 2026",
+     "tag": "Nearby · Old Trafford",
      "tone": "neutral",
      "source": "Messenger Newspapers",
      "domain": "messengernewspapers.co.uk",
-     "url": "https://www.messengernewspapers.co.uk/news/26760342.trafford-pupils-launch-campaign-inspire-young-people/?ref=rss",
-     "image": "https://www.messengernewspapers.co.uk/resources/images/21761039/",
+     "url": "https://www.messengernewspapers.co.uk/news/26791846.manchester-united-fans-block-team-coach-carrington/?ref=rss",
+     "image": "https://www.messengernewspapers.co.uk/resources/images/21804777/",
+     "image_external": true,
+     "scope": "nearby",
+     "near": "Old Trafford"
+    },
+    {
+     "title": "Doctor told family of Urmston boy, 8, he had iron deficiency three times before heartbreaking disagnosis",
+     "excerpt": "",
+     "date": "3 Dec 2026",
+     "tag": "Nearby · Urmston",
+     "tone": "neutral",
+     "source": "Manchester Evening News – Trafford",
+     "domain": "manchestereveningnews.co.uk",
+     "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/doctor-told-family-urmston-boy-35006180",
+     "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article35007144.ece/ALTERNATES/s615/0_Boy-8-diagnosed-with-blood-cancer-after-achey-legs-put-down-to-a-virus-by-GP.jpg",
      "image_external": true,
      "scope": "nearby",
      "near": "Urmston"
     },
     {
-     "title": "New curriculum will prepare 'children for the future', minister tells MPs",
+     "title": "Vandals rip out fences put in to deter 'thugs' at park",
      "excerpt": "",
-     "date": "30 Nov 2026",
+     "date": "7 Dec 2026",
      "tag": "Greater Manchester",
      "tone": "neutral",
      "source": "BBC News – Manchester",
      "domain": "bbc.co.uk",
-     "url": "https://www.bbc.co.uk/news/articles/cqn8340xvvxlo?at_medium=RSS&at_campaign=rss",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/09c1/live/f9ad9c50-ece0-11f1-bea7-dbdff43ac2cf.jpg",
+     "url": "https://www.bbc.co.uk/news/articles/cmreg10w7pppo?at_medium=RSS&at_campaign=rss",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9be9/live/3a5acf70-f263-11f1-96a0-edd3735fea89.jpg",
      "image_external": true,
      "scope": "nearby"
     }
    ],
-   "period": "Publisher feeds checked 2026-11-30",
+   "period": "Publisher feeds checked 2026-12-07",
    "geography": "Stretford",
    "source": {
     "name": "Local publisher RSS feeds",
@@ -826,8 +787,8 @@
      "url": "https://feeds.bbci.co.uk/news/england/manchester/rss.xml"
     }
    ],
-   "scope": "local",
-   "local_count": 3,
+   "scope": "nearby",
+   "local_count": 0,
    "nearby_count": 4,
    "note": "Headlines and links only; RSS images are referenced from the publisher when supplied and are not copied."
   },
@@ -1185,14 +1146,14 @@
       "line": "Purple Line",
       "from": "Altrincham",
       "to": "Etihad Campus",
-      "trips": 1078,
+      "trips": 2236,
       "colour": "#7b2d8e"
      },
      {
       "line": "Green Line",
       "from": "Altrincham",
       "to": "Bury",
-      "trips": 636,
+      "trips": 858,
       "colour": "#6cbe45"
      }
     ],
@@ -1216,7 +1177,7 @@
       "operators": [
        "Bee Network"
       ],
-      "trips": 872,
+      "trips": 642,
       "school": false
      },
      {
@@ -1229,7 +1190,7 @@
       "operators": [
        "Bee Network"
       ],
-      "trips": 661,
+      "trips": 490,
       "school": false
      },
      {
@@ -1287,7 +1248,7 @@
       "operators": [
        "Bee Network"
       ],
-      "trips": 207,
+      "trips": 209,
       "school": false
      },
      {
@@ -1316,6 +1277,17 @@
       "school": false
      },
      {
+      "number": "86",
+      "from": "Chorlton",
+      "to": "Manchester",
+      "via": [],
+      "operators": [
+       "Bee Network"
+      ],
+      "trips": 54,
+      "school": false
+     },
+     {
       "number": "254",
       "from": "Stretford",
       "to": "Davyhulme circular",
@@ -1329,14 +1301,14 @@
       "school": false
      },
      {
-      "number": "86",
-      "from": "Chorlton",
+      "number": "263N",
+      "from": "Altrincham",
       "to": "Manchester",
       "via": [],
       "operators": [
        "Bee Network"
       ],
-      "trips": 36,
+      "trips": 22,
       "school": false
      },
      {
@@ -1375,17 +1347,6 @@
       "school": false
      },
      {
-      "number": "757",
-      "from": "Eccles",
-      "to": "Loreto Grammar School",
-      "via": [],
-      "operators": [
-       "Bee Network"
-      ],
-      "trips": 6,
-      "school": true
-     },
-     {
       "number": "789",
       "from": "Lostock",
       "to": "Blessed Thomas Holford College",
@@ -1394,6 +1355,17 @@
        "Bee Network"
       ],
       "trips": 5,
+      "school": true
+     },
+     {
+      "number": "757",
+      "from": "Eccles",
+      "to": "Loreto Grammar School",
+      "via": [],
+      "operators": [
+       "Bee Network"
+      ],
+      "trips": 4,
       "school": true
      },
      {
@@ -1467,7 +1439,7 @@
       "school": true
      }
     ],
-    "bus_total": 23,
+    "bus_total": 24,
     "rail": [
      {
       "name": "Trafford Park",
@@ -1527,7 +1499,7 @@
     "tram_map": "https://tfgm.com/ways-to-travel/tram/network-map",
     "rail_reviewed": "2026-10-12"
    },
-   "period": "Timetable downloaded 2026-11-30",
+   "period": "Timetable downloaded 2026-12-07",
    "geography": "Stops within 1 km of the centre of Stretford",
    "source": {
     "name": "TfGM bus and Metrolink timetables (GTFS)",
@@ -1695,5 +1667,5 @@
    "note": "Access to jobs, education, healthcare, shops and leisure by walking, cycling, public transport and driving."
   }
  },
- "updated": "2026-11-30"
+ "updated": "2026-12-07"
 }

@@ -756,61 +756,62 @@
   "news": {
    "value": [
     {
-     "title": "Protected in Altrincham: Is your prestige car properly insured?",
+     "title": "Female entrepreneurs come together in Hale for new business networking event",
      "excerpt": "",
-     "date": "30 Nov 2026",
+     "date": "3 Dec 2026",
+     "tag": "Nearby · Hale",
+     "tone": "neutral",
+     "source": "Altrincham Today",
+     "domain": "altrincham.todaynews.co.uk",
+     "url": "https://altrincham.todaynews.co.uk/news/2026/12/03/female-entrepreneurs-come-together-in-hale-for-new-business-networking-event/",
+     "image": "https://storage.ghost.io/c/09/ce/09cee984-fa22-44f2-a16f-e4d816e662de/content/images/2026/12/V_H_1721-copy--1-.jpg",
+     "image_external": true,
+     "scope": "nearby",
+     "near": "Hale"
+    },
+    {
+     "title": "Altrincham College to create new school garden with help from housebuilder",
+     "excerpt": "",
+     "date": "7 Dec 2026",
      "tag": "Nearby · Altrincham",
      "tone": "neutral",
      "source": "Altrincham Today",
      "domain": "altrincham.todaynews.co.uk",
-     "url": "https://altrincham.todaynews.co.uk/columns/2026/11/30/protected-in-altrincham-is-your-prestige-car-properly-insured/",
-     "image": "https://storage.ghost.io/c/09/ce/09cee984-fa22-44f2-a16f-e4d816e662de/content/images/2026/11/Stuart-Siddall-7-2--1--1.jpg",
+     "url": "https://altrincham.todaynews.co.uk/news/2026/12/07/altrincham-college-to-create-new-school-garden-with-help-from-housebuilder/",
+     "image": "https://storage.ghost.io/c/09/ce/09cee984-fa22-44f2-a16f-e4d816e662de/content/images/2026/12/ACP-17.png",
      "image_external": true,
      "scope": "nearby",
      "near": "Altrincham"
     },
     {
-     "title": "Altrincham FC offers free match tickets to men struggling with mental health",
+     "title": "\"He took our financial security\": Altrincham company director sentenced over £390,000 fraud",
      "excerpt": "",
-     "date": "29 Nov 2026",
+     "date": "7 Dec 2026",
      "tag": "Nearby · Altrincham",
      "tone": "neutral",
-     "source": "Messenger Newspapers",
-     "domain": "messengernewspapers.co.uk",
-     "url": "https://www.messengernewspapers.co.uk/news/26765154.altrincham-fc-offers-free-tickets-support-mens-health/?ref=rss",
-     "image": "https://www.messengernewspapers.co.uk/resources/images/21767173/",
+     "source": "Altrincham Today",
+     "domain": "altrincham.todaynews.co.uk",
+     "url": "https://altrincham.todaynews.co.uk/news/2026/12/07/he-took-our-financial-security-altrincham-company-director-sentenced-over-390-000-fraud/",
+     "image": "https://storage.ghost.io/c/09/ce/09cee984-fa22-44f2-a16f-e4d816e662de/content/images/2026/12/doleman.png",
      "image_external": true,
      "scope": "nearby",
      "near": "Altrincham"
     },
     {
-     "title": "Q&A: Meet Withington Girls’ School new Head Tom Bennett",
+     "title": "2,500 homes, new park and primary school: Trafford to seek residents' views on former Timperley Wedge plans",
      "excerpt": "",
-     "date": "28 Nov 2026",
+     "date": "7 Dec 2026",
      "tag": "Nearby news",
      "tone": "neutral",
      "source": "Altrincham Today",
      "domain": "altrincham.todaynews.co.uk",
-     "url": "https://altrincham.todaynews.co.uk/news/2026/11/28/q-a-meet-withington-girls-school-new-head-tom-bennett/",
-     "image": "https://storage.ghost.io/c/09/ce/09cee984-fa22-44f2-a16f-e4d816e662de/content/images/2026/11/WGS-Tom-Bennett-photo--1-.jpg",
-     "image_external": true,
-     "scope": "nearby"
-    },
-    {
-     "title": "First Look: 200 Degrees, George Street, Altrincham",
-     "excerpt": "",
-     "date": "26 Nov 2026",
-     "tag": "Nearby news",
-     "tone": "neutral",
-     "source": "Altrincham Today",
-     "domain": "altrincham.todaynews.co.uk",
-     "url": "https://altrincham.todaynews.co.uk/news/2026/11/26/first-look-200-degrees-george-street-altrincham/",
-     "image": "https://storage.ghost.io/c/09/ce/09cee984-fa22-44f2-a16f-e4d816e662de/content/images/2026/11/IMG_0381.png",
+     "url": "https://altrincham.todaynews.co.uk/news/2026/12/07/2-500-homes-new-park-and-primary-school-trafford-to-seek-residents-views-on-former-timperley-wedge-plans/",
+     "image": "https://storage.ghost.io/c/09/ce/09cee984-fa22-44f2-a16f-e4d816e662de/content/images/2026/12/wedge1.webp",
      "image_external": true,
      "scope": "nearby"
     }
    ],
-   "period": "Publisher feeds checked 2026-11-30",
+   "period": "Publisher feeds checked 2026-12-07",
    "geography": "Bowdon",
    "source": {
     "name": "Local publisher RSS feeds",
@@ -821,6 +822,7 @@
    "feeds": [
     "Altrincham Today",
     "Manchester Evening News – Trafford",
+    "Manchester Evening News – Altrincham",
     "Messenger Newspapers"
    ],
    "feed_links": [
@@ -831,6 +833,10 @@
     {
      "name": "Manchester Evening News – Trafford",
      "url": "https://www.manchestereveningnews.co.uk/all-about/trafford?service=rss"
+    },
+    {
+     "name": "Manchester Evening News – Altrincham",
+     "url": "https://www.manchestereveningnews.co.uk/all-about/altrincham?service=rss"
     },
     {
      "name": "Messenger Newspapers",
@@ -1191,6 +1197,20 @@
     "trams": [],
     "buses": [
      {
+      "number": "5",
+      "from": "Warrington",
+      "to": "Altrincham",
+      "via": [
+       "Stockton Heath",
+       "Broomedge"
+      ],
+      "operators": [
+       "Warrington's Own Buses"
+      ],
+      "trips": 194,
+      "school": false
+     },
+     {
       "number": "280",
       "from": "Altrincham",
       "to": "Lymm",
@@ -1212,20 +1232,6 @@
        "Bee Network"
       ],
       "trips": 102,
-      "school": false
-     },
-     {
-      "number": "5",
-      "from": "Warrington",
-      "to": "Altrinch",
-      "via": [
-       "Stockton Heath",
-       "Broomedge"
-      ],
-      "operators": [
-       "Warrington's Own Buses"
-      ],
-      "trips": 82,
       "school": false
      },
      {
@@ -1317,19 +1323,19 @@
       "school": false
      },
      {
-      "number": "757",
-      "from": "Eccles",
+      "number": "752",
+      "from": "Cheadle",
       "to": "Loreto Grammar School",
       "via": [],
       "operators": [
        "Bee Network"
       ],
-      "trips": 6,
+      "trips": 4,
       "school": true
      },
      {
-      "number": "752",
-      "from": "Cheadle",
+      "number": "757",
+      "from": "Eccles",
       "to": "Loreto Grammar School",
       "via": [],
       "operators": [
@@ -1457,7 +1463,7 @@
     "tram_map": "https://tfgm.com/ways-to-travel/tram/network-map",
     "rail_reviewed": "2026-10-12"
    },
-   "period": "Timetable downloaded 2026-11-30",
+   "period": "Timetable downloaded 2026-12-07",
    "geography": "Stops within 1 km of the centre of Bowdon",
    "source": {
     "name": "TfGM bus and Metrolink timetables (GTFS)",
@@ -1606,5 +1612,5 @@
    "note": "Access to jobs, education, healthcare, shops and leisure by walking, cycling, public transport and driving."
   }
  },
- "updated": "2026-11-30"
+ "updated": "2026-12-07"
 }

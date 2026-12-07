@@ -673,87 +673,72 @@
   "news": {
    "value": [
     {
-     "title": "Trafford pupils launch new campaign to inspire young people into careers",
+     "title": "Doctor told family of Urmston boy, 8, he had iron deficiency three times before heartbreaking disagnosis",
      "excerpt": "",
-     "date": "28 Nov 2026",
-     "tag": "Schools",
-     "tone": "success",
-     "source": "Messenger Newspapers",
-     "domain": "messengernewspapers.co.uk",
-     "url": "https://www.messengernewspapers.co.uk/news/26760342.trafford-pupils-launch-campaign-inspire-young-people/?ref=rss",
-     "image": "https://www.messengernewspapers.co.uk/resources/images/21761039/",
-     "image_external": true,
-     "scope": "local"
-    },
-    {
-     "title": "Cinema changes, home extensions and tree felling in Trafford planning roundup",
-     "excerpt": "",
-     "date": "27 Nov 2026",
-     "tag": "Planning",
-     "tone": "accent",
-     "source": "Messenger Newspapers",
-     "domain": "messengernewspapers.co.uk",
-     "url": "https://www.messengernewspapers.co.uk/news/26755454.latest-trafford-planning-applications-across-borough/?ref=rss",
-     "image": "https://www.messengernewspapers.co.uk/resources/images/19248239/",
-     "image_external": true,
-     "scope": "local"
-    },
-    {
-     "title": "Cars stuck behind broken down DPD van in Stretford for over FIVE hours as drivers say they're 'fed up'",
-     "excerpt": "",
-     "date": "28 Nov 2026",
-     "tag": "Nearby · Stretford",
+     "date": "3 Dec 2026",
+     "tag": "Local news",
      "tone": "neutral",
      "source": "Manchester Evening News – Trafford",
      "domain": "manchestereveningnews.co.uk",
-     "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/cars-stuck-behind-broken-down-34981179",
-     "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article34981173.ece/ALTERNATES/s615/0_AMR_MEN_281126_DPD_03jpeg.jpg",
+     "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/doctor-told-family-urmston-boy-35006180",
+     "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article35007144.ece/ALTERNATES/s615/0_Boy-8-diagnosed-with-blood-cancer-after-achey-legs-put-down-to-a-virus-by-GP.jpg",
      "image_external": true,
-     "scope": "nearby",
-     "near": "Stretford"
+     "scope": "local"
     },
     {
-     "title": "Stretford residents celebrate winning £1,000 in daily Postcode Lottery draw",
+     "title": "Vandals rip out fences put in to deter 'thugs' at park",
      "excerpt": "",
-     "date": "27 Nov 2026",
-     "tag": "Nearby · Stretford",
-     "tone": "neutral",
-     "source": "Messenger Newspapers",
-     "domain": "messengernewspapers.co.uk",
-     "url": "https://www.messengernewspapers.co.uk/news/26768370.stretford-residents-win-1-000-postcode-lottery-prize/?ref=rss",
-     "image": "https://www.messengernewspapers.co.uk/resources/images/21771547/",
-     "image_external": true,
-     "scope": "nearby",
-     "near": "Stretford"
-    },
-    {
-     "title": "New curriculum will prepare 'children for the future', minister tells MPs",
-     "excerpt": "",
-     "date": "30 Nov 2026",
+     "date": "7 Dec 2026",
      "tag": "Greater Manchester",
      "tone": "neutral",
      "source": "BBC News – Manchester",
      "domain": "bbc.co.uk",
-     "url": "https://www.bbc.co.uk/news/articles/cqn8340xvvxlo?at_medium=RSS&at_campaign=rss",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/09c1/live/f9ad9c50-ece0-11f1-bea7-dbdff43ac2cf.jpg",
+     "url": "https://www.bbc.co.uk/news/articles/cmreg10w7pppo?at_medium=RSS&at_campaign=rss",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9be9/live/3a5acf70-f263-11f1-96a0-edd3735fea89.jpg",
      "image_external": true,
      "scope": "nearby"
     },
     {
-     "title": "Man City contact Pro Ref over incidents v Arsenal",
+     "title": "Police update after man arrested in disturbance outside Manchester United's Carrington training ground",
      "excerpt": "",
-     "date": "30 Nov 2026",
+     "date": "7 Dec 2026",
      "tag": "Greater Manchester",
      "tone": "neutral",
-     "source": "BBC News – Manchester",
-     "domain": "bbc.co.uk",
-     "url": "https://www.bbc.co.uk/sport/football/articles/c68x019reje4o?at_medium=RSS&at_campaign=rss",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/23e4/live/af6a6be0-ece1-11f1-bea7-dbdff43ac2cf.jpg",
+     "source": "Manchester Evening News – Greater Manchester",
+     "domain": "manchestereveningnews.co.uk",
+     "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/police-update-after-man-arrested-35023154",
+     "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article35016612.ece/ALTERNATES/s615/0_mufc.jpg",
+     "image_external": true,
+     "scope": "nearby"
+    },
+    {
+     "title": "The 'Atlantis' village hidden beneath a Greater Manchester reservoir",
+     "excerpt": "",
+     "date": "7 Dec 2026",
+     "tag": "Greater Manchester",
+     "tone": "neutral",
+     "source": "Manchester Evening News – Greater Manchester",
+     "domain": "manchestereveningnews.co.uk",
+     "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/atlantis-village-hidden-beneath-greater-35009600",
+     "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article21112547.ece/ALTERNATES/s615/1_Bygones0918.jpg",
+     "image_external": true,
+     "scope": "nearby"
+    },
+    {
+     "title": "M62 RECAP as all traffic held eastbound due to emergency repairs",
+     "excerpt": "",
+     "date": "7 Dec 2026",
+     "tag": "Greater Manchester",
+     "tone": "neutral",
+     "source": "Manchester Evening News – Greater Manchester",
+     "domain": "manchestereveningnews.co.uk",
+     "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/m62-live-traffic-held-eastbound-35022746",
+     "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article35022775.ece/ALTERNATES/s615/0_image-14.png",
      "image_external": true,
      "scope": "nearby"
     }
    ],
-   "period": "Publisher feeds checked 2026-11-30",
+   "period": "Publisher feeds checked 2026-12-07",
    "geography": "Urmston",
    "source": {
     "name": "Local publisher RSS feeds",
@@ -801,7 +786,7 @@
     }
    ],
    "scope": "local",
-   "local_count": 2,
+   "local_count": 1,
    "nearby_count": 4,
    "note": "Headlines and links only; RSS images are referenced from the publisher when supplied and are not copied."
   },
@@ -1146,7 +1131,7 @@
       "operators": [
        "Bee Network"
       ],
-      "trips": 857,
+      "trips": 631,
       "school": false
      },
      {
@@ -1159,7 +1144,7 @@
       "operators": [
        "Bee Network"
       ],
-      "trips": 661,
+      "trips": 490,
       "school": false
      },
      {
@@ -1280,17 +1265,6 @@
       "school": false
      },
      {
-      "number": "757",
-      "from": "Eccles",
-      "to": "Loreto Grammar School",
-      "via": [],
-      "operators": [
-       "Bee Network"
-      ],
-      "trips": 6,
-      "school": true
-     },
-     {
       "number": "789",
       "from": "Lostock",
       "to": "Blessed Thomas Holford College",
@@ -1299,6 +1273,17 @@
        "Bee Network"
       ],
       "trips": 6,
+      "school": true
+     },
+     {
+      "number": "757",
+      "from": "Eccles",
+      "to": "Loreto Grammar School",
+      "via": [],
+      "operators": [
+       "Bee Network"
+      ],
+      "trips": 4,
       "school": true
      },
      {
@@ -1432,7 +1417,7 @@
     "tram_map": "https://tfgm.com/ways-to-travel/tram/network-map",
     "rail_reviewed": "2026-10-12"
    },
-   "period": "Timetable downloaded 2026-11-30",
+   "period": "Timetable downloaded 2026-12-07",
    "geography": "Stops within 1 km of the centre of Urmston",
    "source": {
     "name": "TfGM bus and Metrolink timetables (GTFS)",
@@ -1582,5 +1567,5 @@
    "note": "Access to jobs, education, healthcare, shops and leisure by walking, cycling, public transport and driving."
   }
  },
- "updated": "2026-11-30"
+ "updated": "2026-12-07"
 }

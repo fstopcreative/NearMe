@@ -636,63 +636,60 @@
   "news": {
    "value": [
     {
-     "title": "Bomb squad in Sale RECAP as emergency services cordon off street and homes evacuated",
+     "title": "Doctor told family of Urmston boy, 8, he had iron deficiency three times before heartbreaking disagnosis",
      "excerpt": "",
-     "date": "24 Nov 2026",
-     "tag": "Nearby · Sale",
-     "tone": "neutral",
-     "source": "Manchester Evening News – Sale",
-     "domain": "manchestereveningnews.co.uk",
-     "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/bomb-squad-sale-live-emergency-34960461",
-     "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article34960885.ece/ALTERNATES/s615/0_Image_7A76F5AA-738D-46D9-A9A8-84DE42A0A3D7jpeg.jpg",
-     "image_external": true,
-     "scope": "nearby",
-     "near": "Sale"
-    },
-    {
-     "title": "Trafford pupils launch new campaign to inspire young people into careers",
-     "excerpt": "",
-     "date": "28 Nov 2026",
+     "date": "3 Dec 2026",
      "tag": "Nearby · Urmston",
-     "tone": "neutral",
-     "source": "Messenger Newspapers",
-     "domain": "messengernewspapers.co.uk",
-     "url": "https://www.messengernewspapers.co.uk/news/26760342.trafford-pupils-launch-campaign-inspire-young-people/?ref=rss",
-     "image": "https://www.messengernewspapers.co.uk/resources/images/21761039/",
-     "image_external": true,
-     "scope": "nearby",
-     "near": "Urmston"
-    },
-    {
-     "title": "Cinema changes, home extensions and tree felling in Trafford planning roundup",
-     "excerpt": "",
-     "date": "27 Nov 2026",
-     "tag": "Nearby · Urmston",
-     "tone": "neutral",
-     "source": "Messenger Newspapers",
-     "domain": "messengernewspapers.co.uk",
-     "url": "https://www.messengernewspapers.co.uk/news/26755454.latest-trafford-planning-applications-across-borough/?ref=rss",
-     "image": "https://www.messengernewspapers.co.uk/resources/images/19248239/",
-     "image_external": true,
-     "scope": "nearby",
-     "near": "Urmston"
-    },
-    {
-     "title": "Cars stuck behind broken down DPD van in Stretford for over FIVE hours as drivers say they're 'fed up'",
-     "excerpt": "",
-     "date": "28 Nov 2026",
-     "tag": "Nearby · Stretford",
      "tone": "neutral",
      "source": "Manchester Evening News – Trafford",
      "domain": "manchestereveningnews.co.uk",
-     "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/cars-stuck-behind-broken-down-34981179",
-     "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article34981173.ece/ALTERNATES/s615/0_AMR_MEN_281126_DPD_03jpeg.jpg",
+     "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/doctor-told-family-urmston-boy-35006180",
+     "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article35007144.ece/ALTERNATES/s615/0_Boy-8-diagnosed-with-blood-cancer-after-achey-legs-put-down-to-a-virus-by-GP.jpg",
      "image_external": true,
      "scope": "nearby",
-     "near": "Stretford"
+     "near": "Urmston"
+    },
+    {
+     "title": "Sale golf pro's bid to conquer St Andrews with hickory clubs in charity challenge",
+     "excerpt": "",
+     "date": "6 Dec 2026",
+     "tag": "Nearby news",
+     "tone": "neutral",
+     "source": "Manchester Evening News – Sale",
+     "domain": "manchestereveningnews.co.uk",
+     "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/sale-golf-pros-bid-conquer-35016482",
+     "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article35019406.ece/ALTERNATES/s615/0_Peter-Mackenzie.jpg",
+     "image_external": true,
+     "scope": "nearby"
+    },
+    {
+     "title": "Wendy's vs McDonald's vs Burger King: Who wins the battle of the A56 fast-food giants?",
+     "excerpt": "",
+     "date": "6 Dec 2026",
+     "tag": "Nearby news",
+     "tone": "neutral",
+     "source": "Manchester Evening News – Sale",
+     "domain": "manchestereveningnews.co.uk",
+     "url": "https://www.manchestereveningnews.co.uk/whats-on/food-drink-news/wendys-vs-mcdonalds-vs-burger-35003417",
+     "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article35012016.ece/ALTERNATES/s615/1_burgers.jpg",
+     "image_external": true,
+     "scope": "nearby"
+    },
+    {
+     "title": "Vandals rip out fences put in to deter 'thugs' at park",
+     "excerpt": "",
+     "date": "7 Dec 2026",
+     "tag": "Greater Manchester",
+     "tone": "neutral",
+     "source": "BBC News – Manchester",
+     "domain": "bbc.co.uk",
+     "url": "https://www.bbc.co.uk/news/articles/cmreg10w7pppo?at_medium=RSS&at_campaign=rss",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9be9/live/3a5acf70-f263-11f1-96a0-edd3735fea89.jpg",
+     "image_external": true,
+     "scope": "nearby"
     }
    ],
-   "period": "Publisher feeds checked 2026-11-30",
+   "period": "Publisher feeds checked 2026-12-07",
    "geography": "Ashton upon Mersey",
    "source": {
     "name": "Local publisher RSS feeds",
@@ -705,7 +702,9 @@
     "Manchester Evening News – Trafford",
     "Manchester Evening News – Sale",
     "Altrincham Today",
-    "Manchester Evening News – Urmston"
+    "Manchester Evening News – Urmston",
+    "Manchester Evening News – Greater Manchester",
+    "BBC News – Manchester"
    ],
    "feed_links": [
     {
@@ -727,6 +726,14 @@
     {
      "name": "Manchester Evening News – Urmston",
      "url": "https://www.manchestereveningnews.co.uk/all-about/urmston?service=rss"
+    },
+    {
+     "name": "Manchester Evening News – Greater Manchester",
+     "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/?service=rss"
+    },
+    {
+     "name": "BBC News – Manchester",
+     "url": "https://feeds.bbci.co.uk/news/england/manchester/rss.xml"
     }
    ],
    "scope": "nearby",
@@ -1114,7 +1121,7 @@
       "operators": [
        "Warrington's Own Buses"
       ],
-      "trips": 53,
+      "trips": 125,
       "school": false
      },
      {
@@ -1128,7 +1135,7 @@
       "operators": [
        "Warrington's Own Buses"
       ],
-      "trips": 10,
+      "trips": 30,
       "school": false
      },
      {
@@ -1258,7 +1265,7 @@
     "tram_map": "https://tfgm.com/ways-to-travel/tram/network-map",
     "rail_reviewed": "2026-10-12"
    },
-   "period": "Timetable downloaded 2026-11-30",
+   "period": "Timetable downloaded 2026-12-07",
    "geography": "Stops within 1 km of the centre of Ashton upon Mersey",
    "source": {
     "name": "TfGM bus and Metrolink timetables (GTFS)",
@@ -1405,5 +1412,5 @@
    "note": "Access to jobs, education, healthcare, shops and leisure by walking, cycling, public transport and driving."
   }
  },
- "updated": "2026-11-30"
+ "updated": "2026-12-07"
 }

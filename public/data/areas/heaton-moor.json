@@ -724,60 +724,60 @@
   "news": {
    "value": [
     {
-     "title": "First look inside McDonald's Cheadle restaurant as fast food chain reveals brand-new features",
+     "title": "Cheadle LIVE as emergency services shut road in 'serious' incident - updates",
      "excerpt": "",
-     "date": "26 Nov 2026",
+     "date": "3 Dec 2026",
      "tag": "Nearby · Cheadle",
      "tone": "neutral",
      "source": "Manchester Evening News – Stockport",
      "domain": "manchestereveningnews.co.uk",
-     "url": "https://www.manchestereveningnews.co.uk/whats-on/food-drink-news/first-look-inside-mcdonalds-cheadle-34966206",
-     "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article34968686.ece/ALTERNATES/s615/1_McDonalds-Cheadle-Stanley-Green-Opening-3.jpg",
+     "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/cheadle-live-emergency-services-shut-35004291",
+     "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article35004613.ece/ALTERNATES/s615/0_Cheadle-fire.jpg",
      "image_external": true,
      "scope": "nearby",
      "near": "Cheadle"
     },
     {
-     "title": "New curriculum will prepare 'children for the future', minister tells MPs",
+     "title": "Vandals rip out fences put in to deter 'thugs' at park",
      "excerpt": "",
-     "date": "30 Nov 2026",
+     "date": "7 Dec 2026",
      "tag": "Greater Manchester",
      "tone": "neutral",
      "source": "BBC News – Manchester",
      "domain": "bbc.co.uk",
-     "url": "https://www.bbc.co.uk/news/articles/cqn8340xvvxlo?at_medium=RSS&at_campaign=rss",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/09c1/live/f9ad9c50-ece0-11f1-bea7-dbdff43ac2cf.jpg",
+     "url": "https://www.bbc.co.uk/news/articles/cmreg10w7pppo?at_medium=RSS&at_campaign=rss",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9be9/live/3a5acf70-f263-11f1-96a0-edd3735fea89.jpg",
      "image_external": true,
      "scope": "nearby"
     },
     {
-     "title": "Man City contact Pro Ref over incidents v Arsenal",
+     "title": "Police update after man arrested in disturbance outside Manchester United's Carrington training ground",
      "excerpt": "",
-     "date": "30 Nov 2026",
-     "tag": "Greater Manchester",
-     "tone": "neutral",
-     "source": "BBC News – Manchester",
-     "domain": "bbc.co.uk",
-     "url": "https://www.bbc.co.uk/sport/football/articles/c68x019reje4o?at_medium=RSS&at_campaign=rss",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/23e4/live/af6a6be0-ece1-11f1-bea7-dbdff43ac2cf.jpg",
-     "image_external": true,
-     "scope": "nearby"
-    },
-    {
-     "title": "‘Huge moment’ as Whistl banned from using trucks at controversial Astley warehouse site",
-     "excerpt": "",
-     "date": "30 Nov 2026",
+     "date": "7 Dec 2026",
      "tag": "Greater Manchester",
      "tone": "neutral",
      "source": "Manchester Evening News – Greater Manchester",
      "domain": "manchestereveningnews.co.uk",
-     "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/huge-moment-whistl-banned-using-34988347",
-     "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article34988309.ece/ALTERNATES/s615/1_whistl-65.jpg",
+     "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/police-update-after-man-arrested-35023154",
+     "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article35016612.ece/ALTERNATES/s615/0_mufc.jpg",
+     "image_external": true,
+     "scope": "nearby"
+    },
+    {
+     "title": "The 'Atlantis' village hidden beneath a Greater Manchester reservoir",
+     "excerpt": "",
+     "date": "7 Dec 2026",
+     "tag": "Greater Manchester",
+     "tone": "neutral",
+     "source": "Manchester Evening News – Greater Manchester",
+     "domain": "manchestereveningnews.co.uk",
+     "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/atlantis-village-hidden-beneath-greater-35009600",
+     "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article21112547.ece/ALTERNATES/s615/1_Bygones0918.jpg",
      "image_external": true,
      "scope": "nearby"
     }
    ],
-   "period": "Publisher feeds checked 2026-11-30",
+   "period": "Publisher feeds checked 2026-12-07",
    "geography": "Heaton Moor",
    "source": {
     "name": "Local publisher RSS feeds",
@@ -1163,7 +1163,7 @@
       "operators": [
        "Bee Network"
       ],
-      "trips": 5859,
+      "trips": 4316,
       "school": false
      },
      {
@@ -1176,7 +1176,7 @@
       "operators": [
        "Bee Network"
       ],
-      "trips": 669,
+      "trips": 496,
       "school": false
      },
      {
@@ -1187,7 +1187,7 @@
       "operators": [
        "Bee Network"
       ],
-      "trips": 576,
+      "trips": 410,
       "school": false
      },
      {
@@ -1224,7 +1224,7 @@
       "operators": [
        "Bee Network"
       ],
-      "trips": 51,
+      "trips": 34,
       "school": false
      },
      {
@@ -1261,8 +1261,8 @@
       "school": false
      },
      {
-      "number": "787",
-      "from": "St. Thomas More RC College",
+      "number": "811",
+      "from": "St James' Catholic High School",
       "to": "Heaton Chapel",
       "via": [],
       "operators": [
@@ -1272,14 +1272,14 @@
       "school": true
      },
      {
-      "number": "811",
-      "from": "St James' Catholic High School",
+      "number": "787",
+      "from": "St. Thomas More RC College",
       "to": "Heaton Chapel",
       "via": [],
       "operators": [
        "Bee Network"
       ],
-      "trips": 4,
+      "trips": 2,
       "school": true
      },
      {
@@ -1324,7 +1324,7 @@
     "tram_map": "https://tfgm.com/ways-to-travel/tram/network-map",
     "rail_reviewed": "2026-10-12"
    },
-   "period": "Timetable downloaded 2026-11-30",
+   "period": "Timetable downloaded 2026-12-07",
    "geography": "Stops within 1 km of the centre of Heaton Moor",
    "source": {
     "name": "TfGM bus and Metrolink timetables (GTFS)",
@@ -1475,5 +1475,5 @@
    "note": "Access to jobs, education, healthcare, shops and leisure by walking, cycling, public transport and driving."
   }
  },
- "updated": "2026-11-30"
+ "updated": "2026-12-07"
 }

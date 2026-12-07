@@ -664,88 +664,101 @@
   "news": {
    "value": [
     {
-     "title": "Blow for Timperley traders as bid to halt parking charges is defeated",
+     "title": "2,500 homes, new park and primary school: Trafford to seek residents' views on former Timperley Wedge plans",
      "excerpt": "",
-     "date": "20 Nov 2026",
+     "date": "7 Dec 2026",
+     "tag": "Schools",
+     "tone": "success",
+     "source": "Altrincham Today",
+     "domain": "altrincham.todaynews.co.uk",
+     "url": "https://altrincham.todaynews.co.uk/news/2026/12/07/2-500-homes-new-park-and-primary-school-trafford-to-seek-residents-views-on-former-timperley-wedge-plans/",
+     "image": "https://storage.ghost.io/c/09/ce/09cee984-fa22-44f2-a16f-e4d816e662de/content/images/2026/12/wedge1.webp",
+     "image_external": true,
+     "scope": "local"
+    },
+    {
+     "title": "Police seize fly-tipper's van in Timperley after Hale dumping incident",
+     "excerpt": "",
+     "date": "1 Dec 2026",
      "tag": "Local news",
      "tone": "neutral",
      "source": "Altrincham Today",
      "domain": "altrincham.todaynews.co.uk",
-     "url": "https://altrincham.todaynews.co.uk/news/2026/11/20/blow-for-timperley-traders-as-bid-to-halt-parking-charges-is-defeated/",
-     "image": "https://storage.ghost.io/c/09/ce/09cee984-fa22-44f2-a16f-e4d816e662de/content/images/2026/11/thorley-1.jpg",
+     "url": "https://altrincham.todaynews.co.uk/news/2026/12/01/police-seize-fly-tippers-van-in-timperley-after-hale-dumping-incident/",
+     "image": "https://storage.ghost.io/c/09/ce/09cee984-fa22-44f2-a16f-e4d816e662de/content/images/2026/12/flytip.jpg",
      "image_external": true,
      "scope": "local"
     },
     {
-     "title": "Councillors to vote on calls to scrap planned Timperley parking charges",
+     "title": "Prolific shoplifter who targeted Timperley shops jailed for six months",
      "excerpt": "",
-     "date": "18 Nov 2026",
-     "tag": "Planning",
-     "tone": "accent",
+     "date": "1 Dec 2026",
+     "tag": "Local news",
+     "tone": "neutral",
      "source": "Altrincham Today",
      "domain": "altrincham.todaynews.co.uk",
-     "url": "https://altrincham.todaynews.co.uk/news/2026/11/18/councillors-to-vote-on-calls-to-scrap-planned-timperley-parking-charges/",
-     "image": "https://storage.ghost.io/c/09/ce/09cee984-fa22-44f2-a16f-e4d816e662de/content/images/2026/11/thorley.jpg",
+     "url": "https://altrincham.todaynews.co.uk/news/2026/12/01/prolific-shoplifter-who-targeted-timperley-shops-jailed-for-six-months/",
+     "image": "https://storage.ghost.io/c/09/ce/09cee984-fa22-44f2-a16f-e4d816e662de/content/images/2026/12/shoplifter.jpg",
      "image_external": true,
      "scope": "local"
     },
     {
-     "title": "Protected in Altrincham: Is your prestige car properly insured?",
+     "title": "Altrincham College to create new school garden with help from housebuilder",
      "excerpt": "",
-     "date": "30 Nov 2026",
+     "date": "7 Dec 2026",
      "tag": "Nearby · Altrincham",
      "tone": "neutral",
      "source": "Altrincham Today",
      "domain": "altrincham.todaynews.co.uk",
-     "url": "https://altrincham.todaynews.co.uk/columns/2026/11/30/protected-in-altrincham-is-your-prestige-car-properly-insured/",
-     "image": "https://storage.ghost.io/c/09/ce/09cee984-fa22-44f2-a16f-e4d816e662de/content/images/2026/11/Stuart-Siddall-7-2--1--1.jpg",
+     "url": "https://altrincham.todaynews.co.uk/news/2026/12/07/altrincham-college-to-create-new-school-garden-with-help-from-housebuilder/",
+     "image": "https://storage.ghost.io/c/09/ce/09cee984-fa22-44f2-a16f-e4d816e662de/content/images/2026/12/ACP-17.png",
      "image_external": true,
      "scope": "nearby",
      "near": "Altrincham"
     },
     {
-     "title": "Altrincham FC offers free match tickets to men struggling with mental health",
+     "title": "\"He took our financial security\": Altrincham company director sentenced over £390,000 fraud",
      "excerpt": "",
-     "date": "29 Nov 2026",
+     "date": "7 Dec 2026",
      "tag": "Nearby · Altrincham",
      "tone": "neutral",
-     "source": "Messenger Newspapers",
-     "domain": "messengernewspapers.co.uk",
-     "url": "https://www.messengernewspapers.co.uk/news/26765154.altrincham-fc-offers-free-tickets-support-mens-health/?ref=rss",
-     "image": "https://www.messengernewspapers.co.uk/resources/images/21767173/",
+     "source": "Altrincham Today",
+     "domain": "altrincham.todaynews.co.uk",
+     "url": "https://altrincham.todaynews.co.uk/news/2026/12/07/he-took-our-financial-security-altrincham-company-director-sentenced-over-390-000-fraud/",
+     "image": "https://storage.ghost.io/c/09/ce/09cee984-fa22-44f2-a16f-e4d816e662de/content/images/2026/12/doleman.png",
      "image_external": true,
      "scope": "nearby",
      "near": "Altrincham"
     },
     {
-     "title": "Bomb squad in Sale RECAP as emergency services cordon off street and homes evacuated",
+     "title": "Female entrepreneurs come together in Hale for new business networking event",
      "excerpt": "",
-     "date": "24 Nov 2026",
-     "tag": "Nearby · Sale",
+     "date": "3 Dec 2026",
+     "tag": "Nearby · Hale",
      "tone": "neutral",
-     "source": "Manchester Evening News – Sale",
-     "domain": "manchestereveningnews.co.uk",
-     "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/bomb-squad-sale-live-emergency-34960461",
-     "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article34960885.ece/ALTERNATES/s615/0_Image_7A76F5AA-738D-46D9-A9A8-84DE42A0A3D7jpeg.jpg",
+     "source": "Altrincham Today",
+     "domain": "altrincham.todaynews.co.uk",
+     "url": "https://altrincham.todaynews.co.uk/news/2026/12/03/female-entrepreneurs-come-together-in-hale-for-new-business-networking-event/",
+     "image": "https://storage.ghost.io/c/09/ce/09cee984-fa22-44f2-a16f-e4d816e662de/content/images/2026/12/V_H_1721-copy--1-.jpg",
      "image_external": true,
      "scope": "nearby",
-     "near": "Sale"
+     "near": "Hale"
     },
     {
-     "title": "New curriculum will prepare 'children for the future', minister tells MPs",
+     "title": "Vandals rip out fences put in to deter 'thugs' at park",
      "excerpt": "",
-     "date": "30 Nov 2026",
+     "date": "7 Dec 2026",
      "tag": "Greater Manchester",
      "tone": "neutral",
      "source": "BBC News – Manchester",
      "domain": "bbc.co.uk",
-     "url": "https://www.bbc.co.uk/news/articles/cqn8340xvvxlo?at_medium=RSS&at_campaign=rss",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/09c1/live/f9ad9c50-ece0-11f1-bea7-dbdff43ac2cf.jpg",
+     "url": "https://www.bbc.co.uk/news/articles/cmreg10w7pppo?at_medium=RSS&at_campaign=rss",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9be9/live/3a5acf70-f263-11f1-96a0-edd3735fea89.jpg",
      "image_external": true,
      "scope": "nearby"
     }
    ],
-   "period": "Publisher feeds checked 2026-11-30",
+   "period": "Publisher feeds checked 2026-12-07",
    "geography": "Timperley",
    "source": {
     "name": "Local publisher RSS feeds",
@@ -757,6 +770,7 @@
     "Altrincham Today",
     "Messenger Newspapers",
     "Manchester Evening News – Trafford",
+    "Manchester Evening News – Altrincham",
     "Manchester Evening News – Sale",
     "Manchester Evening News – Greater Manchester",
     "BBC News – Manchester"
@@ -775,6 +789,10 @@
      "url": "https://www.manchestereveningnews.co.uk/all-about/trafford?service=rss"
     },
     {
+     "name": "Manchester Evening News – Altrincham",
+     "url": "https://www.manchestereveningnews.co.uk/all-about/altrincham?service=rss"
+    },
+    {
      "name": "Manchester Evening News – Sale",
      "url": "https://www.manchestereveningnews.co.uk/all-about/sale?service=rss"
     },
@@ -788,7 +806,7 @@
     }
    ],
    "scope": "local",
-   "local_count": 2,
+   "local_count": 3,
    "nearby_count": 4,
    "note": "Headlines and links only; RSS images are referenced from the publisher when supplied and are not copied."
   },
@@ -1143,7 +1161,7 @@
       "operators": [
        "Bee Network"
       ],
-      "trips": 1100,
+      "trips": 636,
       "school": false
      },
      {
@@ -1154,7 +1172,7 @@
       "operators": [
        "Bee Network"
       ],
-      "trips": 348,
+      "trips": 253,
       "school": false
      },
      {
@@ -1463,7 +1481,7 @@
     "tram_map": "https://tfgm.com/ways-to-travel/tram/network-map",
     "rail_reviewed": "2026-10-12"
    },
-   "period": "Timetable downloaded 2026-11-30",
+   "period": "Timetable downloaded 2026-12-07",
    "geography": "Stops within 1 km of the centre of Timperley",
    "source": {
     "name": "TfGM bus and Metrolink timetables (GTFS)",
@@ -1617,5 +1635,5 @@
    "note": "Access to jobs, education, healthcare, shops and leisure by walking, cycling, public transport and driving."
   }
  },
- "updated": "2026-11-30"
+ "updated": "2026-12-07"
 }
