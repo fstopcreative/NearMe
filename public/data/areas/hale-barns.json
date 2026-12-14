@@ -634,63 +634,63 @@
   "news": {
    "value": [
     {
-     "title": "Female entrepreneurs come together in Hale for new business networking event",
+     "title": "Police appeal after man injured in glass attack at Timperley pub",
      "excerpt": "",
-     "date": "3 Dec 2026",
-     "tag": "Nearby · Hale",
-     "tone": "neutral",
-     "source": "Altrincham Today",
-     "domain": "altrincham.todaynews.co.uk",
-     "url": "https://altrincham.todaynews.co.uk/news/2026/12/03/female-entrepreneurs-come-together-in-hale-for-new-business-networking-event/",
-     "image": "https://storage.ghost.io/c/09/ce/09cee984-fa22-44f2-a16f-e4d816e662de/content/images/2026/12/V_H_1721-copy--1-.jpg",
-     "image_external": true,
-     "scope": "nearby",
-     "near": "Hale"
-    },
-    {
-     "title": "2,500 homes, new park and primary school: Trafford to seek residents' views on former Timperley Wedge plans",
-     "excerpt": "",
-     "date": "7 Dec 2026",
+     "date": "14 Dec 2026",
      "tag": "Nearby · Timperley",
      "tone": "neutral",
      "source": "Altrincham Today",
      "domain": "altrincham.todaynews.co.uk",
-     "url": "https://altrincham.todaynews.co.uk/news/2026/12/07/2-500-homes-new-park-and-primary-school-trafford-to-seek-residents-views-on-former-timperley-wedge-plans/",
-     "image": "https://storage.ghost.io/c/09/ce/09cee984-fa22-44f2-a16f-e4d816e662de/content/images/2026/12/wedge1.webp",
+     "url": "https://altrincham.todaynews.co.uk/news/2026/12/14/police-appeal-after-man-injured-in-glass-attack-at-timperley-pub/",
+     "image": "https://storage.ghost.io/c/09/ce/09cee984-fa22-44f2-a16f-e4d816e662de/content/images/2026/12/938251569_2281935409866316_1348162233069187612_n.jpg",
      "image_external": true,
      "scope": "nearby",
      "near": "Timperley"
     },
     {
-     "title": "Police seize fly-tipper's van in Timperley after Hale dumping incident",
+     "title": "2,500 homes, a school and a new tram stop: The plan for Timperley’s countryside",
      "excerpt": "",
-     "date": "1 Dec 2026",
+     "date": "9 Dec 2026",
      "tag": "Nearby · Timperley",
      "tone": "neutral",
-     "source": "Altrincham Today",
-     "domain": "altrincham.todaynews.co.uk",
-     "url": "https://altrincham.todaynews.co.uk/news/2026/12/01/police-seize-fly-tippers-van-in-timperley-after-hale-dumping-incident/",
-     "image": "https://storage.ghost.io/c/09/ce/09cee984-fa22-44f2-a16f-e4d816e662de/content/images/2026/12/flytip.jpg",
+     "source": "Manchester Evening News – Trafford",
+     "domain": "manchestereveningnews.co.uk",
+     "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/2500-homes-school-new-tram-35030663",
+     "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article35030692.ece/ALTERNATES/s615/0_Davenport-Green-Masterplan-Sketch.jpg",
      "image_external": true,
      "scope": "nearby",
      "near": "Timperley"
     },
     {
-     "title": "Altrincham College to create new school garden with help from housebuilder",
+     "title": "Christmas bin collections 2026: All the changes to collection days in Altrincham and Trafford",
      "excerpt": "",
-     "date": "7 Dec 2026",
+     "date": "14 Dec 2026",
      "tag": "Nearby · Altrincham",
      "tone": "neutral",
      "source": "Altrincham Today",
      "domain": "altrincham.todaynews.co.uk",
-     "url": "https://altrincham.todaynews.co.uk/news/2026/12/07/altrincham-college-to-create-new-school-garden-with-help-from-housebuilder/",
-     "image": "https://storage.ghost.io/c/09/ce/09cee984-fa22-44f2-a16f-e4d816e662de/content/images/2026/12/ACP-17.png",
+     "url": "https://altrincham.todaynews.co.uk/news/2026/12/14/christmas-bin-collections-2026-all-the-changes-to-collection-days-in-altrincham-and-trafford/",
+     "image": "https://storage.ghost.io/c/09/ce/09cee984-fa22-44f2-a16f-e4d816e662de/content/images/2026/12/bins.webp",
+     "image_external": true,
+     "scope": "nearby",
+     "near": "Altrincham"
+    },
+    {
+     "title": "The amazing Altrincham bakery born out of Lockdown with award-winning breads, and irresistible pastries and cakes",
+     "excerpt": "",
+     "date": "12 Dec 2026",
+     "tag": "Nearby · Altrincham",
+     "tone": "neutral",
+     "source": "Manchester Evening News – Trafford",
+     "domain": "manchestereveningnews.co.uk",
+     "url": "https://www.manchestereveningnews.co.uk/whats-on/food-drink-news/amazing-altrincham-bakery-born-out-35038414",
+     "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article35038494.ece/ALTERNATES/s615/1_Altrincham-voxes.jpg",
      "image_external": true,
      "scope": "nearby",
      "near": "Altrincham"
     }
    ],
-   "period": "Publisher feeds checked 2026-12-07",
+   "period": "Publisher feeds checked 2026-12-14",
    "geography": "Hale Barns",
    "source": {
     "name": "Local publisher RSS feeds",
@@ -1122,6 +1122,19 @@
       "school": false
      },
      {
+      "number": "249",
+      "from": "Wythenshawe",
+      "to": "Altrincham",
+      "via": [
+       "Wythenshawe Hospital"
+      ],
+      "operators": [
+       "Bee Network"
+      ],
+      "trips": 4,
+      "school": false
+     },
+     {
       "number": "761",
       "from": "Heaton Mersey",
       "to": "St Ambrose",
@@ -1182,6 +1195,17 @@
       "school": false
      },
      {
+      "number": "766",
+      "from": "Davyhulme",
+      "to": "St Ambrose College",
+      "via": [],
+      "operators": [
+       "Bee Network"
+      ],
+      "trips": 8,
+      "school": true
+     },
+     {
       "number": "763",
       "from": "Burnage Academy",
       "to": "St Ambrose College",
@@ -1195,17 +1219,6 @@
      {
       "number": "765",
       "from": "Oldfield Brow",
-      "to": "St Ambrose College",
-      "via": [],
-      "operators": [
-       "Bee Network"
-      ],
-      "trips": 4,
-      "school": true
-     },
-     {
-      "number": "766",
-      "from": "Davyhulme",
       "to": "St Ambrose College",
       "via": [],
       "operators": [
@@ -1292,7 +1305,7 @@
       "school": true
      }
     ],
-    "bus_total": 20,
+    "bus_total": 21,
     "rail": [
      {
       "name": "Manchester Airport",
@@ -1337,7 +1350,7 @@
     "tram_map": "https://tfgm.com/ways-to-travel/tram/network-map",
     "rail_reviewed": "2026-10-12"
    },
-   "period": "Timetable downloaded 2026-12-07",
+   "period": "Timetable downloaded 2026-12-14",
    "geography": "Stops within 1 km of the centre of Hale Barns",
    "source": {
     "name": "TfGM bus and Metrolink timetables (GTFS)",
@@ -1401,13 +1414,13 @@
      }
     ]
    },
-   "period": "Latest inspections as at 31 October 2026",
+   "period": "Latest inspections as at 30 November 2026",
    "geography": "5 nearest state primary and secondary schools to the centre of Hale Barns",
    "source": {
     "name": "Ofsted management information: state-funded schools, latest inspections",
     "url": "https://www.gov.uk/government/statistical-data-sets/monthly-management-information-ofsteds-school-inspections-outcomes",
     "licence": "Open Government Licence v3.0",
-    "file": "https://assets.publishing.service.gov.uk/media/6af2dfeb8b63641b15a5c8ba/Management_information_-_state-funded_schools_-_latest_inspections_as_at_31_October_2026.csv"
+    "file": "https://assets.publishing.service.gov.uk/media/6b1824a4c1defdb83a50f5ca/Management_information_-_state-funded_schools_-_latest_inspections_as_at_30_November_2026.csv"
    },
    "status": "ok",
    "method": "Indicative 0–10 score: Outstanding 10, Good 7.5, Requires improvement 5, Inadequate 2.5; report cards: Exceptional 10, Strong 8.5, Expected 7, Needs attention 4.5, Urgent improvement 2 (mean of the evaluation areas); inspections with no overall grade use the mean of their key judgements."
@@ -1485,5 +1498,5 @@
    "note": "Access to jobs, education, healthcare, shops and leisure by walking, cycling, public transport and driving."
   }
  },
- "updated": "2026-12-07"
+ "updated": "2026-12-14"
 }

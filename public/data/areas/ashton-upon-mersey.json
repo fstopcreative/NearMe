@@ -636,60 +636,59 @@
   "news": {
    "value": [
     {
-     "title": "Doctor told family of Urmston boy, 8, he had iron deficiency three times before heartbreaking disagnosis",
+     "title": "Trafford pub issues statement after being forced to introduce new entry rules",
      "excerpt": "",
-     "date": "3 Dec 2026",
-     "tag": "Nearby · Urmston",
-     "tone": "neutral",
-     "source": "Manchester Evening News – Trafford",
-     "domain": "manchestereveningnews.co.uk",
-     "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/doctor-told-family-urmston-boy-35006180",
-     "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article35007144.ece/ALTERNATES/s615/0_Boy-8-diagnosed-with-blood-cancer-after-achey-legs-put-down-to-a-virus-by-GP.jpg",
-     "image_external": true,
-     "scope": "nearby",
-     "near": "Urmston"
-    },
-    {
-     "title": "Sale golf pro's bid to conquer St Andrews with hickory clubs in charity challenge",
-     "excerpt": "",
-     "date": "6 Dec 2026",
+     "date": "10 Dec 2026",
      "tag": "Nearby news",
      "tone": "neutral",
      "source": "Manchester Evening News – Sale",
      "domain": "manchestereveningnews.co.uk",
-     "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/sale-golf-pros-bid-conquer-35016482",
-     "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article35019406.ece/ALTERNATES/s615/0_Peter-Mackenzie.jpg",
+     "url": "https://www.manchestereveningnews.co.uk/whats-on/food-drink-news/trafford-pub-issues-statement-after-35035899",
+     "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article35038154.ece/ALTERNATES/s615/1_AMR_MEN_101226_TTH.jpg",
      "image_external": true,
      "scope": "nearby"
     },
     {
-     "title": "Wendy's vs McDonald's vs Burger King: Who wins the battle of the A56 fast-food giants?",
+     "title": "Greater Manchester magistrate receives reprimand for misconduct over 'inexcusable' incident",
      "excerpt": "",
-     "date": "6 Dec 2026",
-     "tag": "Nearby news",
-     "tone": "neutral",
-     "source": "Manchester Evening News – Sale",
-     "domain": "manchestereveningnews.co.uk",
-     "url": "https://www.manchestereveningnews.co.uk/whats-on/food-drink-news/wendys-vs-mcdonalds-vs-burger-35003417",
-     "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article35012016.ece/ALTERNATES/s615/1_burgers.jpg",
-     "image_external": true,
-     "scope": "nearby"
-    },
-    {
-     "title": "Vandals rip out fences put in to deter 'thugs' at park",
-     "excerpt": "",
-     "date": "7 Dec 2026",
+     "date": "14 Dec 2026",
      "tag": "Greater Manchester",
      "tone": "neutral",
-     "source": "BBC News – Manchester",
-     "domain": "bbc.co.uk",
-     "url": "https://www.bbc.co.uk/news/articles/cmreg10w7pppo?at_medium=RSS&at_campaign=rss",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9be9/live/3a5acf70-f263-11f1-96a0-edd3735fea89.jpg",
+     "source": "Manchester Evening News – Greater Manchester",
+     "domain": "manchestereveningnews.co.uk",
+     "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/greater-manchester-magistrate-receives-reprimand-35055961",
+     "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article34873841.ece/ALTERNATES/s615/1_Chris-Brown-court-case.jpg",
+     "image_external": true,
+     "scope": "nearby"
+    },
+    {
+     "title": "10 areas of Greater Manchester where house prices have plummeted",
+     "excerpt": "",
+     "date": "14 Dec 2026",
+     "tag": "Greater Manchester",
+     "tone": "neutral",
+     "source": "Manchester Evening News – Greater Manchester",
+     "domain": "manchestereveningnews.co.uk",
+     "url": "https://www.manchestereveningnews.co.uk/news/property/10-areas-greater-manchester-house-35055143",
+     "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article34741631.ece/ALTERNATES/s615/4_GettyImages-2262693125-1.jpg",
+     "image_external": true,
+     "scope": "nearby"
+    },
+    {
+     "title": "The council worker who walked away with £900,000, and the antiquated systems that made it easy",
+     "excerpt": "",
+     "date": "14 Dec 2026",
+     "tag": "Greater Manchester",
+     "tone": "neutral",
+     "source": "Manchester Evening News – Greater Manchester",
+     "domain": "manchestereveningnews.co.uk",
+     "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/council-worker-who-walked-away-35055276",
+     "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article35055255.ece/ALTERNATES/s615/0_richard-shaw.jpg",
      "image_external": true,
      "scope": "nearby"
     }
    ],
-   "period": "Publisher feeds checked 2026-12-07",
+   "period": "Publisher feeds checked 2026-12-14",
    "geography": "Ashton upon Mersey",
    "source": {
     "name": "Local publisher RSS feeds",
@@ -812,7 +811,7 @@
      "type": "Train station",
      "dist_mi": 1.4,
      "tone": "--ax-viz-violet",
-     "ll": "53.44832,-2.35366",
+     "ll": "53.44821,-2.35439",
      "dist": "1.4 mi"
     }
    ],
@@ -1085,7 +1084,7 @@
       "operators": [
        "Bee Network"
       ],
-      "trips": 439,
+      "trips": 443,
       "school": false
      },
      {
@@ -1161,6 +1160,17 @@
       "school": true
      },
      {
+      "number": "746",
+      "from": "Altrincham Grammar School",
+      "to": "Brooklands",
+      "via": [],
+      "operators": [
+       "Bee Network"
+      ],
+      "trips": 5,
+      "school": true
+     },
+     {
       "number": "776",
       "from": "Sale",
       "to": "Altrincham College",
@@ -1169,17 +1179,6 @@
        "Bee Network"
       ],
       "trips": 4,
-      "school": true
-     },
-     {
-      "number": "746",
-      "from": "Altrincham Grammar School",
-      "to": "Brooklands",
-      "via": [],
-      "operators": [
-       "Bee Network"
-      ],
-      "trips": 2,
       "school": true
      },
      {
@@ -1265,7 +1264,7 @@
     "tram_map": "https://tfgm.com/ways-to-travel/tram/network-map",
     "rail_reviewed": "2026-10-12"
    },
-   "period": "Timetable downloaded 2026-12-07",
+   "period": "Timetable downloaded 2026-12-14",
    "geography": "Stops within 1 km of the centre of Ashton upon Mersey",
    "source": {
     "name": "TfGM bus and Metrolink timetables (GTFS)",
@@ -1329,13 +1328,13 @@
      }
     ]
    },
-   "period": "Latest inspections as at 31 October 2026",
+   "period": "Latest inspections as at 30 November 2026",
    "geography": "5 nearest state primary and secondary schools to the centre of Ashton upon Mersey",
    "source": {
     "name": "Ofsted management information: state-funded schools, latest inspections",
     "url": "https://www.gov.uk/government/statistical-data-sets/monthly-management-information-ofsteds-school-inspections-outcomes",
     "licence": "Open Government Licence v3.0",
-    "file": "https://assets.publishing.service.gov.uk/media/6af2dfeb8b63641b15a5c8ba/Management_information_-_state-funded_schools_-_latest_inspections_as_at_31_October_2026.csv"
+    "file": "https://assets.publishing.service.gov.uk/media/6b1824a4c1defdb83a50f5ca/Management_information_-_state-funded_schools_-_latest_inspections_as_at_30_November_2026.csv"
    },
    "status": "ok",
    "method": "Indicative 0–10 score: Outstanding 10, Good 7.5, Requires improvement 5, Inadequate 2.5; report cards: Exceptional 10, Strong 8.5, Expected 7, Needs attention 4.5, Urgent improvement 2 (mean of the evaluation areas); inspections with no overall grade use the mean of their key judgements."
@@ -1412,5 +1411,5 @@
    "note": "Access to jobs, education, healthcare, shops and leisure by walking, cycling, public transport and driving."
   }
  },
- "updated": "2026-12-07"
+ "updated": "2026-12-14"
 }

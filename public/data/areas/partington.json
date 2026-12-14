@@ -460,7 +460,7 @@
   "development_sites": {
    "value": {
     "count": 23,
-    "homes": 619,
+    "homes": 622,
     "hectares": 14.0,
     "permissioned": 11,
     "sites": [
@@ -693,60 +693,60 @@
   "news": {
    "value": [
     {
-     "title": "Two police officers injured in Manchester United fan protest at Carrington",
+     "title": "Carrington school issues new statement after shutting over Manchester United fans protest rumours",
      "excerpt": "",
-     "date": "5 Dec 2026",
+     "date": "10 Dec 2026",
      "tag": "Nearby · Carrington",
      "tone": "neutral",
      "source": "Manchester Evening News – Trafford",
      "domain": "manchestereveningnews.co.uk",
-     "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/breaking-arrest-two-police-officers-35016601",
-     "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article35016608.ece/ALTERNATES/s615/1_Manchester-United-v-Coventry-City-Premier-League-202627.jpg",
+     "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/carrington-school-issues-new-statement-35040068",
+     "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article35025151.ece/ALTERNATES/s615/0_Manchester-United-v-Coventry-City-Premier-League-202627.jpg",
      "image_external": true,
      "scope": "nearby",
      "near": "Carrington"
     },
     {
-     "title": "Fallowfield couple brought to justice after 'multiple' people found sleeping in building",
+     "title": "Trafford Centre Boxing Day sales - opening times and shops NOT opening on December 26",
      "excerpt": "",
-     "date": "7 Dec 2026",
+     "date": "14 Dec 2026",
      "tag": "Nearby news",
      "tone": "neutral",
      "source": "Manchester Evening News – Trafford",
      "domain": "manchestereveningnews.co.uk",
-     "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/fallowfield-couple-brought-justice-after-35021407",
-     "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article35021458.ece/ALTERNATES/s615/0_Moss-Road-outbuildings-2.jpg",
+     "url": "https://www.manchestereveningnews.co.uk/whats-on/whats-on-news/trafford-centre-boxing-day-sales-35052016",
+     "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article35055569.ece/ALTERNATES/s615/1_HARIBO-Holly-Jolly-Grotto.jpg",
      "image_external": true,
      "scope": "nearby"
     },
     {
-     "title": "Sale golf pro's bid to conquer St Andrews with hickory clubs in charity challenge",
+     "title": "Salford taxi driver taken to court after he's snared at Manchester United match",
      "excerpt": "",
-     "date": "6 Dec 2026",
+     "date": "14 Dec 2026",
      "tag": "Nearby news",
      "tone": "neutral",
      "source": "Manchester Evening News – Trafford",
      "domain": "manchestereveningnews.co.uk",
-     "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/sale-golf-pros-bid-conquer-35016482",
-     "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article35019406.ece/ALTERNATES/s615/0_Peter-Mackenzie.jpg",
+     "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/salford-taxi-driver-taken-court-35052281",
+     "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article32580409.ece/ALTERNATES/s615/3_Manchester-United-FC-v-Wolverhampton-Wanderers-FC-Premier-League.jpg",
      "image_external": true,
      "scope": "nearby"
     },
     {
-     "title": "The planning battle that could decide the fate of an 84-football-pitch mega data centre",
+     "title": "'Every penny counts': Inside the Greater Manchester food desert town",
      "excerpt": "",
-     "date": "6 Dec 2026",
+     "date": "13 Dec 2026",
      "tag": "Nearby news",
      "tone": "neutral",
      "source": "Manchester Evening News – Trafford",
      "domain": "manchestereveningnews.co.uk",
-     "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/planning-battle-could-decide-fate-35008692",
-     "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article35008854.ece/ALTERNATES/s615/0_Farmland-where-the-Spode-Green-Data-Centre-is-proposed-2.jpg",
+     "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/every-penny-counts-inside-greater-35032758",
+     "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article35032813.ece/ALTERNATES/s615/0_Progressive-Partington-campaign-for-supermarket-1.jpg",
      "image_external": true,
      "scope": "nearby"
     }
    ],
-   "period": "Publisher feeds checked 2026-12-07",
+   "period": "Publisher feeds checked 2026-12-14",
    "geography": "Partington",
    "source": {
     "name": "Local publisher RSS feeds",
@@ -1101,7 +1101,18 @@
       "operators": [
        "Bee Network"
       ],
-      "trips": 678,
+      "trips": 677,
+      "school": false
+     },
+     {
+      "number": "255",
+      "from": "Manchester",
+      "to": "Partington",
+      "via": [],
+      "operators": [
+       "Bee Network"
+      ],
+      "trips": 508,
       "school": false
      },
      {
@@ -1123,18 +1134,7 @@
       "operators": [
        "Bee Network"
       ],
-      "trips": 387,
-      "school": false
-     },
-     {
-      "number": "255",
-      "from": "Partington",
-      "to": "Manchester",
-      "via": [],
-      "operators": [
-       "Bee Network"
-      ],
-      "trips": 237,
+      "trips": 386,
       "school": false
      },
      {
@@ -1186,7 +1186,7 @@
       "operators": [
        "Bee Network"
       ],
-      "trips": 4,
+      "trips": 6,
       "school": false
      },
      {
@@ -1215,6 +1215,17 @@
       "school": false
      },
      {
+      "number": "995",
+      "from": "St Patrick's High School",
+      "to": "Cadishead",
+      "via": [],
+      "operators": [
+       "Bee Network"
+      ],
+      "trips": 3,
+      "school": true
+     },
+     {
       "number": "795",
       "from": "Cadishead",
       "to": "Wellacre Academy",
@@ -1229,17 +1240,6 @@
       "number": "736",
       "from": "Ashton-on-Mersey",
       "to": "Broadoak School",
-      "via": [],
-      "operators": [
-       "Bee Network"
-      ],
-      "trips": 2,
-      "school": true
-     },
-     {
-      "number": "995",
-      "from": "St Patrick's High School",
-      "to": "Cadishead",
       "via": [],
       "operators": [
        "Bee Network"
@@ -1272,7 +1272,7 @@
     "tram_map": "https://tfgm.com/ways-to-travel/tram/network-map",
     "rail_reviewed": "2026-10-12"
    },
-   "period": "Timetable downloaded 2026-12-07",
+   "period": "Timetable downloaded 2026-12-14",
    "geography": "Stops within 1 km of the centre of Partington",
    "source": {
     "name": "TfGM bus and Metrolink timetables (GTFS)",
@@ -1336,13 +1336,13 @@
      }
     ]
    },
-   "period": "Latest inspections as at 31 October 2026",
+   "period": "Latest inspections as at 30 November 2026",
    "geography": "5 nearest state primary and secondary schools to the centre of Partington",
    "source": {
     "name": "Ofsted management information: state-funded schools, latest inspections",
     "url": "https://www.gov.uk/government/statistical-data-sets/monthly-management-information-ofsteds-school-inspections-outcomes",
     "licence": "Open Government Licence v3.0",
-    "file": "https://assets.publishing.service.gov.uk/media/6af2dfeb8b63641b15a5c8ba/Management_information_-_state-funded_schools_-_latest_inspections_as_at_31_October_2026.csv"
+    "file": "https://assets.publishing.service.gov.uk/media/6b1824a4c1defdb83a50f5ca/Management_information_-_state-funded_schools_-_latest_inspections_as_at_30_November_2026.csv"
    },
    "status": "ok",
    "method": "Indicative 0–10 score: Outstanding 10, Good 7.5, Requires improvement 5, Inadequate 2.5; report cards: Exceptional 10, Strong 8.5, Expected 7, Needs attention 4.5, Urgent improvement 2 (mean of the evaluation areas); inspections with no overall grade use the mean of their key judgements."
@@ -1416,5 +1416,5 @@
    "note": "Access to jobs, education, healthcare, shops and leisure by walking, cycling, public transport and driving."
   }
  },
- "updated": "2026-12-07"
+ "updated": "2026-12-14"
 }

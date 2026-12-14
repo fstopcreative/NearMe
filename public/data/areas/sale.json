@@ -477,10 +477,20 @@
   "development_sites": {
    "value": {
     "count": 3,
-    "homes": 93,
+    "homes": 155,
     "hectares": 5.0,
     "permissioned": 1,
     "sites": [
+     {
+      "name": "Crossford Court, Dane Road, Sale, M33 7BZ",
+      "ref": "2605",
+      "homes": 62,
+      "hectares": 3.08,
+      "status": "Permission granted",
+      "permission_date": "2019-01-16",
+      "distance_mi": 0.5,
+      "url": "https://mappinggm.org.uk/gmodin/?lyrs=brownfield_2019_gm#os_maps_light/17/53.431453/-2.3180011"
+     },
      {
       "name": "Trafford Magistrates' Court, Ashton Lane, Sale, M33 7NR",
       "ref": "2369",
@@ -500,16 +510,6 @@
       "permission_date": null,
       "distance_mi": 0.4,
       "url": "https://mappinggm.org.uk/gmodin"
-     },
-     {
-      "name": "Crossford Court, Dane Road, Sale, M33 7BZ",
-      "ref": "2605",
-      "homes": null,
-      "hectares": 3.08,
-      "status": "Permission granted",
-      "permission_date": "2019-01-16",
-      "distance_mi": 0.5,
-      "url": "https://mappinggm.org.uk/gmodin/?lyrs=brownfield_2019_gm#os_maps_light/17/53.431453/-2.3180011"
      }
     ]
    },
@@ -660,62 +660,61 @@
   "news": {
    "value": [
     {
-     "title": "2,500 homes, new park and primary school: Trafford to seek residents' views on former Timperley Wedge plans",
+     "title": "Police appeal after man injured in glass attack at Timperley pub",
      "excerpt": "",
-     "date": "7 Dec 2026",
+     "date": "14 Dec 2026",
      "tag": "Nearby · Timperley",
      "tone": "neutral",
      "source": "Altrincham Today",
      "domain": "altrincham.todaynews.co.uk",
-     "url": "https://altrincham.todaynews.co.uk/news/2026/12/07/2-500-homes-new-park-and-primary-school-trafford-to-seek-residents-views-on-former-timperley-wedge-plans/",
-     "image": "https://storage.ghost.io/c/09/ce/09cee984-fa22-44f2-a16f-e4d816e662de/content/images/2026/12/wedge1.webp",
+     "url": "https://altrincham.todaynews.co.uk/news/2026/12/14/police-appeal-after-man-injured-in-glass-attack-at-timperley-pub/",
+     "image": "https://storage.ghost.io/c/09/ce/09cee984-fa22-44f2-a16f-e4d816e662de/content/images/2026/12/938251569_2281935409866316_1348162233069187612_n.jpg",
      "image_external": true,
      "scope": "nearby",
      "near": "Timperley"
     },
     {
-     "title": "Police seize fly-tipper's van in Timperley after Hale dumping incident",
+     "title": "2,500 homes, a school and a new tram stop: The plan for Timperley’s countryside",
      "excerpt": "",
-     "date": "1 Dec 2026",
+     "date": "9 Dec 2026",
      "tag": "Nearby · Timperley",
-     "tone": "neutral",
-     "source": "Altrincham Today",
-     "domain": "altrincham.todaynews.co.uk",
-     "url": "https://altrincham.todaynews.co.uk/news/2026/12/01/police-seize-fly-tippers-van-in-timperley-after-hale-dumping-incident/",
-     "image": "https://storage.ghost.io/c/09/ce/09cee984-fa22-44f2-a16f-e4d816e662de/content/images/2026/12/flytip.jpg",
-     "image_external": true,
-     "scope": "nearby",
-     "near": "Timperley"
-    },
-    {
-     "title": "Doctor told family of Urmston boy, 8, he had iron deficiency three times before heartbreaking disagnosis",
-     "excerpt": "",
-     "date": "3 Dec 2026",
-     "tag": "Nearby · Urmston",
      "tone": "neutral",
      "source": "Manchester Evening News – Trafford",
      "domain": "manchestereveningnews.co.uk",
-     "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/doctor-told-family-urmston-boy-35006180",
-     "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article35007144.ece/ALTERNATES/s615/0_Boy-8-diagnosed-with-blood-cancer-after-achey-legs-put-down-to-a-virus-by-GP.jpg",
+     "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/2500-homes-school-new-tram-35030663",
+     "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article35030692.ece/ALTERNATES/s615/0_Davenport-Green-Masterplan-Sketch.jpg",
      "image_external": true,
      "scope": "nearby",
-     "near": "Urmston"
+     "near": "Timperley"
     },
     {
-     "title": "Sale golf pro's bid to conquer St Andrews with hickory clubs in charity challenge",
+     "title": "Trafford pub issues statement after being forced to introduce new entry rules",
      "excerpt": "",
-     "date": "6 Dec 2026",
+     "date": "10 Dec 2026",
      "tag": "Nearby news",
      "tone": "neutral",
      "source": "Manchester Evening News – Sale",
      "domain": "manchestereveningnews.co.uk",
-     "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/sale-golf-pros-bid-conquer-35016482",
-     "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article35019406.ece/ALTERNATES/s615/0_Peter-Mackenzie.jpg",
+     "url": "https://www.manchestereveningnews.co.uk/whats-on/food-drink-news/trafford-pub-issues-statement-after-35035899",
+     "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article35038154.ece/ALTERNATES/s615/1_AMR_MEN_101226_TTH.jpg",
+     "image_external": true,
+     "scope": "nearby"
+    },
+    {
+     "title": "Greater Manchester magistrate receives reprimand for misconduct over 'inexcusable' incident",
+     "excerpt": "",
+     "date": "14 Dec 2026",
+     "tag": "Greater Manchester",
+     "tone": "neutral",
+     "source": "Manchester Evening News – Greater Manchester",
+     "domain": "manchestereveningnews.co.uk",
+     "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/greater-manchester-magistrate-receives-reprimand-35055961",
+     "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article34873841.ece/ALTERNATES/s615/1_Chris-Brown-court-case.jpg",
      "image_external": true,
      "scope": "nearby"
     }
    ],
-   "period": "Publisher feeds checked 2026-12-07",
+   "period": "Publisher feeds checked 2026-12-14",
    "geography": "Sale",
    "source": {
     "name": "Local publisher RSS feeds",
@@ -727,7 +726,9 @@
     "Messenger Newspapers",
     "Manchester Evening News – Trafford",
     "Manchester Evening News – Sale",
-    "Altrincham Today"
+    "Altrincham Today",
+    "Manchester Evening News – Greater Manchester",
+    "BBC News – Manchester"
    ],
    "feed_links": [
     {
@@ -745,6 +746,14 @@
     {
      "name": "Altrincham Today",
      "url": "https://altrincham.todaynews.co.uk/feed/"
+    },
+    {
+     "name": "Manchester Evening News – Greater Manchester",
+     "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/?service=rss"
+    },
+    {
+     "name": "BBC News – Manchester",
+     "url": "https://feeds.bbci.co.uk/news/england/manchester/rss.xml"
     }
    ],
    "scope": "nearby",
@@ -1133,7 +1142,7 @@
       "operators": [
        "Bee Network"
       ],
-      "trips": 593,
+      "trips": 580,
       "school": false
      },
      {
@@ -1144,7 +1153,7 @@
       "operators": [
        "Bee Network"
       ],
-      "trips": 439,
+      "trips": 443,
       "school": false
      },
      {
@@ -1275,6 +1284,17 @@
       "school": true
      },
      {
+      "number": "746",
+      "from": "Altrincham Grammar School",
+      "to": "Brooklands",
+      "via": [],
+      "operators": [
+       "Bee Network"
+      ],
+      "trips": 5,
+      "school": true
+     },
+     {
       "number": "737",
       "from": "Sale",
       "to": "Altrincham College of Arts",
@@ -1352,17 +1372,6 @@
       "school": true
      },
      {
-      "number": "746",
-      "from": "Altrincham Grammar School",
-      "to": "Brooklands",
-      "via": [],
-      "operators": [
-       "Bee Network"
-      ],
-      "trips": 2,
-      "school": true
-     },
-     {
       "number": "759",
       "from": "Altrincham Girls Grammar",
       "to": "Loreto Gramma",
@@ -1420,7 +1429,7 @@
     "tram_map": "https://tfgm.com/ways-to-travel/tram/network-map",
     "rail_reviewed": "2026-10-12"
    },
-   "period": "Timetable downloaded 2026-12-07",
+   "period": "Timetable downloaded 2026-12-14",
    "geography": "Stops within 1 km of the centre of Sale",
    "source": {
     "name": "TfGM bus and Metrolink timetables (GTFS)",
@@ -1435,9 +1444,9 @@
     "score": 9.2,
     "schools": 5,
     "mix": {
-     "outstanding": 2,
+     "outstanding": 1,
      "good": 1,
-     "report": 1,
+     "report": 2,
      "below": 0,
      "none": 1
     },
@@ -1478,19 +1487,19 @@
       "name": "Sale Grammar School",
       "phase": "Secondary",
       "distance_mi": 0.5,
-      "grade": "Outstanding",
-      "date": "2022-09-27",
+      "grade": "Exceptional",
+      "date": "2026-11-08",
       "url": ""
      }
     ]
    },
-   "period": "Latest inspections as at 31 October 2026",
+   "period": "Latest inspections as at 30 November 2026",
    "geography": "5 nearest state primary and secondary schools to the centre of Sale",
    "source": {
     "name": "Ofsted management information: state-funded schools, latest inspections",
     "url": "https://www.gov.uk/government/statistical-data-sets/monthly-management-information-ofsteds-school-inspections-outcomes",
     "licence": "Open Government Licence v3.0",
-    "file": "https://assets.publishing.service.gov.uk/media/6af2dfeb8b63641b15a5c8ba/Management_information_-_state-funded_schools_-_latest_inspections_as_at_31_October_2026.csv"
+    "file": "https://assets.publishing.service.gov.uk/media/6b1824a4c1defdb83a50f5ca/Management_information_-_state-funded_schools_-_latest_inspections_as_at_30_November_2026.csv"
    },
    "status": "ok",
    "method": "Indicative 0–10 score: Outstanding 10, Good 7.5, Requires improvement 5, Inadequate 2.5; report cards: Exceptional 10, Strong 8.5, Expected 7, Needs attention 4.5, Urgent improvement 2 (mean of the evaluation areas); inspections with no overall grade use the mean of their key judgements."
@@ -1590,5 +1599,5 @@
    "note": "Access to jobs, education, healthcare, shops and leisure by walking, cycling, public transport and driving."
   }
  },
- "updated": "2026-12-07"
+ "updated": "2026-12-14"
 }

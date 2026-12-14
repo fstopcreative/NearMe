@@ -591,111 +591,111 @@
   "news": {
    "value": [
     {
-     "title": "Vandals rip out fences put in to deter 'thugs' at park",
+     "title": "Greater Manchester magistrate receives reprimand for misconduct over 'inexcusable' incident",
      "excerpt": "",
-     "date": "7 Dec 2026",
-     "tag": "Local news",
-     "tone": "neutral",
-     "source": "BBC News – Manchester",
-     "domain": "bbc.co.uk",
-     "url": "https://www.bbc.co.uk/news/articles/cmreg10w7pppo?at_medium=RSS&at_campaign=rss",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9be9/live/3a5acf70-f263-11f1-96a0-edd3735fea89.jpg",
-     "image_external": true,
-     "scope": "local"
-    },
-    {
-     "title": "Police update after man arrested in disturbance outside Manchester United's Carrington training ground",
-     "excerpt": "",
-     "date": "7 Dec 2026",
+     "date": "14 Dec 2026",
      "tag": "Local news",
      "tone": "neutral",
      "source": "Manchester Evening News – Greater Manchester",
      "domain": "manchestereveningnews.co.uk",
-     "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/police-update-after-man-arrested-35023154",
-     "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article35016612.ece/ALTERNATES/s615/0_mufc.jpg",
+     "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/greater-manchester-magistrate-receives-reprimand-35055961",
+     "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article34873841.ece/ALTERNATES/s615/1_Chris-Brown-court-case.jpg",
      "image_external": true,
      "scope": "local"
     },
     {
-     "title": "The 'Atlantis' village hidden beneath a Greater Manchester reservoir",
+     "title": "10 areas of Greater Manchester where house prices have plummeted",
      "excerpt": "",
-     "date": "7 Dec 2026",
+     "date": "14 Dec 2026",
      "tag": "Local news",
      "tone": "neutral",
      "source": "Manchester Evening News – Greater Manchester",
      "domain": "manchestereveningnews.co.uk",
-     "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/atlantis-village-hidden-beneath-greater-35009600",
-     "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article21112547.ece/ALTERNATES/s615/1_Bygones0918.jpg",
+     "url": "https://www.manchestereveningnews.co.uk/news/property/10-areas-greater-manchester-house-35055143",
+     "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article34741631.ece/ALTERNATES/s615/4_GettyImages-2262693125-1.jpg",
      "image_external": true,
      "scope": "local"
     },
     {
-     "title": "M62 RECAP as all traffic held eastbound due to emergency repairs",
+     "title": "The council worker who walked away with £900,000, and the antiquated systems that made it easy",
      "excerpt": "",
-     "date": "7 Dec 2026",
+     "date": "14 Dec 2026",
+     "tag": "Local news",
+     "tone": "neutral",
+     "source": "Manchester Evening News – Greater Manchester",
+     "domain": "manchestereveningnews.co.uk",
+     "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/council-worker-who-walked-away-35055276",
+     "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article35055255.ece/ALTERNATES/s615/0_richard-shaw.jpg",
+     "image_external": true,
+     "scope": "local"
+    },
+    {
+     "title": "Christmas ‘light and noise’ disruption for residents as new train station work intensifies",
+     "excerpt": "",
+     "date": "14 Dec 2026",
      "tag": "Transport",
      "tone": "info",
      "source": "Manchester Evening News – Greater Manchester",
      "domain": "manchestereveningnews.co.uk",
-     "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/m62-live-traffic-held-eastbound-35022746",
-     "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article35022775.ece/ALTERNATES/s615/0_image-14.png",
+     "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/christmas-light-noise-disruption-residents-35055733",
+     "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article35055732.ece/ALTERNATES/s615/0_gol15.jpg",
      "image_external": true,
      "scope": "local"
     },
     {
-     "title": "Police issue update after Heywood primary schools and nursery placed on lockdown",
+     "title": "Dragons' Den disaster and devastating fire behind mum's booming business",
      "excerpt": "",
-     "date": "7 Dec 2026",
-     "tag": "Schools",
-     "tone": "success",
-     "source": "Manchester Evening News – Greater Manchester",
-     "domain": "manchestereveningnews.co.uk",
-     "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/police-issue-update-after-heywood-35023027",
-     "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article35020670.ece/ALTERNATES/s615/0_Heywood-school.jpg",
-     "image_external": true,
-     "scope": "local"
-    },
-    {
-     "title": "Pochettino criticises Premier League over Yoro injury",
-     "excerpt": "",
-     "date": "7 Dec 2026",
-     "tag": "Local news",
-     "tone": "neutral",
-     "source": "BBC News – Manchester",
-     "domain": "bbc.co.uk",
-     "url": "https://www.bbc.co.uk/sport/football/articles/cw5y1vjy4r52o?at_medium=RSS&at_campaign=rss",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/fc4c/live/e8495120-f23a-11f1-99a1-253766e7ad8b.jpg",
-     "image_external": true,
-     "scope": "local"
-    },
-    {
-     "title": "Maresca 'did not speak' about charges when joining",
-     "excerpt": "",
-     "date": "7 Dec 2026",
-     "tag": "Local news",
-     "tone": "neutral",
-     "source": "BBC News – Manchester",
-     "domain": "bbc.co.uk",
-     "url": "https://www.bbc.co.uk/sport/football/articles/c39w9qx4ydpzo?at_medium=RSS&at_campaign=rss",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d90d/live/e66984e0-f24b-11f1-9dd6-fbf6818d6ef3.jpg",
-     "image_external": true,
-     "scope": "local"
-    },
-    {
-     "title": "The £17m revamp for one Greater Manchester town is moving forward",
-     "excerpt": "",
-     "date": "7 Dec 2026",
+     "date": "14 Dec 2026",
      "tag": "Local news",
      "tone": "neutral",
      "source": "Manchester Evening News – Greater Manchester",
      "domain": "manchestereveningnews.co.uk",
-     "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/17m-revamp-one-greater-manchester-35022594",
-     "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article35022586.ece/ALTERNATES/s615/1_Aerial-image-of-Denton-in-Tameside.jpg",
+     "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/dragons-den-disaster-devastating-fire-35054150",
+     "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article35055273.ece/ALTERNATES/s615/0_EGR_141226bubble_02JPG.jpg",
+     "image_external": true,
+     "scope": "local"
+    },
+    {
+     "title": "Husband who drugged and abused wife denies telling defendant he and wife were 'playing out a fantasy'",
+     "excerpt": "",
+     "date": "14 Dec 2026",
+     "tag": "Local news",
+     "tone": "neutral",
+     "source": "Manchester Evening News – Greater Manchester",
+     "domain": "manchestereveningnews.co.uk",
+     "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/husband-who-drugged-abused-wife-35055505",
+     "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article34973697.ece/ALTERNATES/s615/1_Stockport_Trial_Blog_Image1.jpg",
+     "image_external": true,
+     "scope": "local"
+    },
+    {
+     "title": "I spent £5,000-a-year funding my alcohol problem, but a Christmas Day row got me sober",
+     "excerpt": "",
+     "date": "14 Dec 2026",
+     "tag": "Local news",
+     "tone": "neutral",
+     "source": "Manchester Evening News – Greater Manchester",
+     "domain": "manchestereveningnews.co.uk",
+     "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/spent-5000-year-funding-alcohol-35054643",
+     "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article35054680.ece/ALTERNATES/s615/0_I-was-blackout-drunk-for-daughters-Christmases-until-family-rift-ended-£5k-habit.jpg",
+     "image_external": true,
+     "scope": "local"
+    },
+    {
+     "title": "Husband stabbed wife over and over in tragic row at Bury home then took his own life on motorway",
+     "excerpt": "",
+     "date": "14 Dec 2026",
+     "tag": "Local news",
+     "tone": "neutral",
+     "source": "Manchester Evening News – Greater Manchester",
+     "domain": "manchestereveningnews.co.uk",
+     "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/husband-stabbed-wife-over-over-35053533",
+     "image": "https://i2-prod.lancs.live/incoming/article29966044.ece/ALTERNATES/s615/1_Barbara-Nomakhosi-death.jpg",
      "image_external": true,
      "scope": "local"
     }
    ],
-   "period": "Publisher feeds checked 2026-12-07",
+   "period": "Publisher feeds checked 2026-12-14",
    "geography": "Greater Manchester",
    "source": {
     "name": "Local publisher RSS feeds",
@@ -988,22 +988,22 @@
       "line": "Pink Line",
       "from": "East Didsbury",
       "to": "Rochdale Town Centre",
-      "trips": 3409,
+      "trips": 3253,
       "colour": "#e94f8a"
-     },
-     {
-      "line": "Red Line",
-      "from": "Trafford Centre",
-      "to": "Crumpsall",
-      "trips": 2578,
-      "colour": "#e30613"
      },
      {
       "line": "Blue Line",
       "from": "Ashton-under-Lyne",
       "to": "Bury",
-      "trips": 2464,
+      "trips": 2465,
       "colour": "#0097d7"
+     },
+     {
+      "line": "Red Line",
+      "from": "Trafford Centre",
+      "to": "Crumpsall",
+      "trips": 2424,
+      "colour": "#e30613"
      },
      {
       "line": "Purple Line",
@@ -1063,6 +1063,17 @@
        "Bee Network"
       ],
       "trips": 2398,
+      "school": false
+     },
+     {
+      "number": "142",
+      "from": "East Didsbury",
+      "to": "Parrs Wood",
+      "via": [],
+      "operators": [
+       "Bee Network"
+      ],
+      "trips": 2168,
       "school": false
      },
      {
@@ -1153,6 +1164,17 @@
       "school": false
      },
      {
+      "number": "203",
+      "from": "Stockport",
+      "to": "Manchester",
+      "via": [],
+      "operators": [
+       "Bee Network"
+      ],
+      "trips": 1576,
+      "school": false
+     },
+     {
       "number": "330",
       "from": "Stockport",
       "to": "Ashton",
@@ -1174,7 +1196,7 @@
       "operators": [
        "Bee Network"
       ],
-      "trips": 1524,
+      "trips": 1517,
       "school": false
      },
      {
@@ -1185,7 +1207,18 @@
       "operators": [
        "Bee Network"
       ],
-      "trips": 1452,
+      "trips": 1456,
+      "school": false
+     },
+     {
+      "number": "250",
+      "from": "Manchester",
+      "to": "Trafford Centre",
+      "via": [],
+      "operators": [
+       "Bee Network"
+      ],
+      "trips": 1414,
       "school": false
      },
      {
@@ -1222,7 +1255,7 @@
       "operators": [
        "Bee Network"
       ],
-      "trips": 1398,
+      "trips": 1399,
       "school": false
      },
      {
@@ -1239,6 +1272,28 @@
       "school": false
      },
      {
+      "number": "17",
+      "from": "Manchester",
+      "to": "Rochdale",
+      "via": [],
+      "operators": [
+       "Bee Network"
+      ],
+      "trips": 1383,
+      "school": false
+     },
+     {
+      "number": "201",
+      "from": "Hattersley",
+      "to": "Manchester",
+      "via": [],
+      "operators": [
+       "Bee Network"
+      ],
+      "trips": 1337,
+      "school": false
+     },
+     {
       "number": "8",
       "from": "Bolton",
       "to": "Manchester",
@@ -1247,6 +1302,17 @@
        "Bee Network"
       ],
       "trips": 1335,
+      "school": false
+     },
+     {
+      "number": "83",
+      "from": "Manchester",
+      "to": "Oldham",
+      "via": [],
+      "operators": [
+       "Bee Network"
+      ],
+      "trips": 1321,
       "school": false
      },
      {
@@ -1300,105 +1366,29 @@
       "school": false
      },
      {
-      "number": "142",
-      "from": "Manchester, Piccadilly Gardens",
-      "to": "Parrs Wood",
+      "number": "409",
+      "from": "Rochdale",
+      "to": "Ashton",
       "via": [],
       "operators": [
        "Bee Network"
       ],
-      "trips": 1230,
+      "trips": 1227,
       "school": false
      },
      {
-      "number": "575",
-      "from": "Bolton",
-      "to": "Wigan",
-      "via": [
-       "Horwich"
-      ],
-      "operators": [
-       "Bee Network"
-      ],
-      "trips": 1080,
-      "school": false
-     },
-     {
-      "number": "368",
-      "from": "Stockport",
-      "to": "Manchester Airport",
-      "via": [
-       "Wythenshawe"
-      ],
-      "operators": [
-       "Bee Network"
-      ],
-      "trips": 1063,
-      "school": false
-     },
-     {
-      "number": "501",
-      "from": "Johnson Fold",
-      "to": "Farnworth",
-      "via": [
-       "Bolton Interchange"
-      ],
-      "operators": [
-       "Bee Network"
-      ],
-      "trips": 1012,
-      "school": false
-     },
-     {
-      "number": "52",
-      "from": "Trafford Centre",
-      "to": "Failsworth",
+      "number": "18",
+      "from": "Manchester Royal Infirmary",
+      "to": "Langley",
       "via": [],
       "operators": [
        "Bee Network"
       ],
-      "trips": 1010,
-      "school": false
-     },
-     {
-      "number": "610",
-      "from": "Wigan",
-      "to": "Leigh",
-      "via": [],
-      "operators": [
-       "Bee Network"
-      ],
-      "trips": 977,
-      "school": false
-     },
-     {
-      "number": "263",
-      "from": "Altrincham",
-      "to": "Manchester",
-      "via": [],
-      "operators": [
-       "Bee Network"
-      ],
-      "trips": 965,
-      "school": false
-     },
-     {
-      "number": "464",
-      "from": "Accrington",
-      "to": "Ro",
-      "via": [
-       "Haslingden",
-       "Rawtenstall",
-       "Bacup"
-      ],
-      "operators": [
-       "Blackburn Bus Company"
-      ],
-      "trips": 934,
+      "trips": 1208,
       "school": false
      }
     ],
-    "bus_total": 600,
+    "bus_total": 603,
     "rail": [
      {
       "name": "Manchester Piccadilly",
@@ -1496,7 +1486,7 @@
     "tram_map": "https://tfgm.com/ways-to-travel/tram/network-map",
     "rail_reviewed": "2026-10-12"
    },
-   "period": "Timetable downloaded 2026-12-07",
+   "period": "Timetable downloaded 2026-12-14",
    "geography": "Whole Greater Manchester network",
    "source": {
     "name": "TfGM bus and Metrolink timetables (GTFS)",
@@ -1511,21 +1501,21 @@
     "score": 7.5,
     "schools": 1028,
     "mix": {
-     "outstanding": 67,
-     "good": 518,
-     "report": 207,
-     "below": 40,
-     "none": 196
+     "outstanding": 66,
+     "good": 490,
+     "report": 244,
+     "below": 33,
+     "none": 195
     },
     "nearest": []
    },
-   "period": "Latest inspections as at 31 October 2026",
+   "period": "Latest inspections as at 30 November 2026",
    "geography": "All state-funded primary and secondary schools in the ten Greater Manchester boroughs",
    "source": {
     "name": "Ofsted management information: state-funded schools, latest inspections",
     "url": "https://www.gov.uk/government/statistical-data-sets/monthly-management-information-ofsteds-school-inspections-outcomes",
     "licence": "Open Government Licence v3.0",
-    "file": "https://assets.publishing.service.gov.uk/media/6af2dfeb8b63641b15a5c8ba/Management_information_-_state-funded_schools_-_latest_inspections_as_at_31_October_2026.csv"
+    "file": "https://assets.publishing.service.gov.uk/media/6b1824a4c1defdb83a50f5ca/Management_information_-_state-funded_schools_-_latest_inspections_as_at_30_November_2026.csv"
    },
    "status": "ok",
    "method": "Indicative 0–10 score: Outstanding 10, Good 7.5, Requires improvement 5, Inadequate 2.5; report cards: Exceptional 10, Strong 8.5, Expected 7, Needs attention 4.5, Urgent improvement 2 (mean of the evaluation areas); inspections with no overall grade use the mean of their key judgements."
@@ -1586,5 +1576,5 @@
    "note": "Access to jobs, education, healthcare, shops and leisure by walking, cycling, public transport and driving."
   }
  },
- "updated": "2026-12-07"
+ "updated": "2026-12-14"
 }

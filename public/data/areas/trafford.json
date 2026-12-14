@@ -605,7 +605,7 @@
   "development_sites": {
    "value": {
     "count": 62,
-    "homes": 1840,
+    "homes": 3836,
     "hectares": 45.0,
     "permissioned": 37,
     "sites": [
@@ -618,6 +618,26 @@
       "permission_date": null,
       "distance_mi": null,
       "url": "https://mappinggm.org.uk/gmodin"
+     },
+     {
+      "name": "Pomona Docks II, Pomona Stand, Old Trafford",
+      "ref": "1848-2",
+      "homes": 546,
+      "hectares": 1.62,
+      "status": "Permission granted",
+      "permission_date": "2007-05-04",
+      "distance_mi": null,
+      "url": "https://mappinggm.org.uk/gmodin"
+     },
+     {
+      "name": "Trafford Plaza, 73 Seymour Grove, Old Trafford, M16 0LD",
+      "ref": "2310-02",
+      "homes": 174,
+      "hectares": 0.57,
+      "status": "Permission granted",
+      "permission_date": "2019-07-26",
+      "distance_mi": null,
+      "url": "https://mappinggm.org.uk/gmodin/?lyrs=brownfield_2019_gm#os_maps_light/18/53.459722/-2.2746112"
      },
      {
       "name": "Land at Talbot Road, Stretford",
@@ -650,44 +670,24 @@
       "url": "https://mappinggm.org.uk/gmodin"
      },
      {
-      "name": "Former School and Red Brook Public House, Oak Road, Partington",
-      "ref": "1561",
-      "homes": 89,
-      "hectares": 1.5,
-      "status": "No permission yet",
-      "permission_date": null,
-      "distance_mi": null,
-      "url": "https://mappinggm.org.uk/gmodin/?lyrs=brownfield_2019_gm#os_maps_light/18/53.411341/-2.4335983"
-     },
-     {
-      "name": "Clarendon House, Stamford New Road, Altrincham, WA14 1BY",
-      "ref": "2144",
-      "homes": 60,
-      "hectares": 0.11,
+      "name": "Globe Trading Estate, 88-118 Chorlton Road, Old Trafford, M15 4AL",
+      "ref": "1888",
+      "homes": 107,
+      "hectares": 1.72,
       "status": "Permission granted",
-      "permission_date": "2016-12-08",
+      "permission_date": "2013-04-11",
       "distance_mi": null,
       "url": "https://mappinggm.org.uk/gmodin"
      },
      {
-      "name": "Simpsons Food Factory, Stretford Road, M41 9WH",
-      "ref": "1501",
-      "homes": 58,
-      "hectares": 0.78,
-      "status": "Permission granted",
-      "permission_date": "2017-03-23",
-      "distance_mi": null,
-      "url": "https://mappinggm.org.uk/gmodin"
-     },
-     {
-      "name": "Trafford Magistrates' Court, Ashton Lane, Sale, M33 7NR",
-      "ref": "2369",
-      "homes": 50,
-      "hectares": 1.03,
+      "name": "Petrol Station and adj land at 499 Chester Road, Stretford",
+      "ref": "2234",
+      "homes": 106,
+      "hectares": 0.23,
       "status": "No permission yet",
-      "permission_date": null,
+      "permission_date": "2016-02-29",
       "distance_mi": null,
-      "url": "https://mappinggm.org.uk/gmodin"
+      "url": "https://mappinggm.org.uk/gmodin/?lyrs=brownfield_2019_gm#os_maps_light/18/53.463632/-2.2707202"
      }
     ]
    },
@@ -939,111 +939,111 @@
   "news": {
    "value": [
     {
-     "title": "2,500 homes, new park and primary school: Trafford to seek residents' views on former Timperley Wedge plans",
+     "title": "Trafford Centre Boxing Day sales - opening times and shops NOT opening on December 26",
      "excerpt": "",
-     "date": "7 Dec 2026",
-     "tag": "Schools",
-     "tone": "success",
-     "source": "Altrincham Today",
-     "domain": "altrincham.todaynews.co.uk",
-     "url": "https://altrincham.todaynews.co.uk/news/2026/12/07/2-500-homes-new-park-and-primary-school-trafford-to-seek-residents-views-on-former-timperley-wedge-plans/",
-     "image": "https://storage.ghost.io/c/09/ce/09cee984-fa22-44f2-a16f-e4d816e662de/content/images/2026/12/wedge1.webp",
+     "date": "14 Dec 2026",
+     "tag": "Local news",
+     "tone": "neutral",
+     "source": "Manchester Evening News – Trafford",
+     "domain": "manchestereveningnews.co.uk",
+     "url": "https://www.manchestereveningnews.co.uk/whats-on/whats-on-news/trafford-centre-boxing-day-sales-35052016",
+     "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article35055569.ece/ALTERNATES/s615/1_HARIBO-Holly-Jolly-Grotto.jpg",
      "image_external": true,
      "scope": "local"
     },
     {
-     "title": "Altrincham College to create new school garden with help from housebuilder",
+     "title": "Christmas bin collections 2026: All the changes to collection days in Altrincham and Trafford",
      "excerpt": "",
-     "date": "7 Dec 2026",
-     "tag": "Schools",
-     "tone": "success",
-     "source": "Altrincham Today",
-     "domain": "altrincham.todaynews.co.uk",
-     "url": "https://altrincham.todaynews.co.uk/news/2026/12/07/altrincham-college-to-create-new-school-garden-with-help-from-housebuilder/",
-     "image": "https://storage.ghost.io/c/09/ce/09cee984-fa22-44f2-a16f-e4d816e662de/content/images/2026/12/ACP-17.png",
-     "image_external": true,
-     "scope": "local"
-    },
-    {
-     "title": "\"He took our financial security\": Altrincham company director sentenced over £390,000 fraud",
-     "excerpt": "",
-     "date": "7 Dec 2026",
+     "date": "14 Dec 2026",
      "tag": "Local news",
      "tone": "neutral",
      "source": "Altrincham Today",
      "domain": "altrincham.todaynews.co.uk",
-     "url": "https://altrincham.todaynews.co.uk/news/2026/12/07/he-took-our-financial-security-altrincham-company-director-sentenced-over-390-000-fraud/",
-     "image": "https://storage.ghost.io/c/09/ce/09cee984-fa22-44f2-a16f-e4d816e662de/content/images/2026/12/doleman.png",
+     "url": "https://altrincham.todaynews.co.uk/news/2026/12/14/christmas-bin-collections-2026-all-the-changes-to-collection-days-in-altrincham-and-trafford/",
+     "image": "https://storage.ghost.io/c/09/ce/09cee984-fa22-44f2-a16f-e4d816e662de/content/images/2026/12/bins.webp",
      "image_external": true,
      "scope": "local"
     },
     {
-     "title": "Trafford's most dangerous roads revealed as drivers urged to take extra care",
+     "title": "Police appeal after man injured in glass attack at Timperley pub",
      "excerpt": "",
-     "date": "7 Dec 2026",
-     "tag": "Transport",
-     "tone": "info",
+     "date": "14 Dec 2026",
+     "tag": "Local news",
+     "tone": "neutral",
+     "source": "Altrincham Today",
+     "domain": "altrincham.todaynews.co.uk",
+     "url": "https://altrincham.todaynews.co.uk/news/2026/12/14/police-appeal-after-man-injured-in-glass-attack-at-timperley-pub/",
+     "image": "https://storage.ghost.io/c/09/ce/09cee984-fa22-44f2-a16f-e4d816e662de/content/images/2026/12/938251569_2281935409866316_1348162233069187612_n.jpg",
+     "image_external": true,
+     "scope": "local"
+    },
+    {
+     "title": "Man with links to Trafford wanted on recall to prison",
+     "excerpt": "",
+     "date": "14 Dec 2026",
+     "tag": "Local news",
+     "tone": "neutral",
      "source": "Messenger Newspapers",
      "domain": "messengernewspapers.co.uk",
-     "url": "https://www.messengernewspapers.co.uk/news/26784687.traffords-road-crash-hotspots-revealed-m60-tops-list/?ref=rss",
-     "image": "https://www.messengernewspapers.co.uk/resources/images/19414256/",
+     "url": "https://www.messengernewspapers.co.uk/news/26815949.man-trafford-links-wanted-recall-prison/?ref=rss",
+     "image": "https://www.messengernewspapers.co.uk/resources/images/21841855/",
      "image_external": true,
      "scope": "local"
     },
     {
-     "title": "Vandals rip out fences put in to deter 'thugs' at park",
+     "title": "Greater Manchester magistrate receives reprimand for misconduct over 'inexcusable' incident",
      "excerpt": "",
-     "date": "7 Dec 2026",
-     "tag": "Greater Manchester",
-     "tone": "neutral",
-     "source": "BBC News – Manchester",
-     "domain": "bbc.co.uk",
-     "url": "https://www.bbc.co.uk/news/articles/cmreg10w7pppo?at_medium=RSS&at_campaign=rss",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9be9/live/3a5acf70-f263-11f1-96a0-edd3735fea89.jpg",
-     "image_external": true,
-     "scope": "nearby"
-    },
-    {
-     "title": "The 'Atlantis' village hidden beneath a Greater Manchester reservoir",
-     "excerpt": "",
-     "date": "7 Dec 2026",
+     "date": "14 Dec 2026",
      "tag": "Greater Manchester",
      "tone": "neutral",
      "source": "Manchester Evening News – Greater Manchester",
      "domain": "manchestereveningnews.co.uk",
-     "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/atlantis-village-hidden-beneath-greater-35009600",
-     "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article21112547.ece/ALTERNATES/s615/1_Bygones0918.jpg",
+     "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/greater-manchester-magistrate-receives-reprimand-35055961",
+     "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article34873841.ece/ALTERNATES/s615/1_Chris-Brown-court-case.jpg",
      "image_external": true,
      "scope": "nearby"
     },
     {
-     "title": "M62 RECAP as all traffic held eastbound due to emergency repairs",
+     "title": "10 areas of Greater Manchester where house prices have plummeted",
      "excerpt": "",
-     "date": "7 Dec 2026",
+     "date": "14 Dec 2026",
      "tag": "Greater Manchester",
      "tone": "neutral",
      "source": "Manchester Evening News – Greater Manchester",
      "domain": "manchestereveningnews.co.uk",
-     "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/m62-live-traffic-held-eastbound-35022746",
-     "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article35022775.ece/ALTERNATES/s615/0_image-14.png",
+     "url": "https://www.manchestereveningnews.co.uk/news/property/10-areas-greater-manchester-house-35055143",
+     "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article34741631.ece/ALTERNATES/s615/4_GettyImages-2262693125-1.jpg",
      "image_external": true,
      "scope": "nearby"
     },
     {
-     "title": "Police issue update after Heywood primary schools and nursery placed on lockdown",
+     "title": "The council worker who walked away with £900,000, and the antiquated systems that made it easy",
      "excerpt": "",
-     "date": "7 Dec 2026",
+     "date": "14 Dec 2026",
      "tag": "Greater Manchester",
      "tone": "neutral",
      "source": "Manchester Evening News – Greater Manchester",
      "domain": "manchestereveningnews.co.uk",
-     "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/police-issue-update-after-heywood-35023027",
-     "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article35020670.ece/ALTERNATES/s615/0_Heywood-school.jpg",
+     "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/council-worker-who-walked-away-35055276",
+     "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article35055255.ece/ALTERNATES/s615/0_richard-shaw.jpg",
+     "image_external": true,
+     "scope": "nearby"
+    },
+    {
+     "title": "Christmas ‘light and noise’ disruption for residents as new train station work intensifies",
+     "excerpt": "",
+     "date": "14 Dec 2026",
+     "tag": "Greater Manchester",
+     "tone": "neutral",
+     "source": "Manchester Evening News – Greater Manchester",
+     "domain": "manchestereveningnews.co.uk",
+     "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/christmas-light-noise-disruption-residents-35055733",
+     "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article35055732.ece/ALTERNATES/s615/0_gol15.jpg",
      "image_external": true,
      "scope": "nearby"
     }
    ],
-   "period": "Publisher feeds checked 2026-12-07",
+   "period": "Publisher feeds checked 2026-12-14",
    "geography": "Trafford",
    "source": {
     "name": "Local publisher RSS feeds",
@@ -1467,13 +1467,6 @@
    "value": {
     "trams": [
      {
-      "line": "Pink Line",
-      "from": "East Didsbury",
-      "to": "Rochdale Town Centre",
-      "trips": 3223,
-      "colour": "#e94f8a"
-     },
-     {
       "line": "Yellow Line",
       "from": "Eccles",
       "to": "Piccadilly",
@@ -1481,10 +1474,17 @@
       "colour": "#f5c400"
      },
      {
+      "line": "Pink Line",
+      "from": "East Didsbury",
+      "to": "Rochdale Town Centre",
+      "trips": 3074,
+      "colour": "#e94f8a"
+     },
+     {
       "line": "Red Line",
       "from": "Trafford Centre",
       "to": "Crumpsall",
-      "trips": 2575,
+      "trips": 2421,
       "colour": "#e30613"
      },
      {
@@ -1511,6 +1511,17 @@
     ],
     "buses": [
      {
+      "number": "250",
+      "from": "Manchester",
+      "to": "Trafford Centre",
+      "via": [],
+      "operators": [
+       "Bee Network"
+      ],
+      "trips": 1414,
+      "school": false
+     },
+     {
       "number": "263",
       "from": "Altrincham",
       "to": "Manchester",
@@ -1522,6 +1533,17 @@
       "school": false
      },
      {
+      "number": "256",
+      "from": "Manchester",
+      "to": "Flixton",
+      "via": [],
+      "operators": [
+       "Bee Network"
+      ],
+      "trips": 730,
+      "school": false
+     },
+     {
       "number": "67",
       "from": "Manchester",
       "to": "Cadishead",
@@ -1529,20 +1551,7 @@
       "operators": [
        "Bee Network"
       ],
-      "trips": 678,
-      "school": false
-     },
-     {
-      "number": "250",
-      "from": "Manchester",
-      "to": "Trafford Centre",
-      "via": [
-       "Trafford Park"
-      ],
-      "operators": [
-       "Bee Network"
-      ],
-      "trips": 663,
+      "trips": 677,
       "school": false
      },
      {
@@ -1564,7 +1573,18 @@
       "operators": [
        "Bee Network"
       ],
-      "trips": 636,
+      "trips": 638,
+      "school": false
+     },
+     {
+      "number": "15",
+      "from": "Piccadilly Gardens",
+      "to": "Flixton",
+      "via": [],
+      "operators": [
+       "Bee Network"
+      ],
+      "trips": 597,
       "school": false
      },
      {
@@ -1578,7 +1598,29 @@
       "operators": [
        "Bee Network"
       ],
-      "trips": 593,
+      "trips": 580,
+      "school": false
+     },
+     {
+      "number": "30",
+      "from": "Trafford Centre",
+      "to": "Manchester City Centre",
+      "via": [],
+      "operators": [
+       "Bee Network"
+      ],
+      "trips": 577,
+      "school": false
+     },
+     {
+      "number": "255",
+      "from": "Manchester",
+      "to": "Partington",
+      "via": [],
+      "operators": [
+       "Bee Network"
+      ],
+      "trips": 508,
       "school": false
      },
      {
@@ -1591,7 +1633,7 @@
       "operators": [
        "Bee Network"
       ],
-      "trips": 490,
+      "trips": 491,
       "school": false
      },
      {
@@ -1602,7 +1644,18 @@
       "operators": [
        "Bee Network"
       ],
-      "trips": 439,
+      "trips": 443,
+      "school": false
+     },
+     {
+      "number": "150",
+      "from": "The Trafford Centre",
+      "to": "Gorton",
+      "via": [],
+      "operators": [
+       "Bee Network"
+      ],
+      "trips": 428,
       "school": false
      },
      {
@@ -1635,7 +1688,7 @@
       "operators": [
        "Bee Network"
       ],
-      "trips": 400,
+      "trips": 393,
       "school": false
      },
      {
@@ -1646,46 +1699,7 @@
       "operators": [
        "Bee Network"
       ],
-      "trips": 387,
-      "school": false
-     },
-     {
-      "number": "256",
-      "from": "Manchester",
-      "to": "Flixton",
-      "via": [
-       "Hulme",
-       "Stretford"
-      ],
-      "operators": [
-       "Bee Network"
-      ],
-      "trips": 354,
-      "school": false
-     },
-     {
-      "number": "15",
-      "from": "Piccadilly Gardens",
-      "to": "Flixton",
-      "via": [],
-      "operators": [
-       "Bee Network"
-      ],
-      "trips": 286,
-      "school": false
-     },
-     {
-      "number": "30",
-      "from": "Manchester",
-      "to": "Traff",
-      "via": [
-       "Salford Quays",
-       "Trafford Park"
-      ],
-      "operators": [
-       "Bee Network"
-      ],
-      "trips": 283,
+      "trips": 386,
       "school": false
      },
      {
@@ -1700,17 +1714,6 @@
       "school": false
      },
      {
-      "number": "255",
-      "from": "Partington",
-      "to": "Manchester",
-      "via": [],
-      "operators": [
-       "Bee Network"
-      ],
-      "trips": 237,
-      "school": false
-     },
-     {
       "number": "248",
       "from": "Eccles",
       "to": "Manchester Airport",
@@ -1719,17 +1722,6 @@
        "Bee Network"
       ],
       "trips": 219,
-      "school": false
-     },
-     {
-      "number": "150",
-      "from": "The Trafford Centre",
-      "to": "Gorton",
-      "via": [],
-      "operators": [
-       "Bee Network"
-      ],
-      "trips": 209,
       "school": false
      },
      {
@@ -1975,16 +1967,14 @@
       "school": false
      },
      {
-      "number": "253",
-      "from": "Partington",
-      "to": "Manchester",
-      "via": [
-       "Stretford"
-      ],
+      "number": "755",
+      "from": "Northern Moor",
+      "to": "Altrincham Schools",
+      "via": [],
       "operators": [
        "Bee Network"
       ],
-      "trips": 4,
+      "trips": 6,
       "school": false
      }
     ],
@@ -2159,7 +2149,7 @@
     "tram_map": "https://tfgm.com/ways-to-travel/tram/network-map",
     "rail_reviewed": "2026-10-12"
    },
-   "period": "Timetable downloaded 2026-12-07",
+   "period": "Timetable downloaded 2026-12-14",
    "geography": "Stops within 1 km of each Trafford town centre",
    "source": {
     "name": "TfGM bus and Metrolink timetables (GTFS)",
@@ -2174,21 +2164,21 @@
     "score": 7.9,
     "schools": 82,
     "mix": {
-     "outstanding": 11,
-     "good": 41,
-     "report": 13,
-     "below": 2,
+     "outstanding": 10,
+     "good": 39,
+     "report": 17,
+     "below": 1,
      "none": 15
     },
     "nearest": []
    },
-   "period": "Latest inspections as at 31 October 2026",
+   "period": "Latest inspections as at 30 November 2026",
    "geography": "All state-funded primary and secondary schools in Trafford",
    "source": {
     "name": "Ofsted management information: state-funded schools, latest inspections",
     "url": "https://www.gov.uk/government/statistical-data-sets/monthly-management-information-ofsteds-school-inspections-outcomes",
     "licence": "Open Government Licence v3.0",
-    "file": "https://assets.publishing.service.gov.uk/media/6af2dfeb8b63641b15a5c8ba/Management_information_-_state-funded_schools_-_latest_inspections_as_at_31_October_2026.csv"
+    "file": "https://assets.publishing.service.gov.uk/media/6b1824a4c1defdb83a50f5ca/Management_information_-_state-funded_schools_-_latest_inspections_as_at_30_November_2026.csv"
    },
    "status": "ok",
    "method": "Indicative 0–10 score: Outstanding 10, Good 7.5, Requires improvement 5, Inadequate 2.5; report cards: Exceptional 10, Strong 8.5, Expected 7, Needs attention 4.5, Urgent improvement 2 (mean of the evaluation areas); inspections with no overall grade use the mean of their key judgements."
@@ -2249,5 +2239,5 @@
    "note": "Access to jobs, education, healthcare, shops and leisure by walking, cycling, public transport and driving."
   }
  },
- "updated": "2026-12-07"
+ "updated": "2026-12-14"
 }

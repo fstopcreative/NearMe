@@ -460,10 +460,20 @@
   "development_sites": {
    "value": {
     "count": 6,
-    "homes": 69,
+    "homes": 118,
     "hectares": 6.3,
     "permissioned": 2,
     "sites": [
+     {
+      "name": "Circle Court, Stretford, M32 9QJ",
+      "ref": "2472",
+      "homes": 40,
+      "hectares": 4.41,
+      "status": "Permission granted",
+      "permission_date": "2017-11-10",
+      "distance_mi": 0.8,
+      "url": "https://mappinggm.org.uk/gmodin/?lyrs=brownfield_2019_gm#os_maps_light/17/53.456386/-2.337976"
+     },
      {
       "name": "Higher Road Depot and Adjoining site, Urmston",
       "ref": "1552",
@@ -507,22 +517,12 @@
      {
       "name": "119 Higher Road, Urmston, M41 9BD",
       "ref": "2465",
-      "homes": null,
+      "homes": 9,
       "hectares": 0.11,
       "status": "Permission granted",
       "permission_date": "2017-10-13",
       "distance_mi": 0.4,
       "url": "https://mappinggm.org.uk/gmodin/?lyrs=brownfield_2019_gm#os_maps_light/18/53.448717/-2.3448413"
-     },
-     {
-      "name": "Circle Court, Stretford, M32 9QJ",
-      "ref": "2472",
-      "homes": null,
-      "hectares": 4.41,
-      "status": "Permission granted",
-      "permission_date": "2017-11-10",
-      "distance_mi": 0.8,
-      "url": "https://mappinggm.org.uk/gmodin/?lyrs=brownfield_2019_gm#os_maps_light/17/53.456386/-2.337976"
      }
     ]
    },
@@ -673,72 +673,59 @@
   "news": {
    "value": [
     {
-     "title": "Doctor told family of Urmston boy, 8, he had iron deficiency three times before heartbreaking disagnosis",
+     "title": "Greater Manchester magistrate receives reprimand for misconduct over 'inexcusable' incident",
      "excerpt": "",
-     "date": "3 Dec 2026",
-     "tag": "Local news",
-     "tone": "neutral",
-     "source": "Manchester Evening News – Trafford",
-     "domain": "manchestereveningnews.co.uk",
-     "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/doctor-told-family-urmston-boy-35006180",
-     "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article35007144.ece/ALTERNATES/s615/0_Boy-8-diagnosed-with-blood-cancer-after-achey-legs-put-down-to-a-virus-by-GP.jpg",
-     "image_external": true,
-     "scope": "local"
-    },
-    {
-     "title": "Vandals rip out fences put in to deter 'thugs' at park",
-     "excerpt": "",
-     "date": "7 Dec 2026",
-     "tag": "Greater Manchester",
-     "tone": "neutral",
-     "source": "BBC News – Manchester",
-     "domain": "bbc.co.uk",
-     "url": "https://www.bbc.co.uk/news/articles/cmreg10w7pppo?at_medium=RSS&at_campaign=rss",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9be9/live/3a5acf70-f263-11f1-96a0-edd3735fea89.jpg",
-     "image_external": true,
-     "scope": "nearby"
-    },
-    {
-     "title": "Police update after man arrested in disturbance outside Manchester United's Carrington training ground",
-     "excerpt": "",
-     "date": "7 Dec 2026",
+     "date": "14 Dec 2026",
      "tag": "Greater Manchester",
      "tone": "neutral",
      "source": "Manchester Evening News – Greater Manchester",
      "domain": "manchestereveningnews.co.uk",
-     "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/police-update-after-man-arrested-35023154",
-     "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article35016612.ece/ALTERNATES/s615/0_mufc.jpg",
+     "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/greater-manchester-magistrate-receives-reprimand-35055961",
+     "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article34873841.ece/ALTERNATES/s615/1_Chris-Brown-court-case.jpg",
      "image_external": true,
      "scope": "nearby"
     },
     {
-     "title": "The 'Atlantis' village hidden beneath a Greater Manchester reservoir",
+     "title": "10 areas of Greater Manchester where house prices have plummeted",
      "excerpt": "",
-     "date": "7 Dec 2026",
+     "date": "14 Dec 2026",
      "tag": "Greater Manchester",
      "tone": "neutral",
      "source": "Manchester Evening News – Greater Manchester",
      "domain": "manchestereveningnews.co.uk",
-     "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/atlantis-village-hidden-beneath-greater-35009600",
-     "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article21112547.ece/ALTERNATES/s615/1_Bygones0918.jpg",
+     "url": "https://www.manchestereveningnews.co.uk/news/property/10-areas-greater-manchester-house-35055143",
+     "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article34741631.ece/ALTERNATES/s615/4_GettyImages-2262693125-1.jpg",
      "image_external": true,
      "scope": "nearby"
     },
     {
-     "title": "M62 RECAP as all traffic held eastbound due to emergency repairs",
+     "title": "The council worker who walked away with £900,000, and the antiquated systems that made it easy",
      "excerpt": "",
-     "date": "7 Dec 2026",
+     "date": "14 Dec 2026",
      "tag": "Greater Manchester",
      "tone": "neutral",
      "source": "Manchester Evening News – Greater Manchester",
      "domain": "manchestereveningnews.co.uk",
-     "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/m62-live-traffic-held-eastbound-35022746",
-     "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article35022775.ece/ALTERNATES/s615/0_image-14.png",
+     "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/council-worker-who-walked-away-35055276",
+     "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article35055255.ece/ALTERNATES/s615/0_richard-shaw.jpg",
+     "image_external": true,
+     "scope": "nearby"
+    },
+    {
+     "title": "Christmas ‘light and noise’ disruption for residents as new train station work intensifies",
+     "excerpt": "",
+     "date": "14 Dec 2026",
+     "tag": "Greater Manchester",
+     "tone": "neutral",
+     "source": "Manchester Evening News – Greater Manchester",
+     "domain": "manchestereveningnews.co.uk",
+     "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/christmas-light-noise-disruption-residents-35055733",
+     "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article35055732.ece/ALTERNATES/s615/0_gol15.jpg",
      "image_external": true,
      "scope": "nearby"
     }
    ],
-   "period": "Publisher feeds checked 2026-12-07",
+   "period": "Publisher feeds checked 2026-12-14",
    "geography": "Urmston",
    "source": {
     "name": "Local publisher RSS feeds",
@@ -785,8 +772,8 @@
      "url": "https://feeds.bbci.co.uk/news/england/manchester/rss.xml"
     }
    ],
-   "scope": "local",
-   "local_count": 1,
+   "scope": "nearby",
+   "local_count": 0,
    "nearby_count": 4,
    "note": "Headlines and links only; RSS images are referenced from the publisher when supplied and are not copied."
   },
@@ -798,7 +785,7 @@
      "type": "Train station",
      "dist_mi": 0.0,
      "tone": "--ax-viz-violet",
-     "ll": "53.44832,-2.35366",
+     "ll": "53.44821,-2.35439",
      "dist": "0.0 mi"
     },
     {
@@ -1124,6 +1111,17 @@
     "trams": [],
     "buses": [
      {
+      "number": "256",
+      "from": "Manchester",
+      "to": "Flixton",
+      "via": [],
+      "operators": [
+       "Bee Network"
+      ],
+      "trips": 722,
+      "school": false
+     },
+     {
       "number": "23",
       "from": "Stockport",
       "to": "Trafford Centre",
@@ -1132,6 +1130,28 @@
        "Bee Network"
       ],
       "trips": 631,
+      "school": false
+     },
+     {
+      "number": "15",
+      "from": "Piccadilly Gardens",
+      "to": "Flixton",
+      "via": [],
+      "operators": [
+       "Bee Network"
+      ],
+      "trips": 597,
+      "school": false
+     },
+     {
+      "number": "255",
+      "from": "Manchester",
+      "to": "Partington",
+      "via": [],
+      "operators": [
+       "Bee Network"
+      ],
+      "trips": 508,
       "school": false
      },
      {
@@ -1144,7 +1164,7 @@
       "operators": [
        "Bee Network"
       ],
-      "trips": 490,
+      "trips": 491,
       "school": false
      },
      {
@@ -1167,42 +1187,6 @@
        "Bee Network"
       ],
       "trips": 419,
-      "school": false
-     },
-     {
-      "number": "256",
-      "from": "Manchester",
-      "to": "Flixton",
-      "via": [
-       "Hulme",
-       "Stretford"
-      ],
-      "operators": [
-       "Bee Network"
-      ],
-      "trips": 349,
-      "school": false
-     },
-     {
-      "number": "15",
-      "from": "Piccadilly Gardens",
-      "to": "Flixton",
-      "via": [],
-      "operators": [
-       "Bee Network"
-      ],
-      "trips": 286,
-      "school": false
-     },
-     {
-      "number": "255",
-      "from": "Partington",
-      "to": "Manchester",
-      "via": [],
-      "operators": [
-       "Bee Network"
-      ],
-      "trips": 237,
       "school": false
      },
      {
@@ -1239,7 +1223,7 @@
       "operators": [
        "Bee Network"
       ],
-      "trips": 4,
+      "trips": 6,
       "school": false
      },
      {
@@ -1265,6 +1249,17 @@
       "school": false
      },
      {
+      "number": "766",
+      "from": "Davyhulme",
+      "to": "St Ambrose College",
+      "via": [],
+      "operators": [
+       "Bee Network"
+      ],
+      "trips": 6,
+      "school": true
+     },
+     {
       "number": "789",
       "from": "Lostock",
       "to": "Blessed Thomas Holford College",
@@ -1279,17 +1274,6 @@
       "number": "757",
       "from": "Eccles",
       "to": "Loreto Grammar School",
-      "via": [],
-      "operators": [
-       "Bee Network"
-      ],
-      "trips": 4,
-      "school": true
-     },
-     {
-      "number": "766",
-      "from": "Davyhulme",
-      "to": "St Ambrose College",
       "via": [],
       "operators": [
        "Bee Network"
@@ -1417,7 +1401,7 @@
     "tram_map": "https://tfgm.com/ways-to-travel/tram/network-map",
     "rail_reviewed": "2026-10-12"
    },
-   "period": "Timetable downloaded 2026-12-07",
+   "period": "Timetable downloaded 2026-12-14",
    "geography": "Stops within 1 km of the centre of Urmston",
    "source": {
     "name": "TfGM bus and Metrolink timetables (GTFS)",
@@ -1481,13 +1465,13 @@
      }
     ]
    },
-   "period": "Latest inspections as at 31 October 2026",
+   "period": "Latest inspections as at 30 November 2026",
    "geography": "5 nearest state primary and secondary schools to the centre of Urmston",
    "source": {
     "name": "Ofsted management information: state-funded schools, latest inspections",
     "url": "https://www.gov.uk/government/statistical-data-sets/monthly-management-information-ofsteds-school-inspections-outcomes",
     "licence": "Open Government Licence v3.0",
-    "file": "https://assets.publishing.service.gov.uk/media/6af2dfeb8b63641b15a5c8ba/Management_information_-_state-funded_schools_-_latest_inspections_as_at_31_October_2026.csv"
+    "file": "https://assets.publishing.service.gov.uk/media/6b1824a4c1defdb83a50f5ca/Management_information_-_state-funded_schools_-_latest_inspections_as_at_30_November_2026.csv"
    },
    "status": "ok",
    "method": "Indicative 0–10 score: Outstanding 10, Good 7.5, Requires improvement 5, Inadequate 2.5; report cards: Exceptional 10, Strong 8.5, Expected 7, Needs attention 4.5, Urgent improvement 2 (mean of the evaluation areas); inspections with no overall grade use the mean of their key judgements."
@@ -1567,5 +1551,5 @@
    "note": "Access to jobs, education, healthcare, shops and leisure by walking, cycling, public transport and driving."
   }
  },
- "updated": "2026-12-07"
+ "updated": "2026-12-14"
 }

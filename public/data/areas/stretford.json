@@ -477,7 +477,7 @@
   "development_sites": {
    "value": {
     "count": 6,
-    "homes": 287,
+    "homes": 321,
     "hectares": 4.9,
     "permissioned": 5,
     "sites": [
@@ -524,7 +524,7 @@
      {
       "name": "Former Boat Yard, Edge Lane, Stretford",
       "ref": "1608",
-      "homes": null,
+      "homes": 28,
       "hectares": 0.21,
       "status": "Permission granted",
       "permission_date": "2016-08-19",
@@ -534,7 +534,7 @@
      {
       "name": "Garages, Wardle Close, Stretford",
       "ref": "2324",
-      "homes": null,
+      "homes": 6,
       "hectares": 0.05,
       "status": "Permission granted",
       "permission_date": "2016-11-15",
@@ -690,62 +690,61 @@
   "news": {
    "value": [
     {
-     "title": "TEDxTrafford returns with bold ideas to help shape the future of communities",
+     "title": "Salford taxi driver taken to court after he's snared at Manchester United match",
      "excerpt": "",
-     "date": "6 Dec 2026",
+     "date": "14 Dec 2026",
      "tag": "Nearby · Old Trafford",
-     "tone": "neutral",
-     "source": "Messenger Newspapers",
-     "domain": "messengernewspapers.co.uk",
-     "url": "https://www.messengernewspapers.co.uk/news/26785456.tedxtrafford-returns-second-year-old-trafford/?ref=rss",
-     "image": "https://www.messengernewspapers.co.uk/resources/images/21795742/",
-     "image_external": true,
-     "scope": "nearby",
-     "near": "Old Trafford"
-    },
-    {
-     "title": "Man Utd v Coventry kick-off time confirmed as players finally reach Old Trafford",
-     "excerpt": "",
-     "date": "5 Dec 2026",
-     "tag": "Nearby · Old Trafford",
-     "tone": "neutral",
-     "source": "Messenger Newspapers",
-     "domain": "messengernewspapers.co.uk",
-     "url": "https://www.messengernewspapers.co.uk/news/26791846.manchester-united-fans-block-team-coach-carrington/?ref=rss",
-     "image": "https://www.messengernewspapers.co.uk/resources/images/21804777/",
-     "image_external": true,
-     "scope": "nearby",
-     "near": "Old Trafford"
-    },
-    {
-     "title": "Doctor told family of Urmston boy, 8, he had iron deficiency three times before heartbreaking disagnosis",
-     "excerpt": "",
-     "date": "3 Dec 2026",
-     "tag": "Nearby · Urmston",
      "tone": "neutral",
      "source": "Manchester Evening News – Trafford",
      "domain": "manchestereveningnews.co.uk",
-     "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/doctor-told-family-urmston-boy-35006180",
-     "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article35007144.ece/ALTERNATES/s615/0_Boy-8-diagnosed-with-blood-cancer-after-achey-legs-put-down-to-a-virus-by-GP.jpg",
+     "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/salford-taxi-driver-taken-court-35052281",
+     "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article32580409.ece/ALTERNATES/s615/3_Manchester-United-FC-v-Wolverhampton-Wanderers-FC-Premier-League.jpg",
      "image_external": true,
      "scope": "nearby",
-     "near": "Urmston"
+     "near": "Old Trafford"
     },
     {
-     "title": "Vandals rip out fences put in to deter 'thugs' at park",
+     "title": "Seb Coe speaks out on Manchester United's new stadium plan amid fan protests and relegation fears",
      "excerpt": "",
-     "date": "7 Dec 2026",
+     "date": "9 Dec 2026",
+     "tag": "Nearby · Old Trafford",
+     "tone": "neutral",
+     "source": "Manchester Evening News – Trafford",
+     "domain": "manchestereveningnews.co.uk",
+     "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/seb-coe-manchester-united-stadium-35029655",
+     "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article35029667.ece/ALTERNATES/s615/0_Manchester-United-Stadium-Update-Handout-Photo.jpg",
+     "image_external": true,
+     "scope": "nearby",
+     "near": "Old Trafford"
+    },
+    {
+     "title": "Greater Manchester magistrate receives reprimand for misconduct over 'inexcusable' incident",
+     "excerpt": "",
+     "date": "14 Dec 2026",
      "tag": "Greater Manchester",
      "tone": "neutral",
-     "source": "BBC News – Manchester",
-     "domain": "bbc.co.uk",
-     "url": "https://www.bbc.co.uk/news/articles/cmreg10w7pppo?at_medium=RSS&at_campaign=rss",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9be9/live/3a5acf70-f263-11f1-96a0-edd3735fea89.jpg",
+     "source": "Manchester Evening News – Greater Manchester",
+     "domain": "manchestereveningnews.co.uk",
+     "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/greater-manchester-magistrate-receives-reprimand-35055961",
+     "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article34873841.ece/ALTERNATES/s615/1_Chris-Brown-court-case.jpg",
+     "image_external": true,
+     "scope": "nearby"
+    },
+    {
+     "title": "10 areas of Greater Manchester where house prices have plummeted",
+     "excerpt": "",
+     "date": "14 Dec 2026",
+     "tag": "Greater Manchester",
+     "tone": "neutral",
+     "source": "Manchester Evening News – Greater Manchester",
+     "domain": "manchestereveningnews.co.uk",
+     "url": "https://www.manchestereveningnews.co.uk/news/property/10-areas-greater-manchester-house-35055143",
+     "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article34741631.ece/ALTERNATES/s615/4_GettyImages-2262693125-1.jpg",
      "image_external": true,
      "scope": "nearby"
     }
    ],
-   "period": "Publisher feeds checked 2026-12-07",
+   "period": "Publisher feeds checked 2026-12-14",
    "geography": "Stretford",
    "source": {
     "name": "Local publisher RSS feeds",
@@ -1170,6 +1169,17 @@
       "school": false
      },
      {
+      "number": "256",
+      "from": "Manchester",
+      "to": "Flixton",
+      "via": [],
+      "operators": [
+       "Bee Network"
+      ],
+      "trips": 730,
+      "school": false
+     },
+     {
       "number": "23",
       "from": "Stockport",
       "to": "Trafford Centre",
@@ -1178,6 +1188,28 @@
        "Bee Network"
       ],
       "trips": 642,
+      "school": false
+     },
+     {
+      "number": "15",
+      "from": "Piccadilly Gardens",
+      "to": "Flixton",
+      "via": [],
+      "operators": [
+       "Bee Network"
+      ],
+      "trips": 597,
+      "school": false
+     },
+     {
+      "number": "255",
+      "from": "Manchester",
+      "to": "Partington",
+      "via": [],
+      "operators": [
+       "Bee Network"
+      ],
+      "trips": 508,
       "school": false
      },
      {
@@ -1190,7 +1222,18 @@
       "operators": [
        "Bee Network"
       ],
-      "trips": 490,
+      "trips": 491,
+      "school": false
+     },
+     {
+      "number": "150",
+      "from": "The Trafford Centre",
+      "to": "Gorton",
+      "via": [],
+      "operators": [
+       "Bee Network"
+      ],
+      "trips": 428,
       "school": false
      },
      {
@@ -1202,53 +1245,6 @@
        "Bee Network"
       ],
       "trips": 421,
-      "school": false
-     },
-     {
-      "number": "256",
-      "from": "Manchester",
-      "to": "Flixton",
-      "via": [
-       "Hulme",
-       "Stretford"
-      ],
-      "operators": [
-       "Bee Network"
-      ],
-      "trips": 354,
-      "school": false
-     },
-     {
-      "number": "15",
-      "from": "Piccadilly Gardens",
-      "to": "Flixton",
-      "via": [],
-      "operators": [
-       "Bee Network"
-      ],
-      "trips": 286,
-      "school": false
-     },
-     {
-      "number": "255",
-      "from": "Partington",
-      "to": "Manchester",
-      "via": [],
-      "operators": [
-       "Bee Network"
-      ],
-      "trips": 237,
-      "school": false
-     },
-     {
-      "number": "150",
-      "from": "The Trafford Centre",
-      "to": "Gorton",
-      "via": [],
-      "operators": [
-       "Bee Network"
-      ],
-      "trips": 209,
       "school": false
      },
      {
@@ -1321,7 +1317,7 @@
       "operators": [
        "Bee Network"
       ],
-      "trips": 4,
+      "trips": 6,
       "school": false
      },
      {
@@ -1347,6 +1343,17 @@
       "school": false
      },
      {
+      "number": "766",
+      "from": "Davyhulme",
+      "to": "St Ambrose College",
+      "via": [],
+      "operators": [
+       "Bee Network"
+      ],
+      "trips": 8,
+      "school": true
+     },
+     {
       "number": "789",
       "from": "Lostock",
       "to": "Blessed Thomas Holford College",
@@ -1361,17 +1368,6 @@
       "number": "757",
       "from": "Eccles",
       "to": "Loreto Grammar School",
-      "via": [],
-      "operators": [
-       "Bee Network"
-      ],
-      "trips": 4,
-      "school": true
-     },
-     {
-      "number": "766",
-      "from": "Davyhulme",
-      "to": "St Ambrose College",
       "via": [],
       "operators": [
        "Bee Network"
@@ -1499,7 +1495,7 @@
     "tram_map": "https://tfgm.com/ways-to-travel/tram/network-map",
     "rail_reviewed": "2026-10-12"
    },
-   "period": "Timetable downloaded 2026-12-07",
+   "period": "Timetable downloaded 2026-12-14",
    "geography": "Stops within 1 km of the centre of Stretford",
    "source": {
     "name": "TfGM bus and Metrolink timetables (GTFS)",
@@ -1511,12 +1507,12 @@
   },
   "schools": {
    "value": {
-    "score": 7.5,
+    "score": 6.6,
     "schools": 5,
     "mix": {
      "outstanding": 0,
-     "good": 5,
-     "report": 0,
+     "good": 4,
+     "report": 1,
      "below": 0,
      "none": 0
     },
@@ -1549,8 +1545,8 @@
       "name": "St Matthew's CofE Primary School",
       "phase": "Primary",
       "distance_mi": 0.5,
-      "grade": "Good",
-      "date": "2022-09-21",
+      "grade": "Urgent improvement",
+      "date": "2026-11-11",
       "url": ""
      },
      {
@@ -1563,13 +1559,13 @@
      }
     ]
    },
-   "period": "Latest inspections as at 31 October 2026",
+   "period": "Latest inspections as at 30 November 2026",
    "geography": "5 nearest state primary and secondary schools to the centre of Stretford",
    "source": {
     "name": "Ofsted management information: state-funded schools, latest inspections",
     "url": "https://www.gov.uk/government/statistical-data-sets/monthly-management-information-ofsteds-school-inspections-outcomes",
     "licence": "Open Government Licence v3.0",
-    "file": "https://assets.publishing.service.gov.uk/media/6af2dfeb8b63641b15a5c8ba/Management_information_-_state-funded_schools_-_latest_inspections_as_at_31_October_2026.csv"
+    "file": "https://assets.publishing.service.gov.uk/media/6b1824a4c1defdb83a50f5ca/Management_information_-_state-funded_schools_-_latest_inspections_as_at_30_November_2026.csv"
    },
    "status": "ok",
    "method": "Indicative 0–10 score: Outstanding 10, Good 7.5, Requires improvement 5, Inadequate 2.5; report cards: Exceptional 10, Strong 8.5, Expected 7, Needs attention 4.5, Urgent improvement 2 (mean of the evaluation areas); inspections with no overall grade use the mean of their key judgements."
@@ -1667,5 +1663,5 @@
    "note": "Access to jobs, education, healthcare, shops and leisure by walking, cycling, public transport and driving."
   }
  },
- "updated": "2026-12-07"
+ "updated": "2026-12-14"
 }

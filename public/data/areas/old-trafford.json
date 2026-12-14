@@ -503,7 +503,7 @@
   "development_sites": {
    "value": {
     "count": 49,
-    "homes": 9750,
+    "homes": 12197,
     "hectares": 40.9,
     "permissioned": 27,
     "sites": [
@@ -528,6 +528,16 @@
       "url": "https://map.salford.gov.uk/?lyrs=v_brownfield_land_register#18/53.4700/-2.2869"
      },
      {
+      "name": "Fortis Quay - land at Furness Quay",
+      "ref": "S/ORD/117",
+      "homes": 707,
+      "hectares": 1.48,
+      "status": "Permission granted",
+      "permission_date": "2020-08-25",
+      "distance_mi": 0.9,
+      "url": "https://map.salford.gov.uk/maps/?lyrs=brownfield_land_register_2017#18/53.472881/-2.284524"
+     },
+     {
       "name": "Chester House, 1 Boyer Street, Stretford, M16 0RE",
       "ref": "2370",
       "homes": 660,
@@ -535,6 +545,16 @@
       "status": "No permission yet",
       "permission_date": null,
       "distance_mi": 0.2,
+      "url": "https://mappinggm.org.uk/gmodin"
+     },
+     {
+      "name": "Pomona Docks II, Pomona Stand, Old Trafford",
+      "ref": "1848-2",
+      "homes": 546,
+      "hectares": 1.62,
+      "status": "Permission granted",
+      "permission_date": "2007-05-04",
+      "distance_mi": 0.4,
       "url": "https://mappinggm.org.uk/gmodin"
      },
      {
@@ -566,26 +586,6 @@
       "permission_date": null,
       "distance_mi": 0.9,
       "url": "https://map.salford.gov.uk/?lyrs=v_brownfield_land_register_2019#19/53.472362/-2.284174"
-     },
-     {
-      "name": "Navigation House 1 Furness Quay Salford M50 3XZ",
-      "ref": "H/QYS/018",
-      "homes": 421,
-      "hectares": 0.49,
-      "status": "Permission granted",
-      "permission_date": "2019-12-06",
-      "distance_mi": 0.9,
-      "url": "https://map.salford.gov.uk/?lyrs=v_brownfield_land_register#18/53.4724/-2.2842"
-     },
-     {
-      "name": "HQ, Reception Ground Floor Clippers Quay Salford M50 3XP",
-      "ref": "H/QYS/019",
-      "homes": 402,
-      "hectares": 0.19,
-      "status": "Pending decision",
-      "permission_date": null,
-      "distance_mi": 0.5,
-      "url": "https://map.salford.gov.uk/?lyrs=v_brownfield_land_register#18/53.4669/-2.2861"
      }
     ]
    },
@@ -903,86 +903,85 @@
   "news": {
    "value": [
     {
-     "title": "TEDxTrafford returns with bold ideas to help shape the future of communities",
+     "title": "Salford taxi driver taken to court after he's snared at Manchester United match",
      "excerpt": "",
-     "date": "6 Dec 2026",
+     "date": "14 Dec 2026",
      "tag": "Local news",
-     "tone": "neutral",
-     "source": "Messenger Newspapers",
-     "domain": "messengernewspapers.co.uk",
-     "url": "https://www.messengernewspapers.co.uk/news/26785456.tedxtrafford-returns-second-year-old-trafford/?ref=rss",
-     "image": "https://www.messengernewspapers.co.uk/resources/images/21795742/",
-     "image_external": true,
-     "scope": "local"
-    },
-    {
-     "title": "Man Utd v Coventry kick-off time confirmed as players finally reach Old Trafford",
-     "excerpt": "",
-     "date": "5 Dec 2026",
-     "tag": "Local news",
-     "tone": "neutral",
-     "source": "Messenger Newspapers",
-     "domain": "messengernewspapers.co.uk",
-     "url": "https://www.messengernewspapers.co.uk/news/26791846.manchester-united-fans-block-team-coach-carrington/?ref=rss",
-     "image": "https://www.messengernewspapers.co.uk/resources/images/21804777/",
-     "image_external": true,
-     "scope": "local"
-    },
-    {
-     "title": "Doctor told family of Urmston boy, 8, he had iron deficiency three times before heartbreaking disagnosis",
-     "excerpt": "",
-     "date": "3 Dec 2026",
-     "tag": "Nearby · Urmston",
      "tone": "neutral",
      "source": "Manchester Evening News – Trafford",
      "domain": "manchestereveningnews.co.uk",
-     "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/doctor-told-family-urmston-boy-35006180",
-     "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article35007144.ece/ALTERNATES/s615/0_Boy-8-diagnosed-with-blood-cancer-after-achey-legs-put-down-to-a-virus-by-GP.jpg",
+     "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/salford-taxi-driver-taken-court-35052281",
+     "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article32580409.ece/ALTERNATES/s615/3_Manchester-United-FC-v-Wolverhampton-Wanderers-FC-Premier-League.jpg",
      "image_external": true,
-     "scope": "nearby",
-     "near": "Urmston"
+     "scope": "local"
     },
     {
-     "title": "Vandals rip out fences put in to deter 'thugs' at park",
+     "title": "Seb Coe speaks out on Manchester United's new stadium plan amid fan protests and relegation fears",
      "excerpt": "",
-     "date": "7 Dec 2026",
-     "tag": "Greater Manchester",
-     "tone": "neutral",
-     "source": "BBC News – Manchester",
-     "domain": "bbc.co.uk",
-     "url": "https://www.bbc.co.uk/news/articles/cmreg10w7pppo?at_medium=RSS&at_campaign=rss",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9be9/live/3a5acf70-f263-11f1-96a0-edd3735fea89.jpg",
+     "date": "9 Dec 2026",
+     "tag": "Planning",
+     "tone": "accent",
+     "source": "Manchester Evening News – Trafford",
+     "domain": "manchestereveningnews.co.uk",
+     "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/seb-coe-manchester-united-stadium-35029655",
+     "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article35029667.ece/ALTERNATES/s615/0_Manchester-United-Stadium-Update-Handout-Photo.jpg",
      "image_external": true,
-     "scope": "nearby"
+     "scope": "local"
     },
     {
-     "title": "Police update after man arrested in disturbance outside Manchester United's Carrington training ground",
+     "title": "Greater Manchester magistrate receives reprimand for misconduct over 'inexcusable' incident",
      "excerpt": "",
-     "date": "7 Dec 2026",
+     "date": "14 Dec 2026",
      "tag": "Greater Manchester",
      "tone": "neutral",
      "source": "Manchester Evening News – Greater Manchester",
      "domain": "manchestereveningnews.co.uk",
-     "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/police-update-after-man-arrested-35023154",
-     "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article35016612.ece/ALTERNATES/s615/0_mufc.jpg",
+     "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/greater-manchester-magistrate-receives-reprimand-35055961",
+     "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article34873841.ece/ALTERNATES/s615/1_Chris-Brown-court-case.jpg",
      "image_external": true,
      "scope": "nearby"
     },
     {
-     "title": "The 'Atlantis' village hidden beneath a Greater Manchester reservoir",
+     "title": "10 areas of Greater Manchester where house prices have plummeted",
      "excerpt": "",
-     "date": "7 Dec 2026",
+     "date": "14 Dec 2026",
      "tag": "Greater Manchester",
      "tone": "neutral",
      "source": "Manchester Evening News – Greater Manchester",
      "domain": "manchestereveningnews.co.uk",
-     "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/atlantis-village-hidden-beneath-greater-35009600",
-     "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article21112547.ece/ALTERNATES/s615/1_Bygones0918.jpg",
+     "url": "https://www.manchestereveningnews.co.uk/news/property/10-areas-greater-manchester-house-35055143",
+     "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article34741631.ece/ALTERNATES/s615/4_GettyImages-2262693125-1.jpg",
+     "image_external": true,
+     "scope": "nearby"
+    },
+    {
+     "title": "The council worker who walked away with £900,000, and the antiquated systems that made it easy",
+     "excerpt": "",
+     "date": "14 Dec 2026",
+     "tag": "Greater Manchester",
+     "tone": "neutral",
+     "source": "Manchester Evening News – Greater Manchester",
+     "domain": "manchestereveningnews.co.uk",
+     "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/council-worker-who-walked-away-35055276",
+     "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article35055255.ece/ALTERNATES/s615/0_richard-shaw.jpg",
+     "image_external": true,
+     "scope": "nearby"
+    },
+    {
+     "title": "Christmas ‘light and noise’ disruption for residents as new train station work intensifies",
+     "excerpt": "",
+     "date": "14 Dec 2026",
+     "tag": "Greater Manchester",
+     "tone": "neutral",
+     "source": "Manchester Evening News – Greater Manchester",
+     "domain": "manchestereveningnews.co.uk",
+     "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/christmas-light-noise-disruption-residents-35055733",
+     "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article35055732.ece/ALTERNATES/s615/0_gol15.jpg",
      "image_external": true,
      "scope": "nearby"
     }
    ],
-   "period": "Publisher feeds checked 2026-12-07",
+   "period": "Publisher feeds checked 2026-12-14",
    "geography": "Old Trafford",
    "source": {
     "name": "Local publisher RSS feeds",
@@ -1428,13 +1427,6 @@
    "value": {
     "trams": [
      {
-      "line": "Pink Line",
-      "from": "East Didsbury",
-      "to": "Rochdale Town Centre",
-      "trips": 3223,
-      "colour": "#e94f8a"
-     },
-     {
       "line": "Yellow Line",
       "from": "Eccles",
       "to": "Piccadilly",
@@ -1442,10 +1434,17 @@
       "colour": "#f5c400"
      },
      {
+      "line": "Pink Line",
+      "from": "East Didsbury",
+      "to": "Rochdale Town Centre",
+      "trips": 3074,
+      "colour": "#e94f8a"
+     },
+     {
       "line": "Red Line",
       "from": "Trafford Centre",
       "to": "Crumpsall",
-      "trips": 2575,
+      "trips": 2421,
       "colour": "#e30613"
      },
      {
@@ -1472,6 +1471,17 @@
     ],
     "buses": [
      {
+      "number": "250",
+      "from": "Manchester",
+      "to": "Trafford Centre",
+      "via": [],
+      "operators": [
+       "Bee Network"
+      ],
+      "trips": 1414,
+      "school": false
+     },
+     {
       "number": "263",
       "from": "Altrincham",
       "to": "Manchester",
@@ -1483,41 +1493,14 @@
       "school": false
      },
      {
-      "number": "250",
+      "number": "256",
       "from": "Manchester",
-      "to": "Trafford Centre",
-      "via": [
-       "Trafford Park"
-      ],
-      "operators": [
-       "Bee Network"
-      ],
-      "trips": 663,
-      "school": false
-     },
-     {
-      "number": "53",
-      "from": "Cheetham Hill",
-      "to": "Salford",
+      "to": "Flixton",
       "via": [],
       "operators": [
        "Bee Network"
       ],
-      "trips": 400,
-      "school": false
-     },
-     {
-      "number": "256",
-      "from": "Manchester",
-      "to": "Flixton",
-      "via": [
-       "Hulme",
-       "Stretford"
-      ],
-      "operators": [
-       "Bee Network"
-      ],
-      "trips": 354,
+      "trips": 730,
       "school": false
      },
      {
@@ -1528,32 +1511,40 @@
       "operators": [
        "Bee Network"
       ],
-      "trips": 286,
+      "trips": 597,
       "school": false
      },
      {
       "number": "30",
-      "from": "Manchester",
-      "to": "Traff",
-      "via": [
-       "Salford Quays",
-       "Trafford Park"
-      ],
-      "operators": [
-       "Bee Network"
-      ],
-      "trips": 283,
-      "school": false
-     },
-     {
-      "number": "255",
-      "from": "Partington",
-      "to": "Manchester",
+      "from": "Trafford Centre",
+      "to": "Manchester City Centre",
       "via": [],
       "operators": [
        "Bee Network"
       ],
-      "trips": 237,
+      "trips": 577,
+      "school": false
+     },
+     {
+      "number": "255",
+      "from": "Manchester",
+      "to": "Partington",
+      "via": [],
+      "operators": [
+       "Bee Network"
+      ],
+      "trips": 508,
+      "school": false
+     },
+     {
+      "number": "53",
+      "from": "Cheetham Hill",
+      "to": "Salford",
+      "via": [],
+      "operators": [
+       "Bee Network"
+      ],
+      "trips": 393,
       "school": false
      },
      {
@@ -1588,7 +1579,7 @@
       "operators": [
        "Bee Network"
       ],
-      "trips": 4,
+      "trips": 6,
       "school": false
      },
      {
@@ -1704,7 +1695,7 @@
     "tram_map": "https://tfgm.com/ways-to-travel/tram/network-map",
     "rail_reviewed": "2026-10-12"
    },
-   "period": "Timetable downloaded 2026-12-07",
+   "period": "Timetable downloaded 2026-12-14",
    "geography": "Stops within 1 km of the centre of Old Trafford",
    "source": {
     "name": "TfGM bus and Metrolink timetables (GTFS)",
@@ -1768,13 +1759,13 @@
      }
     ]
    },
-   "period": "Latest inspections as at 31 October 2026",
+   "period": "Latest inspections as at 30 November 2026",
    "geography": "5 nearest state primary and secondary schools to the centre of Old Trafford",
    "source": {
     "name": "Ofsted management information: state-funded schools, latest inspections",
     "url": "https://www.gov.uk/government/statistical-data-sets/monthly-management-information-ofsteds-school-inspections-outcomes",
     "licence": "Open Government Licence v3.0",
-    "file": "https://assets.publishing.service.gov.uk/media/6af2dfeb8b63641b15a5c8ba/Management_information_-_state-funded_schools_-_latest_inspections_as_at_31_October_2026.csv"
+    "file": "https://assets.publishing.service.gov.uk/media/6b1824a4c1defdb83a50f5ca/Management_information_-_state-funded_schools_-_latest_inspections_as_at_30_November_2026.csv"
    },
    "status": "ok",
    "method": "Indicative 0–10 score: Outstanding 10, Good 7.5, Requires improvement 5, Inadequate 2.5; report cards: Exceptional 10, Strong 8.5, Expected 7, Needs attention 4.5, Urgent improvement 2 (mean of the evaluation areas); inspections with no overall grade use the mean of their key judgements."
@@ -1853,5 +1844,5 @@
    "note": "Access to jobs, education, healthcare, shops and leisure by walking, cycling, public transport and driving."
   }
  },
- "updated": "2026-12-07"
+ "updated": "2026-12-14"
 }

@@ -695,73 +695,61 @@
   "news": {
    "value": [
     {
-     "title": "Greater Manchester MP's brutal response as Lee Anderson told 'shame on you' by Question Time audience",
+     "title": "Fury in Bramhall as Stockport councillor makes 'done and dusted' comment over greenbelt",
      "excerpt": "",
-     "date": "4 Dec 2026",
-     "tag": "Local news",
+     "date": "11 Dec 2026",
+     "tag": "Nearby · Bramhall",
      "tone": "neutral",
-     "source": "Manchester Evening News – Hazel Grove",
+     "source": "Manchester Evening News – Bramhall",
      "domain": "manchestereveningnews.co.uk",
-     "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/brutal-response-lee-anderson-bbc-35007850",
-     "image": "https://i2-prod.manchestereveningnews.co.uk/news/greater-manchester-news/article35007848.ece/ALTERNATES/s615/0_Screenshot-2026-12-04-at-120710-pm.jpg",
-     "image_external": true,
-     "scope": "local"
-    },
-    {
-     "title": "Cheadle LIVE as emergency services shut road in 'serious' incident - updates",
-     "excerpt": "",
-     "date": "3 Dec 2026",
-     "tag": "Nearby · Cheadle",
-     "tone": "neutral",
-     "source": "Manchester Evening News – Stockport",
-     "domain": "manchestereveningnews.co.uk",
-     "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/cheadle-live-emergency-services-shut-35004291",
-     "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article35004613.ece/ALTERNATES/s615/0_Cheadle-fire.jpg",
+     "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/fury-bramhall-stockport-councillor-makes-35044795",
+     "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article35045189.ece/ALTERNATES/s615/0_The-Save-Hall-Moss-Fields-Action-Group-criticised-the-comments.jpg",
      "image_external": true,
      "scope": "nearby",
-     "near": "Cheadle"
+     "near": "Bramhall"
     },
     {
-     "title": "Vandals rip out fences put in to deter 'thugs' at park",
+     "title": "'Sweet guy' killed in Bramhall house fire named",
      "excerpt": "",
-     "date": "7 Dec 2026",
-     "tag": "Greater Manchester",
+     "date": "11 Dec 2026",
+     "tag": "Nearby · Bramhall",
      "tone": "neutral",
-     "source": "BBC News – Manchester",
-     "domain": "bbc.co.uk",
-     "url": "https://www.bbc.co.uk/news/articles/cmreg10w7pppo?at_medium=RSS&at_campaign=rss",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9be9/live/3a5acf70-f263-11f1-96a0-edd3735fea89.jpg",
+     "source": "Manchester Evening News – Bramhall",
+     "domain": "manchestereveningnews.co.uk",
+     "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/sweet-guy-killed-bramhall-house-35041110",
+     "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article35041232.ece/ALTERNATES/s615/0_men_101226_Fire1.jpg",
      "image_external": true,
-     "scope": "nearby"
+     "scope": "nearby",
+     "near": "Bramhall"
     },
     {
-     "title": "Police update after man arrested in disturbance outside Manchester United's Carrington training ground",
+     "title": "Greater Manchester magistrate receives reprimand for misconduct over 'inexcusable' incident",
      "excerpt": "",
-     "date": "7 Dec 2026",
+     "date": "14 Dec 2026",
      "tag": "Greater Manchester",
      "tone": "neutral",
      "source": "Manchester Evening News – Greater Manchester",
      "domain": "manchestereveningnews.co.uk",
-     "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/police-update-after-man-arrested-35023154",
-     "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article35016612.ece/ALTERNATES/s615/0_mufc.jpg",
+     "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/greater-manchester-magistrate-receives-reprimand-35055961",
+     "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article34873841.ece/ALTERNATES/s615/1_Chris-Brown-court-case.jpg",
      "image_external": true,
      "scope": "nearby"
     },
     {
-     "title": "The 'Atlantis' village hidden beneath a Greater Manchester reservoir",
+     "title": "10 areas of Greater Manchester where house prices have plummeted",
      "excerpt": "",
-     "date": "7 Dec 2026",
+     "date": "14 Dec 2026",
      "tag": "Greater Manchester",
      "tone": "neutral",
      "source": "Manchester Evening News – Greater Manchester",
      "domain": "manchestereveningnews.co.uk",
-     "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/atlantis-village-hidden-beneath-greater-35009600",
-     "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article21112547.ece/ALTERNATES/s615/1_Bygones0918.jpg",
+     "url": "https://www.manchestereveningnews.co.uk/news/property/10-areas-greater-manchester-house-35055143",
+     "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article34741631.ece/ALTERNATES/s615/4_GettyImages-2262693125-1.jpg",
      "image_external": true,
      "scope": "nearby"
     }
    ],
-   "period": "Publisher feeds checked 2026-12-07",
+   "period": "Publisher feeds checked 2026-12-14",
    "geography": "Hazel Grove",
    "source": {
     "name": "Local publisher RSS feeds",
@@ -772,6 +760,7 @@
    "feeds": [
     "Manchester Evening News – Hazel Grove",
     "Manchester Evening News – Stockport",
+    "Manchester Evening News – Bramhall",
     "Manchester Evening News – Trafford",
     "Messenger Newspapers",
     "Manchester Evening News – Greater Manchester",
@@ -785,6 +774,10 @@
     {
      "name": "Manchester Evening News – Stockport",
      "url": "https://www.manchestereveningnews.co.uk/all-about/stockport?service=rss"
+    },
+    {
+     "name": "Manchester Evening News – Bramhall",
+     "url": "https://www.manchestereveningnews.co.uk/all-about/bramhall?service=rss"
     },
     {
      "name": "Manchester Evening News – Trafford",
@@ -803,8 +796,8 @@
      "url": "https://feeds.bbci.co.uk/news/england/manchester/rss.xml"
     }
    ],
-   "scope": "local",
-   "local_count": 1,
+   "scope": "nearby",
+   "local_count": 0,
    "nearby_count": 4,
    "note": "Headlines and links only; RSS images are referenced from the publisher when supplied and are not copied."
   },
@@ -1416,7 +1409,7 @@
     "tram_map": "https://tfgm.com/ways-to-travel/tram/network-map",
     "rail_reviewed": "2026-10-12"
    },
-   "period": "Timetable downloaded 2026-12-07",
+   "period": "Timetable downloaded 2026-12-14",
    "geography": "Stops within 1 km of the centre of Hazel Grove",
    "source": {
     "name": "TfGM bus and Metrolink timetables (GTFS)",
@@ -1480,13 +1473,13 @@
      }
     ]
    },
-   "period": "Latest inspections as at 31 October 2026",
+   "period": "Latest inspections as at 30 November 2026",
    "geography": "5 nearest state primary and secondary schools to the centre of Hazel Grove",
    "source": {
     "name": "Ofsted management information: state-funded schools, latest inspections",
     "url": "https://www.gov.uk/government/statistical-data-sets/monthly-management-information-ofsteds-school-inspections-outcomes",
     "licence": "Open Government Licence v3.0",
-    "file": "https://assets.publishing.service.gov.uk/media/6af2dfeb8b63641b15a5c8ba/Management_information_-_state-funded_schools_-_latest_inspections_as_at_31_October_2026.csv"
+    "file": "https://assets.publishing.service.gov.uk/media/6b1824a4c1defdb83a50f5ca/Management_information_-_state-funded_schools_-_latest_inspections_as_at_30_November_2026.csv"
    },
    "status": "ok",
    "method": "Indicative 0–10 score: Outstanding 10, Good 7.5, Requires improvement 5, Inadequate 2.5; report cards: Exceptional 10, Strong 8.5, Expected 7, Needs attention 4.5, Urgent improvement 2 (mean of the evaluation areas); inspections with no overall grade use the mean of their key judgements."
@@ -1565,5 +1558,5 @@
    "note": "Access to jobs, education, healthcare, shops and leisure by walking, cycling, public transport and driving."
   }
  },
- "updated": "2026-12-07"
+ "updated": "2026-12-14"
 }

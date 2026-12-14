@@ -458,29 +458,29 @@
   "development_sites": {
    "value": {
     "count": 2,
-    "homes": 0,
+    "homes": 6,
     "hectares": 5.8,
     "permissioned": 0,
     "sites": [
      {
-      "name": "Land at Rixton New Hall",
-      "ref": "2172",
-      "homes": null,
-      "hectares": 4.82,
-      "status": "No permission yet",
-      "permission_date": null,
-      "distance_mi": 0.5,
-      "url": "https://www.planning.data.gov.uk/entity/1728347"
-     },
-     {
       "name": "Land at Boarded Barn Farm, Birchbrook Road, Lymm, WA13 9RZ",
       "ref": "2704",
-      "homes": null,
+      "homes": 4,
       "hectares": 1.02,
       "status": "Pending decision",
       "permission_date": null,
       "distance_mi": 0.6,
       "url": "https://www.planning.data.gov.uk/entity/1719551"
+     },
+     {
+      "name": "Land at Rixton New Hall",
+      "ref": "2172",
+      "homes": 2,
+      "hectares": 4.82,
+      "status": "No permission yet",
+      "permission_date": null,
+      "distance_mi": 0.5,
+      "url": "https://www.planning.data.gov.uk/entity/1728347"
      }
     ]
    },
@@ -631,60 +631,60 @@
   "news": {
    "value": [
     {
-     "title": "Two police officers injured in Manchester United fan protest at Carrington",
+     "title": "Carrington school issues new statement after shutting over Manchester United fans protest rumours",
      "excerpt": "",
-     "date": "5 Dec 2026",
+     "date": "10 Dec 2026",
      "tag": "Nearby · Carrington",
      "tone": "neutral",
      "source": "Manchester Evening News – Trafford",
      "domain": "manchestereveningnews.co.uk",
-     "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/breaking-arrest-two-police-officers-35016601",
-     "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article35016608.ece/ALTERNATES/s615/1_Manchester-United-v-Coventry-City-Premier-League-202627.jpg",
+     "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/carrington-school-issues-new-statement-35040068",
+     "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article35025151.ece/ALTERNATES/s615/0_Manchester-United-v-Coventry-City-Premier-League-202627.jpg",
      "image_external": true,
      "scope": "nearby",
      "near": "Carrington"
     },
     {
-     "title": "Vandals rip out fences put in to deter 'thugs' at park",
+     "title": "Greater Manchester magistrate receives reprimand for misconduct over 'inexcusable' incident",
      "excerpt": "",
-     "date": "7 Dec 2026",
-     "tag": "Greater Manchester",
-     "tone": "neutral",
-     "source": "BBC News – Manchester",
-     "domain": "bbc.co.uk",
-     "url": "https://www.bbc.co.uk/news/articles/cmreg10w7pppo?at_medium=RSS&at_campaign=rss",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9be9/live/3a5acf70-f263-11f1-96a0-edd3735fea89.jpg",
-     "image_external": true,
-     "scope": "nearby"
-    },
-    {
-     "title": "Police update after man arrested in disturbance outside Manchester United's Carrington training ground",
-     "excerpt": "",
-     "date": "7 Dec 2026",
+     "date": "14 Dec 2026",
      "tag": "Greater Manchester",
      "tone": "neutral",
      "source": "Manchester Evening News – Greater Manchester",
      "domain": "manchestereveningnews.co.uk",
-     "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/police-update-after-man-arrested-35023154",
-     "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article35016612.ece/ALTERNATES/s615/0_mufc.jpg",
+     "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/greater-manchester-magistrate-receives-reprimand-35055961",
+     "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article34873841.ece/ALTERNATES/s615/1_Chris-Brown-court-case.jpg",
      "image_external": true,
      "scope": "nearby"
     },
     {
-     "title": "The 'Atlantis' village hidden beneath a Greater Manchester reservoir",
+     "title": "10 areas of Greater Manchester where house prices have plummeted",
      "excerpt": "",
-     "date": "7 Dec 2026",
+     "date": "14 Dec 2026",
      "tag": "Greater Manchester",
      "tone": "neutral",
      "source": "Manchester Evening News – Greater Manchester",
      "domain": "manchestereveningnews.co.uk",
-     "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/atlantis-village-hidden-beneath-greater-35009600",
-     "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article21112547.ece/ALTERNATES/s615/1_Bygones0918.jpg",
+     "url": "https://www.manchestereveningnews.co.uk/news/property/10-areas-greater-manchester-house-35055143",
+     "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article34741631.ece/ALTERNATES/s615/4_GettyImages-2262693125-1.jpg",
+     "image_external": true,
+     "scope": "nearby"
+    },
+    {
+     "title": "The council worker who walked away with £900,000, and the antiquated systems that made it easy",
+     "excerpt": "",
+     "date": "14 Dec 2026",
+     "tag": "Greater Manchester",
+     "tone": "neutral",
+     "source": "Manchester Evening News – Greater Manchester",
+     "domain": "manchestereveningnews.co.uk",
+     "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/council-worker-who-walked-away-35055276",
+     "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article35055255.ece/ALTERNATES/s615/0_richard-shaw.jpg",
      "image_external": true,
      "scope": "nearby"
     }
    ],
-   "period": "Publisher feeds checked 2026-12-07",
+   "period": "Publisher feeds checked 2026-12-14",
    "geography": "Warburton",
    "source": {
     "name": "Local publisher RSS feeds",
@@ -1043,7 +1043,7 @@
     "tram_map": "https://tfgm.com/ways-to-travel/tram/network-map",
     "rail_reviewed": "2026-10-12"
    },
-   "period": "Timetable downloaded 2026-12-07",
+   "period": "Timetable downloaded 2026-12-14",
    "geography": "Stops within 1 km of the centre of Warburton",
    "source": {
     "name": "TfGM bus and Metrolink timetables (GTFS)",
@@ -1055,12 +1055,12 @@
   },
   "schools": {
    "value": {
-    "score": 7.5,
+    "score": 7.8,
     "schools": 5,
     "mix": {
      "outstanding": 0,
-     "good": 3,
-     "report": 1,
+     "good": 2,
+     "report": 2,
      "below": 0,
      "none": 1
     },
@@ -1077,8 +1077,8 @@
       "name": "St Helen's Church of England Primary School",
       "phase": "Primary",
       "distance_mi": 1.0,
-      "grade": "Good",
-      "date": "2023-01-26",
+      "grade": "Strong standard",
+      "date": "2026-11-23",
       "url": ""
      },
      {
@@ -1107,13 +1107,13 @@
      }
     ]
    },
-   "period": "Latest inspections as at 31 October 2026",
+   "period": "Latest inspections as at 30 November 2026",
    "geography": "5 nearest state primary and secondary schools to the centre of Warburton",
    "source": {
     "name": "Ofsted management information: state-funded schools, latest inspections",
     "url": "https://www.gov.uk/government/statistical-data-sets/monthly-management-information-ofsteds-school-inspections-outcomes",
     "licence": "Open Government Licence v3.0",
-    "file": "https://assets.publishing.service.gov.uk/media/6af2dfeb8b63641b15a5c8ba/Management_information_-_state-funded_schools_-_latest_inspections_as_at_31_October_2026.csv"
+    "file": "https://assets.publishing.service.gov.uk/media/6b1824a4c1defdb83a50f5ca/Management_information_-_state-funded_schools_-_latest_inspections_as_at_30_November_2026.csv"
    },
    "status": "ok",
    "method": "Indicative 0–10 score: Outstanding 10, Good 7.5, Requires improvement 5, Inadequate 2.5; report cards: Exceptional 10, Strong 8.5, Expected 7, Needs attention 4.5, Urgent improvement 2 (mean of the evaluation areas); inspections with no overall grade use the mean of their key judgements."
@@ -1183,5 +1183,5 @@
    "note": "Access to jobs, education, healthcare, shops and leisure by walking, cycling, public transport and driving."
   }
  },
- "updated": "2026-12-07"
+ "updated": "2026-12-14"
 }

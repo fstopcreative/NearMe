@@ -523,10 +523,40 @@
   "development_sites": {
    "value": {
     "count": 15,
-    "homes": 130,
+    "homes": 497,
     "hectares": 6.5,
     "permissioned": 13,
     "sites": [
+     {
+      "name": "Land at Oakfield Road (Altair) Moss Lane, Altrincham",
+      "ref": "1696-02",
+      "homes": 85,
+      "hectares": 1.25,
+      "status": "Permission granted",
+      "permission_date": "2017-07-14",
+      "distance_mi": 0.6,
+      "url": "https://mappinggm.org.uk/gmodin/?lyrs=brownfield_2019_gm#os_maps_light/18/53.387159/-2.3465835"
+     },
+     {
+      "name": "Land at Oakfield Road (Altair) Moss Lane, Altrincham",
+      "ref": "1696",
+      "homes": 85,
+      "hectares": 2.5,
+      "status": "Permission granted",
+      "permission_date": "2017-07-14",
+      "distance_mi": 0.6,
+      "url": "https://mappinggm.org.uk/gmodin/?lyrs=brownfield_2018_gm#os_maps_light/18/53.387159/-2.3465835"
+     },
+     {
+      "name": "Regent Road Car Park, Altrincham",
+      "ref": "1582",
+      "homes": 70,
+      "hectares": 0.61,
+      "status": "Permission granted",
+      "permission_date": "2019-01-17",
+      "distance_mi": 0.5,
+      "url": "https://mappinggm.org.uk/gmodin/?lyrs=brownfield_2019_gm#os_maps_light/18/53.385217/-2.3528071"
+     },
      {
       "name": "Clarendon House, Stamford New Road, Altrincham, WA14 1BY",
       "ref": "2144",
@@ -548,29 +578,9 @@
       "url": "https://mappinggm.org.uk/gmodin"
      },
      {
-      "name": "Mayors Road/Manors Road, Altrincham",
-      "ref": "1586",
-      "homes": 17,
-      "hectares": 0.35,
-      "status": "No permission yet",
-      "permission_date": null,
-      "distance_mi": 0.5,
-      "url": "https://mappinggm.org.uk/gmodin"
-     },
-     {
-      "name": "Land rear of 16-24 The Downs, Altrincham, WA14 2PU",
-      "ref": "2273",
-      "homes": 10,
-      "hectares": 0.21,
-      "status": "Permission granted",
-      "permission_date": "2016-06-13",
-      "distance_mi": 0.5,
-      "url": "https://mappinggm.org.uk/gmodin"
-     },
-     {
       "name": "Ashley House, Ashley Road, Altrincham, WA14 2DW",
       "ref": "2364",
-      "homes": null,
+      "homes": 32,
       "hectares": 0.01,
       "status": "Permission granted",
       "permission_date": "2014-09-09",
@@ -578,34 +588,24 @@
       "url": "https://mappinggm.org.uk/gmodin"
      },
      {
-      "name": "Regent Road Car Park, Altrincham",
-      "ref": "1582",
-      "homes": null,
-      "hectares": 0.61,
+      "name": "74-84 George Street, Altrincham, WA14 1RF",
+      "ref": "2267",
+      "homes": 27,
+      "hectares": 0.13,
       "status": "Permission granted",
-      "permission_date": "2019-01-17",
-      "distance_mi": 0.5,
-      "url": "https://mappinggm.org.uk/gmodin/?lyrs=brownfield_2019_gm#os_maps_light/18/53.385217/-2.3528071"
-     },
-     {
-      "name": "The Dome, Grafton House, Stamford New Road, Altrincham, WA14 1DQ",
-      "ref": "2293",
-      "homes": null,
-      "hectares": 0.2,
-      "status": "Permission granted",
-      "permission_date": "2016-06-08",
-      "distance_mi": 0.5,
+      "permission_date": "2016-05-06",
+      "distance_mi": 0.6,
       "url": "https://mappinggm.org.uk/gmodin"
      },
      {
-      "name": "101-105 George Street, Altrincham, WA14 1RN",
-      "ref": "2303",
-      "homes": null,
-      "hectares": 0.03,
+      "name": "Albert Buildings, 3 Scott Drive, Altrincham, WA15 8AB",
+      "ref": "2424",
+      "homes": 26,
+      "hectares": 0.22,
       "status": "Permission granted",
-      "permission_date": "2016-09-02",
-      "distance_mi": 0.5,
-      "url": "https://mappinggm.org.uk/gmodin"
+      "permission_date": "2017-04-26",
+      "distance_mi": 0.7,
+      "url": "https://mappinggm.org.uk/gmodin/?lyrs=brownfield_2019_gm#os_maps_light/18/53.38564/-2.3368738"
      }
     ]
    },
@@ -756,76 +756,63 @@
   "news": {
    "value": [
     {
-     "title": "Female entrepreneurs come together in Hale for new business networking event",
+     "title": "Christmas bin collections 2026: All the changes to collection days in Altrincham and Trafford",
      "excerpt": "",
-     "date": "3 Dec 2026",
-     "tag": "Local news",
-     "tone": "neutral",
-     "source": "Altrincham Today",
-     "domain": "altrincham.todaynews.co.uk",
-     "url": "https://altrincham.todaynews.co.uk/news/2026/12/03/female-entrepreneurs-come-together-in-hale-for-new-business-networking-event/",
-     "image": "https://storage.ghost.io/c/09/ce/09cee984-fa22-44f2-a16f-e4d816e662de/content/images/2026/12/V_H_1721-copy--1-.jpg",
-     "image_external": true,
-     "scope": "local"
-    },
-    {
-     "title": "Altrincham College to create new school garden with help from housebuilder",
-     "excerpt": "",
-     "date": "7 Dec 2026",
+     "date": "14 Dec 2026",
      "tag": "Nearby · Altrincham",
      "tone": "neutral",
      "source": "Altrincham Today",
      "domain": "altrincham.todaynews.co.uk",
-     "url": "https://altrincham.todaynews.co.uk/news/2026/12/07/altrincham-college-to-create-new-school-garden-with-help-from-housebuilder/",
-     "image": "https://storage.ghost.io/c/09/ce/09cee984-fa22-44f2-a16f-e4d816e662de/content/images/2026/12/ACP-17.png",
+     "url": "https://altrincham.todaynews.co.uk/news/2026/12/14/christmas-bin-collections-2026-all-the-changes-to-collection-days-in-altrincham-and-trafford/",
+     "image": "https://storage.ghost.io/c/09/ce/09cee984-fa22-44f2-a16f-e4d816e662de/content/images/2026/12/bins.webp",
      "image_external": true,
      "scope": "nearby",
      "near": "Altrincham"
     },
     {
-     "title": "\"He took our financial security\": Altrincham company director sentenced over £390,000 fraud",
+     "title": "The amazing Altrincham bakery born out of Lockdown with award-winning breads, and irresistible pastries and cakes",
      "excerpt": "",
-     "date": "7 Dec 2026",
+     "date": "12 Dec 2026",
      "tag": "Nearby · Altrincham",
      "tone": "neutral",
-     "source": "Altrincham Today",
-     "domain": "altrincham.todaynews.co.uk",
-     "url": "https://altrincham.todaynews.co.uk/news/2026/12/07/he-took-our-financial-security-altrincham-company-director-sentenced-over-390-000-fraud/",
-     "image": "https://storage.ghost.io/c/09/ce/09cee984-fa22-44f2-a16f-e4d816e662de/content/images/2026/12/doleman.png",
+     "source": "Manchester Evening News – Trafford",
+     "domain": "manchestereveningnews.co.uk",
+     "url": "https://www.manchestereveningnews.co.uk/whats-on/food-drink-news/amazing-altrincham-bakery-born-out-35038414",
+     "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article35038494.ece/ALTERNATES/s615/1_Altrincham-voxes.jpg",
      "image_external": true,
      "scope": "nearby",
      "near": "Altrincham"
     },
     {
-     "title": "2,500 homes, new park and primary school: Trafford to seek residents' views on former Timperley Wedge plans",
+     "title": "Job: Teaching Assistant Level 2 at Broadheath Primary School",
      "excerpt": "",
-     "date": "7 Dec 2026",
-     "tag": "Nearby · Timperley",
+     "date": "8 Dec 2026",
+     "tag": "Nearby · Broadheath",
      "tone": "neutral",
      "source": "Altrincham Today",
      "domain": "altrincham.todaynews.co.uk",
-     "url": "https://altrincham.todaynews.co.uk/news/2026/12/07/2-500-homes-new-park-and-primary-school-trafford-to-seek-residents-views-on-former-timperley-wedge-plans/",
-     "image": "https://storage.ghost.io/c/09/ce/09cee984-fa22-44f2-a16f-e4d816e662de/content/images/2026/12/wedge1.webp",
+     "url": "https://altrincham.todaynews.co.uk/jobs/2026/12/08/job-teaching-assistant-level-2-at-broadheath-primary-school/",
+     "image": "https://storage.ghost.io/c/09/ce/09cee984-fa22-44f2-a16f-e4d816e662de/content/images/2026/12/bps--1-.jpg",
      "image_external": true,
      "scope": "nearby",
-     "near": "Timperley"
+     "near": "Broadheath"
     },
     {
-     "title": "Police seize fly-tipper's van in Timperley after Hale dumping incident",
+     "title": "Police appeal after man injured in glass attack at Timperley pub",
      "excerpt": "",
-     "date": "1 Dec 2026",
+     "date": "14 Dec 2026",
      "tag": "Nearby · Timperley",
      "tone": "neutral",
      "source": "Altrincham Today",
      "domain": "altrincham.todaynews.co.uk",
-     "url": "https://altrincham.todaynews.co.uk/news/2026/12/01/police-seize-fly-tippers-van-in-timperley-after-hale-dumping-incident/",
-     "image": "https://storage.ghost.io/c/09/ce/09cee984-fa22-44f2-a16f-e4d816e662de/content/images/2026/12/flytip.jpg",
+     "url": "https://altrincham.todaynews.co.uk/news/2026/12/14/police-appeal-after-man-injured-in-glass-attack-at-timperley-pub/",
+     "image": "https://storage.ghost.io/c/09/ce/09cee984-fa22-44f2-a16f-e4d816e662de/content/images/2026/12/938251569_2281935409866316_1348162233069187612_n.jpg",
      "image_external": true,
      "scope": "nearby",
      "near": "Timperley"
     }
    ],
-   "period": "Publisher feeds checked 2026-12-07",
+   "period": "Publisher feeds checked 2026-12-14",
    "geography": "Hale",
    "source": {
     "name": "Local publisher RSS feeds",
@@ -857,8 +844,8 @@
      "url": "https://www.messengernewspapers.co.uk/news/rss/"
     }
    ],
-   "scope": "local",
-   "local_count": 1,
+   "scope": "nearby",
+   "local_count": 0,
    "nearby_count": 4,
    "note": "Headlines and links only; RSS images are referenced from the publisher when supplied and are not copied."
   },
@@ -1245,7 +1232,7 @@
       "operators": [
        "Bee Network"
       ],
-      "trips": 218,
+      "trips": 222,
       "school": false
      },
      {
@@ -1370,6 +1357,17 @@
       "school": false
      },
      {
+      "number": "755",
+      "from": "Northern Moor",
+      "to": "Altrincham Schools",
+      "via": [],
+      "operators": [
+       "Bee Network"
+      ],
+      "trips": 6,
+      "school": false
+     },
+     {
       "number": "730",
       "from": "Levenshulme",
       "to": "Altrincham Schools",
@@ -1447,15 +1445,15 @@
       "school": false
      },
      {
-      "number": "755",
-      "from": "Northern Moor",
-      "to": "Altrincham Schools",
+      "number": "746",
+      "from": "Altrincham Grammar School",
+      "to": "Brooklands",
       "via": [],
       "operators": [
        "Bee Network"
       ],
-      "trips": 2,
-      "school": false
+      "trips": 5,
+      "school": true
      },
      {
       "number": "752",
@@ -1491,20 +1489,9 @@
       "school": true
      },
      {
-      "number": "773",
-      "from": "Altrincham College",
-      "to": "Bowdon",
-      "via": [],
-      "operators": [
-       "Bee Network"
-      ],
-      "trips": 3,
-      "school": true
-     },
-     {
-      "number": "789",
-      "from": "Lostock",
-      "to": "Blessed Thomas Holford College",
+      "number": "759",
+      "from": "Altrincham Girls Grammar",
+      "to": "Loreto Gramma",
       "via": [],
       "operators": [
        "Bee Network"
@@ -1576,7 +1563,7 @@
     "tram_map": "https://tfgm.com/ways-to-travel/tram/network-map",
     "rail_reviewed": "2026-10-12"
    },
-   "period": "Timetable downloaded 2026-12-07",
+   "period": "Timetable downloaded 2026-12-14",
    "geography": "Stops within 1 km of the centre of Hale",
    "source": {
     "name": "TfGM bus and Metrolink timetables (GTFS)",
@@ -1640,13 +1627,13 @@
      }
     ]
    },
-   "period": "Latest inspections as at 31 October 2026",
+   "period": "Latest inspections as at 30 November 2026",
    "geography": "5 nearest state primary and secondary schools to the centre of Hale",
    "source": {
     "name": "Ofsted management information: state-funded schools, latest inspections",
     "url": "https://www.gov.uk/government/statistical-data-sets/monthly-management-information-ofsteds-school-inspections-outcomes",
     "licence": "Open Government Licence v3.0",
-    "file": "https://assets.publishing.service.gov.uk/media/6af2dfeb8b63641b15a5c8ba/Management_information_-_state-funded_schools_-_latest_inspections_as_at_31_October_2026.csv"
+    "file": "https://assets.publishing.service.gov.uk/media/6b1824a4c1defdb83a50f5ca/Management_information_-_state-funded_schools_-_latest_inspections_as_at_30_November_2026.csv"
    },
    "status": "ok",
    "method": "Indicative 0–10 score: Outstanding 10, Good 7.5, Requires improvement 5, Inadequate 2.5; report cards: Exceptional 10, Strong 8.5, Expected 7, Needs attention 4.5, Urgent improvement 2 (mean of the evaluation areas); inspections with no overall grade use the mean of their key judgements."
@@ -1726,5 +1713,5 @@
    "note": "Access to jobs, education, healthcare, shops and leisure by walking, cycling, public transport and driving."
   }
  },
- "updated": "2026-12-07"
+ "updated": "2026-12-14"
 }

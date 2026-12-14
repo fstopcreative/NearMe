@@ -630,61 +630,60 @@
   "news": {
    "value": [
     {
-     "title": "Two police officers injured in Manchester United fan protest at Carrington",
+     "title": "Carrington school issues new statement after shutting over Manchester United fans protest rumours",
      "excerpt": "",
-     "date": "5 Dec 2026",
+     "date": "10 Dec 2026",
      "tag": "Nearby · Carrington",
      "tone": "neutral",
      "source": "Manchester Evening News – Trafford",
      "domain": "manchestereveningnews.co.uk",
-     "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/breaking-arrest-two-police-officers-35016601",
-     "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article35016608.ece/ALTERNATES/s615/1_Manchester-United-v-Coventry-City-Premier-League-202627.jpg",
+     "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/carrington-school-issues-new-statement-35040068",
+     "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article35025151.ece/ALTERNATES/s615/0_Manchester-United-v-Coventry-City-Premier-League-202627.jpg",
      "image_external": true,
      "scope": "nearby",
      "near": "Carrington"
     },
     {
-     "title": "Doctor told family of Urmston boy, 8, he had iron deficiency three times before heartbreaking disagnosis",
+     "title": "'We serve the best Guinness anywhere in Manchester'",
      "excerpt": "",
-     "date": "3 Dec 2026",
-     "tag": "Nearby · Urmston",
+     "date": "13 Dec 2026",
+     "tag": "Nearby news",
      "tone": "neutral",
-     "source": "Manchester Evening News – Trafford",
+     "source": "Manchester Evening News – Urmston",
      "domain": "manchestereveningnews.co.uk",
-     "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/doctor-told-family-urmston-boy-35006180",
-     "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article35007144.ece/ALTERNATES/s615/0_Boy-8-diagnosed-with-blood-cancer-after-achey-legs-put-down-to-a-virus-by-GP.jpg",
-     "image_external": true,
-     "scope": "nearby",
-     "near": "Urmston"
-    },
-    {
-     "title": "Vandals rip out fences put in to deter 'thugs' at park",
-     "excerpt": "",
-     "date": "7 Dec 2026",
-     "tag": "Greater Manchester",
-     "tone": "neutral",
-     "source": "BBC News – Manchester",
-     "domain": "bbc.co.uk",
-     "url": "https://www.bbc.co.uk/news/articles/cmreg10w7pppo?at_medium=RSS&at_campaign=rss",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9be9/live/3a5acf70-f263-11f1-96a0-edd3735fea89.jpg",
+     "url": "https://www.manchestereveningnews.co.uk/whats-on/food-drink-news/urmston-pub-set-former-station-35038485",
+     "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article35039354.ece/ALTERNATES/s615/0_AMR_MEN_101226_AC_13.jpg",
      "image_external": true,
      "scope": "nearby"
     },
     {
-     "title": "Police update after man arrested in disturbance outside Manchester United's Carrington training ground",
+     "title": "A simple blood test fell through the cracks. By the time they realised, it was a year too late",
      "excerpt": "",
-     "date": "7 Dec 2026",
-     "tag": "Greater Manchester",
+     "date": "10 Dec 2026",
+     "tag": "Nearby news",
      "tone": "neutral",
-     "source": "Manchester Evening News – Greater Manchester",
+     "source": "Manchester Evening News – Urmston",
      "domain": "manchestereveningnews.co.uk",
-     "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/police-update-after-man-arrested-35023154",
-     "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article35016612.ece/ALTERNATES/s615/0_mufc.jpg",
+     "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/simple-blood-test-fell-through-35034096",
+     "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article35034230.ece/ALTERNATES/s615/0_Untitled.jpg",
+     "image_external": true,
+     "scope": "nearby"
+    },
+    {
+     "title": "Manchester’s original Zippy Santa finds new permanent home as part of major new plans",
+     "excerpt": "",
+     "date": "9 Dec 2026",
+     "tag": "Nearby news",
+     "tone": "neutral",
+     "source": "Manchester Evening News – Urmston",
+     "domain": "manchestereveningnews.co.uk",
+     "url": "https://www.manchestereveningnews.co.uk/whats-on/whats-on-news/manchesters-original-zippy-santa-finds-35030303",
+     "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article35030333.ece/ALTERNATES/s615/0_SAP_MEN_XMAS___03JPG.jpg",
      "image_external": true,
      "scope": "nearby"
     }
    ],
-   "period": "Publisher feeds checked 2026-12-07",
+   "period": "Publisher feeds checked 2026-12-14",
    "geography": "Flixton",
    "source": {
     "name": "Local publisher RSS feeds",
@@ -697,9 +696,7 @@
     "Manchester Evening News – Trafford",
     "Manchester Evening News – Urmston",
     "Manchester Evening News – Sale",
-    "Altrincham Today",
-    "Manchester Evening News – Greater Manchester",
-    "BBC News – Manchester"
+    "Altrincham Today"
    ],
    "feed_links": [
     {
@@ -721,14 +718,6 @@
     {
      "name": "Altrincham Today",
      "url": "https://altrincham.todaynews.co.uk/feed/"
-    },
-    {
-     "name": "Manchester Evening News – Greater Manchester",
-     "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/?service=rss"
-    },
-    {
-     "name": "BBC News – Manchester",
-     "url": "https://feeds.bbci.co.uk/news/england/manchester/rss.xml"
     }
    ],
    "scope": "nearby",
@@ -1065,6 +1054,28 @@
     "trams": [],
     "buses": [
      {
+      "number": "256",
+      "from": "Manchester",
+      "to": "Flixton",
+      "via": [],
+      "operators": [
+       "Bee Network"
+      ],
+      "trips": 722,
+      "school": false
+     },
+     {
+      "number": "255",
+      "from": "Manchester",
+      "to": "Partington",
+      "via": [],
+      "operators": [
+       "Bee Network"
+      ],
+      "trips": 508,
+      "school": false
+     },
+     {
       "number": "247",
       "from": "Altrincham",
       "to": "Trafford Centre",
@@ -1076,28 +1087,14 @@
       "school": false
      },
      {
-      "number": "256",
-      "from": "Manchester",
+      "number": "15",
+      "from": "Piccadilly Gardens",
       "to": "Flixton",
-      "via": [
-       "Hulme",
-       "Stretford"
-      ],
-      "operators": [
-       "Bee Network"
-      ],
-      "trips": 349,
-      "school": false
-     },
-     {
-      "number": "255",
-      "from": "Partington",
-      "to": "Manchester",
       "via": [],
       "operators": [
        "Bee Network"
       ],
-      "trips": 237,
+      "trips": 291,
       "school": false
      },
      {
@@ -1112,17 +1109,6 @@
       "school": false
      },
      {
-      "number": "15",
-      "from": "Piccadilly Gardens",
-      "to": "Flixton",
-      "via": [],
-      "operators": [
-       "Bee Network"
-      ],
-      "trips": 140,
-      "school": false
-     },
-     {
       "number": "253",
       "from": "Partington",
       "to": "Manchester",
@@ -1132,7 +1118,7 @@
       "operators": [
        "Bee Network"
       ],
-      "trips": 4,
+      "trips": 6,
       "school": false
      },
      {
@@ -1158,9 +1144,9 @@
       "school": false
      },
      {
-      "number": "789",
-      "from": "Lostock",
-      "to": "Blessed Thomas Holford College",
+      "number": "766",
+      "from": "Davyhulme",
+      "to": "St Ambrose College",
       "via": [],
       "operators": [
        "Bee Network"
@@ -1169,14 +1155,14 @@
       "school": true
      },
      {
-      "number": "766",
-      "from": "Davyhulme",
-      "to": "St Ambrose College",
+      "number": "789",
+      "from": "Lostock",
+      "to": "Blessed Thomas Holford College",
       "via": [],
       "operators": [
        "Bee Network"
       ],
-      "trips": 4,
+      "trips": 6,
       "school": true
      },
      {
@@ -1264,7 +1250,7 @@
     "tram_map": "https://tfgm.com/ways-to-travel/tram/network-map",
     "rail_reviewed": "2026-10-12"
    },
-   "period": "Timetable downloaded 2026-12-07",
+   "period": "Timetable downloaded 2026-12-14",
    "geography": "Stops within 1 km of the centre of Flixton",
    "source": {
     "name": "TfGM bus and Metrolink timetables (GTFS)",
@@ -1276,13 +1262,13 @@
   },
   "schools": {
    "value": {
-    "score": 6.9,
+    "score": 7.0,
     "schools": 5,
     "mix": {
      "outstanding": 0,
      "good": 3,
-     "report": 1,
-     "below": 1,
+     "report": 2,
+     "below": 0,
      "none": 0
     },
     "nearest": [
@@ -1314,8 +1300,8 @@
       "name": "Acre Hall Primary School",
       "phase": "Primary",
       "distance_mi": 0.5,
-      "grade": "Requires improvement",
-      "date": "2024-09-08",
+      "grade": "Needs attention",
+      "date": "2026-11-30",
       "url": ""
      },
      {
@@ -1328,13 +1314,13 @@
      }
     ]
    },
-   "period": "Latest inspections as at 31 October 2026",
+   "period": "Latest inspections as at 30 November 2026",
    "geography": "5 nearest state primary and secondary schools to the centre of Flixton",
    "source": {
     "name": "Ofsted management information: state-funded schools, latest inspections",
     "url": "https://www.gov.uk/government/statistical-data-sets/monthly-management-information-ofsteds-school-inspections-outcomes",
     "licence": "Open Government Licence v3.0",
-    "file": "https://assets.publishing.service.gov.uk/media/6af2dfeb8b63641b15a5c8ba/Management_information_-_state-funded_schools_-_latest_inspections_as_at_31_October_2026.csv"
+    "file": "https://assets.publishing.service.gov.uk/media/6b1824a4c1defdb83a50f5ca/Management_information_-_state-funded_schools_-_latest_inspections_as_at_30_November_2026.csv"
    },
    "status": "ok",
    "method": "Indicative 0–10 score: Outstanding 10, Good 7.5, Requires improvement 5, Inadequate 2.5; report cards: Exceptional 10, Strong 8.5, Expected 7, Needs attention 4.5, Urgent improvement 2 (mean of the evaluation areas); inspections with no overall grade use the mean of their key judgements."
@@ -1412,5 +1398,5 @@
    "note": "Access to jobs, education, healthcare, shops and leisure by walking, cycling, public transport and driving."
   }
  },
- "updated": "2026-12-07"
+ "updated": "2026-12-14"
 }

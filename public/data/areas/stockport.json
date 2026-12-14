@@ -527,7 +527,7 @@
   "development_sites": {
    "value": {
     "count": 209,
-    "homes": 6710,
+    "homes": 8692,
     "hectares": 232.8,
     "permissioned": 107,
     "sites": [
@@ -562,6 +562,16 @@
       "url": "https://www.tameside.gov.uk/planning/brownfieldregister/h-densth-022.pdf"
      },
      {
+      "name": "Bus Depot Princess Road",
+      "ref": "113982/FO/2016",
+      "homes": 258,
+      "hectares": 2.44,
+      "status": "Permission granted",
+      "permission_date": "2016-12-16",
+      "distance_mi": null,
+      "url": "https://mappinggm.org.uk/gmodin/"
+     },
+     {
       "name": "Meadow Mill Water Street Portwood SK1 2BX",
       "ref": "SKB0057",
       "homes": 217,
@@ -572,42 +582,32 @@
       "url": "https://www.stockport.gov.uk/brownfield/brownfield-land-register"
      },
      {
+      "name": "Toast Rack building, Wilmslow Road",
+      "ref": "111282",
+      "homes": 210,
+      "hectares": 1.22,
+      "status": "Permission granted",
+      "permission_date": "2016-08-01",
+      "distance_mi": null,
+      "url": "https://mappinggm.org.uk/gmodin/"
+     },
+     {
+      "name": "Toast Rack building, Wilmslow Road",
+      "ref": "111282/FO/2016/S1",
+      "homes": 210,
+      "hectares": 1.219237,
+      "status": "Permission granted",
+      "permission_date": "2016-08-01",
+      "distance_mi": null,
+      "url": "https://mappinggm.org.uk/gmodin/?lyrs=brownfield_2019_gm#os_maps_light/18/53.447254/-2.21733"
+     },
+     {
       "name": "Stockport Interchange, Chestergate, Stockport, SK1 1NP",
       "ref": "SKB0100",
       "homes": 196,
       "hectares": 3.56,
       "status": "Permission granted",
       "permission_date": "2019-10-16",
-      "distance_mi": null,
-      "url": "https://www.stockport.gov.uk/brownfield/brownfield-land-register"
-     },
-     {
-      "name": "Sim Chem House, Warren Road, Cheadle Hulme, Stockport, SK8 5BR",
-      "ref": "SKB0002",
-      "homes": 184,
-      "hectares": 0.66,
-      "status": "Permission granted",
-      "permission_date": "2017-01-03",
-      "distance_mi": null,
-      "url": "https://www.stockport.gov.uk/brownfield/brownfield-land-register"
-     },
-     {
-      "name": "Springmount Mill, Northgate Road, Stockport",
-      "ref": "SKB0054",
-      "homes": 175,
-      "hectares": 0.77,
-      "status": "Permission granted",
-      "permission_date": "2018-09-28",
-      "distance_mi": null,
-      "url": "https://www.stockport.gov.uk/brownfield/brownfield-land-register"
-     },
-     {
-      "name": "Factories at Compstall Village, Andrew Street, Romiley",
-      "ref": "SKB0060",
-      "homes": 160,
-      "hectares": 3.33,
-      "status": "No permission yet",
-      "permission_date": null,
       "distance_mi": null,
       "url": "https://www.stockport.gov.uk/brownfield/brownfield-land-register"
      }
@@ -760,111 +760,111 @@
   "news": {
    "value": [
     {
-     "title": "All the evidence in fifth week of trial of nine men accused of sexual offences against woman raped and drugged by husband for decades",
+     "title": "Husband who drugged and abused wife denies telling defendant he and wife were 'playing out a fantasy'",
      "excerpt": "",
-     "date": "6 Dec 2026",
+     "date": "14 Dec 2026",
      "tag": "Local news",
      "tone": "neutral",
      "source": "Manchester Evening News – Stockport",
      "domain": "manchestereveningnews.co.uk",
-     "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/evidence-fifth-week-trial-nine-35012827",
+     "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/husband-who-drugged-abused-wife-35055505",
      "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article34973697.ece/ALTERNATES/s615/1_Stockport_Trial_Blog_Image1.jpg",
      "image_external": true,
      "scope": "local"
     },
     {
-     "title": "Council spends £250,000 through Booking.com amid fears taxpayers are paying over the odds",
+     "title": "CCTV image released after man attacked in Stockport suburb",
      "excerpt": "",
-     "date": "6 Dec 2026",
+     "date": "13 Dec 2026",
+     "tag": "Local news",
+     "tone": "neutral",
+     "source": "Manchester Evening News – Stockport",
+     "domain": "manchestereveningnews.co.uk",
+     "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/cctv-image-released-after-man-35049325",
+     "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article35049466.ece/ALTERNATES/s615/0_Untitled-13-December-2026-at-113838jpeg.jpg",
+     "image_external": true,
+     "scope": "local"
+    },
+    {
+     "title": "'I knew my life had just ended': Everything new heard in trial of nine men after husband drugged and raped wife for 20 years",
+     "excerpt": "",
+     "date": "13 Dec 2026",
+     "tag": "Local news",
+     "tone": "neutral",
+     "source": "Manchester Evening News – Stockport",
+     "domain": "manchestereveningnews.co.uk",
+     "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/i-knew-life-just-ended-35045040",
+     "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article34972510.ece/ALTERNATES/s615/1_Stockport_Trial_Blog_Image2.jpg",
+     "image_external": true,
+     "scope": "local"
+    },
+    {
+     "title": "New £22m hub opens in Stockport town people are saying is massive and well posh",
+     "excerpt": "",
+     "date": "11 Dec 2026",
      "tag": "Planning",
      "tone": "accent",
      "source": "Manchester Evening News – Stockport",
      "domain": "manchestereveningnews.co.uk",
-     "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/council-spends-250000-through-bookingcom-35008668",
-     "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article34622658.ece/ALTERNATES/s615/1_JS235260404-14.jpg",
+     "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/new-22m-hub-opens-stockport-35045575",
+     "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article35045864.ece/ALTERNATES/s615/0_The-new-pilates-studio-in-the-Marple-hub.jpg",
      "image_external": true,
      "scope": "local"
     },
     {
-     "title": "Emergency services descend on Stockport flat block with residents evacuated and three 'casualties' assessed",
+     "title": "Greater Manchester magistrate receives reprimand for misconduct over 'inexcusable' incident",
      "excerpt": "",
-     "date": "5 Dec 2026",
-     "tag": "Local news",
-     "tone": "neutral",
-     "source": "Manchester Evening News – Stockport",
-     "domain": "manchestereveningnews.co.uk",
-     "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/emergency-services-descend-stockport-flat-35014433",
-     "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article35014436.ece/ALTERNATES/s615/0_Megan-Giglia-unsuitable-flat.jpg",
-     "image_external": true,
-     "scope": "local"
-    },
-    {
-     "title": "'No not at all, absolutely not at all': Tensions bubble as rapist husband who let strangers abuse drugged wife at their home probed in witness box for sixth day",
-     "excerpt": "",
-     "date": "4 Dec 2026",
-     "tag": "Local news",
-     "tone": "neutral",
-     "source": "Manchester Evening News – Stockport",
-     "domain": "manchestereveningnews.co.uk",
-     "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/no-not-all-absolutely-not-35012368",
-     "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article35013112.ece/ALTERNATES/s615/0_JS426022361.jpg",
-     "image_external": true,
-     "scope": "local"
-    },
-    {
-     "title": "Vandals rip out fences put in to deter 'thugs' at park",
-     "excerpt": "",
-     "date": "7 Dec 2026",
-     "tag": "Greater Manchester",
-     "tone": "neutral",
-     "source": "BBC News – Manchester",
-     "domain": "bbc.co.uk",
-     "url": "https://www.bbc.co.uk/news/articles/cmreg10w7pppo?at_medium=RSS&at_campaign=rss",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9be9/live/3a5acf70-f263-11f1-96a0-edd3735fea89.jpg",
-     "image_external": true,
-     "scope": "nearby"
-    },
-    {
-     "title": "Police update after man arrested in disturbance outside Manchester United's Carrington training ground",
-     "excerpt": "",
-     "date": "7 Dec 2026",
+     "date": "14 Dec 2026",
      "tag": "Greater Manchester",
      "tone": "neutral",
      "source": "Manchester Evening News – Greater Manchester",
      "domain": "manchestereveningnews.co.uk",
-     "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/police-update-after-man-arrested-35023154",
-     "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article35016612.ece/ALTERNATES/s615/0_mufc.jpg",
+     "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/greater-manchester-magistrate-receives-reprimand-35055961",
+     "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article34873841.ece/ALTERNATES/s615/1_Chris-Brown-court-case.jpg",
      "image_external": true,
      "scope": "nearby"
     },
     {
-     "title": "The 'Atlantis' village hidden beneath a Greater Manchester reservoir",
+     "title": "10 areas of Greater Manchester where house prices have plummeted",
      "excerpt": "",
-     "date": "7 Dec 2026",
+     "date": "14 Dec 2026",
      "tag": "Greater Manchester",
      "tone": "neutral",
      "source": "Manchester Evening News – Greater Manchester",
      "domain": "manchestereveningnews.co.uk",
-     "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/atlantis-village-hidden-beneath-greater-35009600",
-     "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article21112547.ece/ALTERNATES/s615/1_Bygones0918.jpg",
+     "url": "https://www.manchestereveningnews.co.uk/news/property/10-areas-greater-manchester-house-35055143",
+     "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article34741631.ece/ALTERNATES/s615/4_GettyImages-2262693125-1.jpg",
      "image_external": true,
      "scope": "nearby"
     },
     {
-     "title": "M62 RECAP as all traffic held eastbound due to emergency repairs",
+     "title": "The council worker who walked away with £900,000, and the antiquated systems that made it easy",
      "excerpt": "",
-     "date": "7 Dec 2026",
+     "date": "14 Dec 2026",
      "tag": "Greater Manchester",
      "tone": "neutral",
      "source": "Manchester Evening News – Greater Manchester",
      "domain": "manchestereveningnews.co.uk",
-     "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/m62-live-traffic-held-eastbound-35022746",
-     "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article35022775.ece/ALTERNATES/s615/0_image-14.png",
+     "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/council-worker-who-walked-away-35055276",
+     "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article35055255.ece/ALTERNATES/s615/0_richard-shaw.jpg",
+     "image_external": true,
+     "scope": "nearby"
+    },
+    {
+     "title": "Christmas ‘light and noise’ disruption for residents as new train station work intensifies",
+     "excerpt": "",
+     "date": "14 Dec 2026",
+     "tag": "Greater Manchester",
+     "tone": "neutral",
+     "source": "Manchester Evening News – Greater Manchester",
+     "domain": "manchestereveningnews.co.uk",
+     "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/christmas-light-noise-disruption-residents-35055733",
+     "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article35055732.ece/ALTERNATES/s615/0_gol15.jpg",
      "image_external": true,
      "scope": "nearby"
     }
    ],
-   "period": "Publisher feeds checked 2026-12-07",
+   "period": "Publisher feeds checked 2026-12-14",
    "geography": "Stockport",
    "source": {
     "name": "Local publisher RSS feeds",
@@ -1256,7 +1256,7 @@
       "operators": [
        "Bee Network"
       ],
-      "trips": 644,
+      "trips": 646,
       "school": false
      },
      {
@@ -1280,7 +1280,7 @@
       "operators": [
        "Bee Network"
       ],
-      "trips": 496,
+      "trips": 498,
       "school": false
      },
      {
@@ -1304,7 +1304,7 @@
       "operators": [
        "Bee Network"
       ],
-      "trips": 390,
+      "trips": 391,
       "school": false
      },
      {
@@ -1316,6 +1316,19 @@
        "Bee Network"
       ],
       "trips": 361,
+      "school": false
+     },
+     {
+      "number": "42A",
+      "from": "Manchester, Piccadilly Gardens",
+      "to": "Reddis",
+      "via": [
+       "Didsbury"
+      ],
+      "operators": [
+       "Bee Network"
+      ],
+      "trips": 343,
       "school": false
      },
      {
@@ -1363,6 +1376,19 @@
       "school": false
      },
      {
+      "number": "42B",
+      "from": "Manchester",
+      "to": "Woodford",
+      "via": [
+       "Didsbury"
+      ],
+      "operators": [
+       "Bee Network"
+      ],
+      "trips": 245,
+      "school": false
+     },
+     {
       "number": "312",
       "from": "Stockport",
       "to": "Cheadle Circular",
@@ -1385,19 +1411,6 @@
        "Bee Network"
       ],
       "trips": 183,
-      "school": false
-     },
-     {
-      "number": "42A",
-      "from": "Manchester, Piccadilly Gardens",
-      "to": "Reddis",
-      "via": [
-       "Didsbury"
-      ],
-      "operators": [
-       "Bee Network"
-      ],
-      "trips": 177,
       "school": false
      },
      {
@@ -1427,19 +1440,6 @@
        "Bee Network"
       ],
       "trips": 141,
-      "school": false
-     },
-     {
-      "number": "42B",
-      "from": "Manchester",
-      "to": "Woodford",
-      "via": [
-       "Didsbury"
-      ],
-      "operators": [
-       "Bee Network"
-      ],
-      "trips": 130,
       "school": false
      },
      {
@@ -1477,6 +1477,17 @@
        "Bee Network"
       ],
       "trips": 97,
+      "school": false
+     },
+     {
+      "number": "42C",
+      "from": "Handforth Dean",
+      "to": "Manchester",
+      "via": [],
+      "operators": [
+       "Bee Network"
+      ],
+      "trips": 72,
       "school": false
      },
      {
@@ -1534,17 +1545,6 @@
        "Bee Network"
       ],
       "trips": 54,
-      "school": false
-     },
-     {
-      "number": "42C",
-      "from": "Handforth Dean",
-      "to": "Manchester",
-      "via": [],
-      "operators": [
-       "Bee Network"
-      ],
-      "trips": 37,
       "school": false
      },
      {
@@ -1682,9 +1682,9 @@
       "school": false
      },
      {
-      "number": "815",
+      "number": "811",
       "from": "St James' Catholic High School",
-      "to": "Heaviley",
+      "to": "Heaton Chapel",
       "via": [],
       "operators": [
        "Bee Network"
@@ -1693,14 +1693,14 @@
       "school": true
      },
      {
-      "number": "859",
-      "from": "Hazel Grove HS",
-      "to": "High Ln",
+      "number": "815",
+      "from": "St James' Catholic High School",
+      "to": "Heaviley",
       "via": [],
       "operators": [
        "Bee Network"
       ],
-      "trips": 4,
+      "trips": 8,
       "school": true
      }
     ],
@@ -1730,7 +1730,7 @@
     "tram_map": "https://tfgm.com/ways-to-travel/tram/network-map",
     "rail_reviewed": "2026-10-12"
    },
-   "period": "Timetable downloaded 2026-12-07",
+   "period": "Timetable downloaded 2026-12-14",
    "geography": "Stops within 1 km of each Stockport town centre",
    "source": {
     "name": "TfGM bus and Metrolink timetables (GTFS)",
@@ -1753,13 +1753,13 @@
     },
     "nearest": []
    },
-   "period": "Latest inspections as at 31 October 2026",
+   "period": "Latest inspections as at 30 November 2026",
    "geography": "All state-funded primary and secondary schools in Stockport",
    "source": {
     "name": "Ofsted management information: state-funded schools, latest inspections",
     "url": "https://www.gov.uk/government/statistical-data-sets/monthly-management-information-ofsteds-school-inspections-outcomes",
     "licence": "Open Government Licence v3.0",
-    "file": "https://assets.publishing.service.gov.uk/media/6af2dfeb8b63641b15a5c8ba/Management_information_-_state-funded_schools_-_latest_inspections_as_at_31_October_2026.csv"
+    "file": "https://assets.publishing.service.gov.uk/media/6b1824a4c1defdb83a50f5ca/Management_information_-_state-funded_schools_-_latest_inspections_as_at_30_November_2026.csv"
    },
    "status": "ok",
    "method": "Indicative 0–10 score: Outstanding 10, Good 7.5, Requires improvement 5, Inadequate 2.5; report cards: Exceptional 10, Strong 8.5, Expected 7, Needs attention 4.5, Urgent improvement 2 (mean of the evaluation areas); inspections with no overall grade use the mean of their key judgements."
@@ -1820,5 +1820,5 @@
    "note": "Access to jobs, education, healthcare, shops and leisure by walking, cycling, public transport and driving."
   }
  },
- "updated": "2026-12-07"
+ "updated": "2026-12-14"
 }

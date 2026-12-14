@@ -491,7 +491,7 @@
   "development_sites": {
    "value": {
     "count": 12,
-    "homes": 139,
+    "homes": 206,
     "hectares": 3.9,
     "permissioned": 7,
     "sites": [
@@ -514,6 +514,26 @@
       "permission_date": null,
       "distance_mi": 0.8,
       "url": "https://www.stockport.gov.uk/brownfield/brownfield-land-register"
+     },
+     {
+      "name": "Christchurch, Burnage Lane",
+      "ref": "109838/FO/2015/S2",
+      "homes": 21,
+      "hectares": 0.19,
+      "status": "Permission granted",
+      "permission_date": "2016-02-04",
+      "distance_mi": 0.8,
+      "url": "https://mappinggm.org.uk/gmodin/"
+     },
+     {
+      "name": "Former Green End Pub, Mauldeth Road",
+      "ref": "109304/FO/2015/S2",
+      "homes": 20,
+      "hectares": 0.37,
+      "status": "Permission granted",
+      "permission_date": "2015-11-12",
+      "distance_mi": 0.7,
+      "url": "https://mappinggm.org.uk/gmodin/"
      },
      {
       "name": "Land off Stitch Lane, Heaton Norris, Stockport, SK4 1HS",
@@ -546,34 +566,14 @@
       "url": "https://experience.arcgis.com/experience/a04a4638528147cfa12780e245ffdd21/"
      },
      {
-      "name": "Land To The Rear Of Former Chapel House Public House Wellington Road North Heaton Chapel Stockport SK4 5AE",
-      "ref": "SKB0115",
-      "homes": 10,
-      "hectares": 0.24,
+      "name": "Santiadd House Burnage Lane Burnage Manchester M19 1EN",
+      "ref": "105462/FO/2014/S2",
+      "homes": 13,
+      "hectares": 0.2,
       "status": "Permission granted",
-      "permission_date": "2019-04-25",
-      "distance_mi": 0.6,
-      "url": "https://www.stockport.gov.uk/brownfield/brownfield-land-register"
-     },
-     {
-      "name": "Old Canal Yard, Reuben Street, South Reddish, Stockport, SK4 1PS",
-      "ref": "SKB0083",
-      "homes": 8,
-      "hectares": 0.29,
-      "status": "Permission granted",
-      "permission_date": "2018-05-08",
-      "distance_mi": 0.8,
-      "url": "https://www.stockport.gov.uk/brownfield/brownfield-land-register"
-     },
-     {
-      "name": "Public House, 99 Manchester Road",
-      "ref": "SKB0036",
-      "homes": 6,
-      "hectares": 0.15,
-      "status": "No permission yet",
-      "permission_date": null,
-      "distance_mi": 0.8,
-      "url": "https://www.stockport.gov.uk/brownfield/brownfield-land-register"
+      "permission_date": "2014-09-26",
+      "distance_mi": 0.9,
+      "url": "https://mappinggm.org.uk/gmodin/"
      }
     ]
    },
@@ -724,60 +724,59 @@
   "news": {
    "value": [
     {
-     "title": "Cheadle LIVE as emergency services shut road in 'serious' incident - updates",
+     "title": "Greater Manchester magistrate receives reprimand for misconduct over 'inexcusable' incident",
      "excerpt": "",
-     "date": "3 Dec 2026",
-     "tag": "Nearby · Cheadle",
-     "tone": "neutral",
-     "source": "Manchester Evening News – Stockport",
-     "domain": "manchestereveningnews.co.uk",
-     "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/cheadle-live-emergency-services-shut-35004291",
-     "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article35004613.ece/ALTERNATES/s615/0_Cheadle-fire.jpg",
-     "image_external": true,
-     "scope": "nearby",
-     "near": "Cheadle"
-    },
-    {
-     "title": "Vandals rip out fences put in to deter 'thugs' at park",
-     "excerpt": "",
-     "date": "7 Dec 2026",
-     "tag": "Greater Manchester",
-     "tone": "neutral",
-     "source": "BBC News – Manchester",
-     "domain": "bbc.co.uk",
-     "url": "https://www.bbc.co.uk/news/articles/cmreg10w7pppo?at_medium=RSS&at_campaign=rss",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9be9/live/3a5acf70-f263-11f1-96a0-edd3735fea89.jpg",
-     "image_external": true,
-     "scope": "nearby"
-    },
-    {
-     "title": "Police update after man arrested in disturbance outside Manchester United's Carrington training ground",
-     "excerpt": "",
-     "date": "7 Dec 2026",
+     "date": "14 Dec 2026",
      "tag": "Greater Manchester",
      "tone": "neutral",
      "source": "Manchester Evening News – Greater Manchester",
      "domain": "manchestereveningnews.co.uk",
-     "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/police-update-after-man-arrested-35023154",
-     "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article35016612.ece/ALTERNATES/s615/0_mufc.jpg",
+     "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/greater-manchester-magistrate-receives-reprimand-35055961",
+     "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article34873841.ece/ALTERNATES/s615/1_Chris-Brown-court-case.jpg",
      "image_external": true,
      "scope": "nearby"
     },
     {
-     "title": "The 'Atlantis' village hidden beneath a Greater Manchester reservoir",
+     "title": "10 areas of Greater Manchester where house prices have plummeted",
      "excerpt": "",
-     "date": "7 Dec 2026",
+     "date": "14 Dec 2026",
      "tag": "Greater Manchester",
      "tone": "neutral",
      "source": "Manchester Evening News – Greater Manchester",
      "domain": "manchestereveningnews.co.uk",
-     "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/atlantis-village-hidden-beneath-greater-35009600",
-     "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article21112547.ece/ALTERNATES/s615/1_Bygones0918.jpg",
+     "url": "https://www.manchestereveningnews.co.uk/news/property/10-areas-greater-manchester-house-35055143",
+     "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article34741631.ece/ALTERNATES/s615/4_GettyImages-2262693125-1.jpg",
+     "image_external": true,
+     "scope": "nearby"
+    },
+    {
+     "title": "The council worker who walked away with £900,000, and the antiquated systems that made it easy",
+     "excerpt": "",
+     "date": "14 Dec 2026",
+     "tag": "Greater Manchester",
+     "tone": "neutral",
+     "source": "Manchester Evening News – Greater Manchester",
+     "domain": "manchestereveningnews.co.uk",
+     "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/council-worker-who-walked-away-35055276",
+     "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article35055255.ece/ALTERNATES/s615/0_richard-shaw.jpg",
+     "image_external": true,
+     "scope": "nearby"
+    },
+    {
+     "title": "Christmas ‘light and noise’ disruption for residents as new train station work intensifies",
+     "excerpt": "",
+     "date": "14 Dec 2026",
+     "tag": "Greater Manchester",
+     "tone": "neutral",
+     "source": "Manchester Evening News – Greater Manchester",
+     "domain": "manchestereveningnews.co.uk",
+     "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/christmas-light-noise-disruption-residents-35055733",
+     "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article35055732.ece/ALTERNATES/s615/0_gol15.jpg",
      "image_external": true,
      "scope": "nearby"
     }
    ],
-   "period": "Publisher feeds checked 2026-12-07",
+   "period": "Publisher feeds checked 2026-12-14",
    "geography": "Heaton Moor",
    "source": {
     "name": "Local publisher RSS feeds",
@@ -1176,7 +1175,7 @@
       "operators": [
        "Bee Network"
       ],
-      "trips": 496,
+      "trips": 498,
       "school": false
      },
      {
@@ -1200,7 +1199,7 @@
       "operators": [
        "Bee Network"
       ],
-      "trips": 390,
+      "trips": 391,
       "school": false
      },
      {
@@ -1213,7 +1212,7 @@
       "operators": [
        "Bee Network"
       ],
-      "trips": 177,
+      "trips": 343,
       "school": false
      },
      {
@@ -1268,7 +1267,7 @@
       "operators": [
        "Bee Network"
       ],
-      "trips": 4,
+      "trips": 6,
       "school": true
      },
      {
@@ -1324,7 +1323,7 @@
     "tram_map": "https://tfgm.com/ways-to-travel/tram/network-map",
     "rail_reviewed": "2026-10-12"
    },
-   "period": "Timetable downloaded 2026-12-07",
+   "period": "Timetable downloaded 2026-12-14",
    "geography": "Stops within 1 km of the centre of Heaton Moor",
    "source": {
     "name": "TfGM bus and Metrolink timetables (GTFS)",
@@ -1363,7 +1362,7 @@
       "url": ""
      },
      {
-      "name": "Tithe Barn Primary School",
+      "name": "The Learning Together Federation Tithe Barn Primary School and Freshfield Nursery School",
       "phase": "Primary",
       "distance_mi": 0.5,
       "grade": "Good",
@@ -1388,13 +1387,13 @@
      }
     ]
    },
-   "period": "Latest inspections as at 31 October 2026",
+   "period": "Latest inspections as at 30 November 2026",
    "geography": "5 nearest state primary and secondary schools to the centre of Heaton Moor",
    "source": {
     "name": "Ofsted management information: state-funded schools, latest inspections",
     "url": "https://www.gov.uk/government/statistical-data-sets/monthly-management-information-ofsteds-school-inspections-outcomes",
     "licence": "Open Government Licence v3.0",
-    "file": "https://assets.publishing.service.gov.uk/media/6af2dfeb8b63641b15a5c8ba/Management_information_-_state-funded_schools_-_latest_inspections_as_at_31_October_2026.csv"
+    "file": "https://assets.publishing.service.gov.uk/media/6b1824a4c1defdb83a50f5ca/Management_information_-_state-funded_schools_-_latest_inspections_as_at_30_November_2026.csv"
    },
    "status": "ok",
    "method": "Indicative 0–10 score: Outstanding 10, Good 7.5, Requires improvement 5, Inadequate 2.5; report cards: Exceptional 10, Strong 8.5, Expected 7, Needs attention 4.5, Urgent improvement 2 (mean of the evaluation areas); inspections with no overall grade use the mean of their key judgements."
@@ -1475,5 +1474,5 @@
    "note": "Access to jobs, education, healthcare, shops and leisure by walking, cycling, public transport and driving."
   }
  },
- "updated": "2026-12-07"
+ "updated": "2026-12-14"
 }
